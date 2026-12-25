@@ -36,6 +36,8 @@ LISTS = {
         "what": "nurse extern, nurse intern and student nurse jobs",
         "group": "Nurse externships and student nurse jobs",
         "page": "/nurse-externship-programs",
+        "dates": "/nurse-externship-programs#application-dates",
+        "calendar": "/api/nurse-residencies/dates.ics?kind=externship",
         "intro": "Paid jobs for nursing students at US hospitals: nurse externships, nurse internships and student nurse "
                  "positions. You work on a hospital unit beside a registered nurse, most often in the summer before your last year.",
         "before": "Read the job page before you apply: which clinical courses you must have finished, whether you need a CNA "
@@ -57,6 +59,8 @@ LISTS = {
         "what": "new grad nurse jobs and nurse residencies",
         "group": "New grad nurse jobs and residencies",
         "page": "/new-grad-nurse-jobs",
+        "dates": "/nurse-residency-programs#application-dates",
+        "calendar": "/api/nurse-residencies/dates.ics",
         "intro": "Open jobs for new nurses at US hospitals: nurse residencies, new grad RN jobs and graduate nurse (GN) jobs. "
                  "A residency is a normal paid nursing job whose first six to twelve months include classes and a preceptor.",
         "before": "Read the job page before you apply: by when you must hold your license, whether the hospital asks for a BSN, "
@@ -71,6 +75,16 @@ LISTS = {
         "other": ("externships", "Still in nursing school? Externships and student nurse jobs have their own list"),
     },
 }
+
+
+def apply_words(window, today):
+    """When to apply, from a window whose first or last day may be missing."""
+    opens, closes = window.get("opens"), window.get("closes")
+    if not closes:
+        return f"from {day(opens, year=True)}"
+    if not opens:
+        return f"by {day(closes, year=True)}"
+    return f"open now, until {day(closes, year=True)}" if opens <= today else f"{day(opens, year=True)} to {day(closes, year=True)}"
 
 
 def text(value):
@@ -120,7 +134,10 @@ def main():
     if kind not in LISTS:
         sys.exit(f"LIST must be one of {', '.join(LISTS)}")
     me = LISTS[kind]
-    link = lambda url: f"{url if url.startswith('http') else SITE + url}{'&' if '?' in url else '?'}{me['tag']}"
+
+    def link(url):
+        base, _, section = (url if url.startswith("http") else SITE + url).partition("#")
+        return f"{base}{'&' if '?' in base else '?'}{me['tag']}{'#' + section if section else ''}"
 
     if SOURCE.startswith("http"):
         req = urllib.request.Request(SOURCE, headers={"User-Agent": "nursingjobsnow-public-list/1.0", "Accept": "application/json"})
@@ -221,16 +238,19 @@ def main():
                    "Only the jobs whose title names a start are counted here.", ""]
     readme += ["## By state", "", ", ".join(f"[{states[c]['name']}](states/{states[c]['slug']}.md) ({len(some)})" for c, some in ranked), "",
                "## By employer", "", ", ".join(f"[{text(some[0]['employer'])}](employers/{key}.md) ({len(some)})" for key, some in big), ""]
-    dates = doc["application_dates"]["windows"]
-    if kind == "residencies" and dates:
+    # Every window still ahead for these readers: from the hospitals' program pages, and the last day their postings state.
+    dates = [w for w in doc["application_dates"]["windows"] if w.get("for", "new_graduates") == me["rows"]]
+    if dates:
         url_of = {e["name"]: e["url"] for e in doc["employers"]}
         readme += ["## Application dates ahead", "",
-                   f"Residencies that publish a fixed application window, read from each hospital's program page on {day(doc['application_dates']['checked'], year=True)}. "
-                   f"[Add them to your calendar]({link('/api/nurse-residencies/dates.ics')}).", "",
-                   "| Hospital | Apply from | Until | Starts |", "|---|---|---|---|"]
+                   f"The first and last day to apply, where a hospital's program page or its job posting gives one, last checked on {day(doc['application_dates']['checked'], year=True)}. "
+                   f"[Add them to your calendar]({link(me['calendar'])}).", "",
+                   "| Hospital | Apply | Starts |", "|---|---|---|"]
         for w in dates:
-            name = f"[{text(w['hospital'])}]({link(url_of[w['hospital']])})" if w["hospital"] in url_of else text(w["hospital"])
-            readme.append(f"| {name}, {text(w['place'])} | {day(w['opens'], year=True)} | {day(w['closes'], year=True)} | {text(w['start'])} |")
+            some = w.get("jobs") or []
+            page = some[0]["url"] if len(some) == 1 else url_of.get(w["hospital"]) or me["dates"]
+            place = f", {text(w['place'])}" if w.get("place") else ""
+            readme.append(f"| [{text(w['hospital'])}]({link(page)}){place} | {apply_words(w, read)} | {text(w['start'] or '')} |")
         readme.append("")
     readme += ["## Guides", ""] + [f"- [{label}]({link(path)})" for label, path in me["guides"]] + [""]
     shown = jobs[:README_ROWS]
@@ -241,10 +261,11 @@ def main():
                              "Write to hello@nursingjobs.now with the hospital or the job, and we look at it.", ""]
     written["README.md"] = "\n".join(readme)
 
+    apply_by = {j["url"]: w["closes"] for w in dates for j in w.get("jobs") or []}
     written["data/jobs.json"] = json.dumps({
         "source": "NursingJobs.Now (https://nursingjobs.now)", "license": "CC BY 4.0", "updated": read,
         "jobs": [{"hospital": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "pay_per_hour": j["pay"],
-                  "start": j["start"]["label"] if j.get("start") else None, "posted": j["posted"], "url": link(j["url"])} for j in jobs],
+                  "start": j["start"]["label"] if j.get("start") else None, "apply_by": apply_by.get(j["url"]), "posted": j["posted"], "url": link(j["url"])} for j in jobs],
     }, indent=1, ensure_ascii=False) + "\n"
     pages = f"https://{OWNER}.github.io/{me['repo']}/"
     written["data/pages.txt"] = "\n".join([pages] + sorted(pages + p[:-3] + ".html" for p in written if p.endswith(".md") and p != "README.md")) + "\n"
