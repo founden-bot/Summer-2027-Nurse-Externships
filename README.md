@@ -11,6 +11,7 @@ Read the job page before you apply: which clinical courses you must have finishe
 48 of these jobs are at 13 employers whose own job sites are down since the iCIMS outage of December 17, 2026. They stay here as last read, and [this list](https://github.com/founden-bot/icims-outage-hospitals) says how to apply meanwhile.
 
 - Graduating in 2027? New grad RN jobs and nurse residencies have their own list: [New Grad Nurse Jobs and Nurse Residencies, 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
+- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 12 windows
 - New jobs by email, once a week: [nursingjobs.now/alerts](https://nursingjobs.now/alerts?utm_source=github&utm_medium=nurse-externship-list)
 - The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)
 
@@ -27,6 +28,25 @@ Only the jobs whose title names a start are counted here.
 ## By employer
 
 [Advocate Health](employers/advocate-health.md) (39), [Universal Health Services](employers/universal-health-services.md) (21), [Mercy Health (Ohio and Kentucky)](employers/mercy-health-ohio-kentucky.md) (19), [MUSC Health](employers/musc-health.md) (17), [Trinity Health](employers/trinity-health.md) (17), [UPMC](employers/upmc.md) (11), [Ascension](employers/ascension.md) (10), [Marshall Health Network](employers/marshall-health-network.md) (10), [UVA Health](employers/uva-health.md) (10), [CommonSpirit Health](employers/commonspirit-health.md) (9), [Erlanger Health](employers/erlanger-health.md) (9), [Tenet Healthcare](employers/tenet-healthcare.md) (9), [GBMC HealthCare](employers/gbmc-healthcare.md) (8), [CHRISTUS Health](employers/christus-health.md) (7), [CHS (Community Health Systems)](employers/chs-community-health-systems.md) (7), [Mercyhealth](employers/mercyhealth.md) (6), [The MetroHealth System](employers/the-metrohealth-system.md) (6), [WVU Medicine](employers/wvu-medicine.md) (6), [WellSpan Health](employers/wellspan-health.md) (6), [Baptist Health (Kentucky)](employers/baptist-health-kentucky.md) (5), [Geisinger](employers/geisinger.md) (5), [Hartford HealthCare](employers/hartford-healthcare.md) (5), [Mayo Clinic](employers/mayo-clinic.md) (5), [Nemours Children's Health](employers/nemours.md) (5), [Reid Health](employers/reid-health.md) (5), [SSM Health](employers/ssm-health.md) (5), [Saint Luke's Health System](employers/saint-lukes-health-system.md) (5), [Sanford Health](employers/sanford-health.md) (5), [University Hospitals](employers/university-hospitals.md) (5)
+
+## Application dates ahead
+
+[What each program asks](application-dates.md).
+
+| Hospital | Apply | Starts |
+|---|---|---|
+| [OSF HealthCare](https://nursingjobs.now/nurse-residency-programs/osf-healthcare?utm_source=github&utm_medium=nurse-externship-list), Peoria, IL | open now, until Dec 25, 2026 | May 17, 2027 |
+| [Dayton Children's Hospital](https://nursingjobs.now/nurse-residency-programs/dayton-childrens-hospital?utm_source=github&utm_medium=nurse-externship-list), Dayton, OH | by Jan 4, 2027 | May 17, 2027 |
+| [UnityPoint Health - Meriter](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), Madison, WI | open now, until Jan 10, 2027 | May 25, 2027 |
+| [Hunterdon Health](https://nursingjobs.now/employers/hunterdon-health-care-system?utm_source=github&utm_medium=nurse-externship-list), Flemington, NJ | open now, until Jan 15, 2027 | May 25, 2027 |
+| [Northwestern Medicine](https://nursingjobs.now/employers/northwestern-medicine?utm_source=github&utm_medium=nurse-externship-list), Chicago, IL | open now, until Jan 15, 2027 | May 26, 2027 |
+| [UVA Community Health](https://nursingjobs.now/nurse-residency-programs/uva-health?utm_source=github&utm_medium=nurse-externship-list), Culpeper, Haymarket and Manassas, VA | open now, until Jan 15, 2027 | June 14, 2027 |
+| [Northwell Health](https://nursingjobs.now/employers/northwell-health?utm_source=github&utm_medium=nurse-externship-list), New York area | Jan 3, 2027 to Jan 8, 2027 | June 4, 2027 |
+| [UC San Diego Health](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), San Diego, CA | from Jan 4, 2027 | Summer 2027 |
+| [Owensboro Health](https://nursingjobs.now/nurse-residency-programs/owensboro-health?utm_source=github&utm_medium=nurse-externship-list), Owensboro, KY | Jan 11, 2027 to Feb 26, 2027 | May 17, 2027 |
+| [Mayo Clinic Arizona](https://nursingjobs.now/employers/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list), Phoenix and Scottsdale, AZ | Jan 25, 2027 to Jan 29, 2027 | May 24, 2027 |
+| [Children's Health](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), Dallas, TX | Jan 25, 2027 to Feb 3, 2027 | May 24, 2027 |
+| [UC San Diego Health](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), San Diego, CA | from Feb 12, 2027 |  |
 
 ## Guides
 

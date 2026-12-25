@@ -23,6 +23,7 @@ OUTAGE_LIST = f"https://github.com/{OWNER}/icims-outage-hospitals"
 ROOT = os.environ.get("ROOT", os.path.dirname(os.path.abspath(__file__)))
 
 FEWEST = 100        # fewer rows than this is a broken file, not a list
+DATES_SHOWN = 12    # the README holds the nearest application dates; application-dates.md holds every one
 README_ROWS = 400   # GitHub stops drawing a README past about 500 KB; the state pages hold every row
 GROUP_MIN = 5       # an employer or a start has its own page from this many jobs
 
@@ -38,6 +39,7 @@ LISTS = {
         "page": "/nurse-externship-programs",
         "dates": "/nurse-externship-programs#application-dates",
         "calendar": "/api/nurse-residencies/dates.ics?kind=externship",
+        "dates_title": "Nurse Externship Application Dates for Summer 2027",
         "intro": "Paid jobs for nursing students at US hospitals: nurse externships, nurse internships and student nurse "
                  "positions. You work on a hospital unit beside a registered nurse, most often in the summer before your last year.",
         "before": "Read the job page before you apply: which clinical courses you must have finished, whether you need a CNA "
@@ -61,6 +63,7 @@ LISTS = {
         "page": "/new-grad-nurse-jobs",
         "dates": "/nurse-residency-programs#application-dates",
         "calendar": "/api/nurse-residencies/dates.ics",
+        "dates_title": "Nurse Residency Application Dates 2027",
         "intro": "Open jobs for new nurses at US hospitals: nurse residencies, new grad RN jobs and graduate nurse (GN) jobs. "
                  "A residency is a normal paid nursing job whose first six to twelve months include classes and a preceptor.",
         "before": "Read the job page before you apply: by when you must hold your license, whether the hospital asks for a BSN, "
@@ -220,6 +223,38 @@ def main():
              [f"**{len(some)} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
               "Only jobs whose title names this start are here. Many postings leave the date out of the title.", "", f"{back} · [Other start dates](../README.md#by-start-date)", ""] + rows(some))
 
+    # Every window still ahead for these readers: from the hospitals' program pages, and the last day their postings state.
+    dates = [w for w in doc["application_dates"]["windows"] if w.get("for", "new_graduates") == me["rows"]]
+    url_of = {e["name"]: e["url"] for e in doc["employers"]}
+
+    def page_of(w):
+        some = w.get("jobs") or []
+        return some[0]["url"] if len(some) == 1 else w.get("url") or url_of.get(w["hospital"]) or me["dates"]
+
+    def place_of(w):
+        return f", {text(w['place'])}" if w.get("place") else ""
+
+    if dates:
+        months = {}
+        for w in dates:
+            opened = not w.get("opens") or w["opens"] <= read
+            months.setdefault("Open now" if opened else dt.date.fromisoformat(w["opens"]).strftime("Opening in %B %Y"), []).append(w)
+        shortest = min((dt.date.fromisoformat(w["closes"]) - dt.date.fromisoformat(w["opens"])).days + 1 for w in dates if w.get("opens") and w.get("closes"))
+        often = [w["hospital"] for w in dates]
+        lines = [f"**{len(dates)} application windows at {len({w['hospital'] for w in dates})} hospitals and health systems, the first and last day to apply. "
+                 f"Read on their own program pages and postings, last checked {day(doc['application_dates']['checked'], year=True)}.**", "",
+                 f"The shortest is open for {shortest} days. Confirm the day and the hour on the hospital's own page before you count on it.", "",
+                 f"[Add these dates to your calendar]({link(me['calendar'])}) · [The same dates on NursingJobs.Now]({link(me['dates'])}) · [All {me['what']}](README.md)", ""]
+        for month, some in months.items():
+            lines += [f"## {month}", ""]
+            for w in some:
+                begins = f" Starts {text(w['start'])}." if w.get("start") else ""
+                words = apply_words(w, read)
+                lines.append(f"- **[{text(w['hospital'])}]({link(page_of(w))})**{place_of(w)}: {words[0].upper() + words[1:]}.{begins} {text(w['note'])}")
+            lines.append("")
+        page("application-dates.md", me["dates_title"],
+             f"When {names(sorted(set(often), key=lambda n: (-often.count(n), n)), 3)} take applications: {len(dates)} windows with first day, last day and start date.", lines)
+
     other_kind, other_words = me["other"]
     other = LISTS[other_kind]
     with_pay = sum(1 for j in jobs if j.get("pay"))
@@ -230,6 +265,7 @@ def main():
         f"added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it ({with_pay:,} of them do).", "",
         me["before"], "", *outage,
         f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
+        *([f"- When hospitals take applications: [{me['dates_title']}](application-dates.md), {len(dates)} windows"] if dates else []),
         f"- New jobs by email, once a week: [nursingjobs.now/alerts]({link('/alerts')})",
         "- The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)", "",
     ]
@@ -238,19 +274,11 @@ def main():
                    "Only the jobs whose title names a start are counted here.", ""]
     readme += ["## By state", "", ", ".join(f"[{states[c]['name']}](states/{states[c]['slug']}.md) ({len(some)})" for c, some in ranked), "",
                "## By employer", "", ", ".join(f"[{text(some[0]['employer'])}](employers/{key}.md) ({len(some)})" for key, some in big), ""]
-    # Every window still ahead for these readers: from the hospitals' program pages, and the last day their postings state.
-    dates = [w for w in doc["application_dates"]["windows"] if w.get("for", "new_graduates") == me["rows"]]
     if dates:
-        url_of = {e["name"]: e["url"] for e in doc["employers"]}
-        readme += ["## Application dates ahead", "",
-                   f"The first and last day to apply, where a hospital's program page or its job posting gives one, last checked on {day(doc['application_dates']['checked'], year=True)}. "
-                   f"[Add them to your calendar]({link(me['calendar'])}).", "",
-                   "| Hospital | Apply | Starts |", "|---|---|---|"]
-        for w in dates:
-            some = w.get("jobs") or []
-            page = some[0]["url"] if len(some) == 1 else url_of.get(w["hospital"]) or me["dates"]
-            place = f", {text(w['place'])}" if w.get("place") else ""
-            readme.append(f"| [{text(w['hospital'])}]({link(page)}){place} | {apply_words(w, read)} | {text(w['start'] or '')} |")
+        readme += ["## Application dates ahead", "", f"The nearest {DATES_SHOWN} of {len(dates)}. [Every date, with what each program asks](application-dates.md)." if len(dates) > DATES_SHOWN
+                   else "[What each program asks](application-dates.md).", "", "| Hospital | Apply | Starts |", "|---|---|---|"]
+        for w in dates[:DATES_SHOWN]:
+            readme.append(f"| [{text(w['hospital'])}]({link(page_of(w))}){place_of(w)} | {apply_words(w, read)} | {text(w['start'] or '')} |")
         readme.append("")
     readme += ["## Guides", ""] + [f"- [{label}]({link(path)})" for label, path in me["guides"]] + [""]
     shown = jobs[:README_ROWS]
