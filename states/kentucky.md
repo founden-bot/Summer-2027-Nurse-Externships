@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Kentucky (2027)"
-description: "16 open nurse extern, nurse intern and student nurse jobs in Kentucky, at Baptist Health (Kentucky), Mercy Health (Ohio and Kentucky), St. Elizabeth Healthcare and others. Updated every day."
+description: "15 open nurse extern, nurse intern and student nurse jobs in Kentucky, at Baptist Health (Kentucky), Mercy Health (Ohio and Kentucky), St. Elizabeth Healthcare and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Kentucky (2027)
 
-**16 open at 8 employers, newest first. Updated Dec 25, 2026.**
+**15 open at 8 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kentucky?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -23,7 +23,6 @@ Before you sign: [what Kentucky law lets an employer ask back from a nurse who l
 | Owensboro Health | [Nurse Extern - Integrated Care](https://nursingjobs.now/jobs/owensboro-health/nurse-extern-integrated-care?utm_source=github&utm_medium=nurse-externship-list) | Owensboro Health Twin Lakes Medical Center - Leitchfield, KY |  | Dec 4 |
 | St. Elizabeth Healthcare | [Student Nurse Achievement Program - Student Nurses Apply Here!](https://nursingjobs.now/jobs/st-elizabeth-healthcare/student-nurse-achievement-program-student-nurses-apply-here?utm_source=github&utm_medium=nurse-externship-list) | Erlanger, Kentucky |  | Nov 20 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Orthopedics Neurology - 5th Floor - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-orthopedics-neurology-5th-floor-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Paducah, KY |  | Nov 18 |
-| Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - 5th Floor - Ortho/Neuro - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-5th-floor-ortho-neuro-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Paducah, KY |  | Nov 18 |
 | UofL Health | [Nursing Scholar Program for Admitted Nursing Students - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/nursing-scholar-program-for-admitted-nursing-students-louisville-ky?utm_source=github&utm_medium=nurse-externship-list) | Louisville, KY |  | Oct 30 |
 | UofL Health | [2027 Summer Nurse Extern Program - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/2027-summer-nurse-extern-program-louisville-ky?utm_source=github&utm_medium=nurse-externship-list) | Louisville, KY |  | Oct 30 |
 | UK King's Daughters | [Nurse Extern (PRN)](https://nursingjobs.now/jobs/uk-kings-daughters/nurse-extern-prn?utm_source=github&utm_medium=nurse-externship-list) | UKKD - Main Campus |  | Oct 23 |

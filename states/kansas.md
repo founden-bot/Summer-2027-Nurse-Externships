@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Kansas (2027)"
-description: "11 open nurse extern, nurse intern and student nurse jobs in Kansas, at Ascension, Stormont Vail Health, The University of Kansas Health System and others. Updated every day."
+description: "12 open nurse extern, nurse intern and student nurse jobs in Kansas, at Ascension, Stormont Vail Health, The University of Kansas Health System and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Kansas (2027)
 
-**11 open at 6 employers, newest first. Updated Dec 25, 2026.**
+**12 open at 6 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kansas?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -13,6 +13,7 @@ Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nurs
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Ascension | [Nurse Intern Oncology](https://nursingjobs.now/jobs/ascension/nurse-intern-oncology?utm_source=github&utm_medium=nurse-externship-list) | Wichita, KS | $16.95 to $20.23/hr | Dec 24 |
 | Encompass Health | [Nurse Extern](https://nursingjobs.now/jobs/encompass-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Town and Country, MO and 7 more places |  | Dec 21 |
 | Ascension | [Nurse Intern Medical ICU](https://nursingjobs.now/jobs/ascension/nurse-intern-medical-icu?utm_source=github&utm_medium=nurse-externship-list) | Wichita, KS | $16.95 to $20.23/hr | Dec 21 |
 | The University of Kansas Health System | [Student Nurse Tech - SF](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/student-nurse-tech-sf?utm_source=github&utm_medium=nurse-externship-list) | Topeka, KS |  | Dec 20 |

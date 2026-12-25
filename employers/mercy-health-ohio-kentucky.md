@@ -1,11 +1,11 @@
 ---
 title: "Mercy Health (Ohio and Kentucky): nurse extern, nurse intern and student nurse jobs (2027)"
-description: "19 open nurse extern, nurse intern and student nurse jobs at Mercy Health (Ohio and Kentucky). Updated every day."
+description: "18 open nurse extern, nurse intern and student nurse jobs at Mercy Health (Ohio and Kentucky). Updated every day."
 ---
 
 # Mercy Health (Ohio and Kentucky): nurse extern, nurse intern and student nurse jobs (2027)
 
-**19 open, newest first. Updated Dec 25, 2026.**
+**18 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Mercy Health (Ohio and Kentucky) on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/mercy-health-ohio-kentucky?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -26,7 +26,6 @@ Read from its own job site. [Mercy Health (Ohio and Kentucky) on NursingJobs.Now
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Progressive Care Unit (PCU) - Anderson Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-progressive-care-unit-pcu-anderson?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  | Dec 3 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student (RN) - Med Surg Unit - Springfield Regional Medical Center - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-rn-med-surg-unit-springfield-regional-medical-center-prn?utm_source=github&utm_medium=nurse-externship-list) | Springfield, OH |  | Dec 3 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Orthopedics Neurology - 5th Floor - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-orthopedics-neurology-5th-floor-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Paducah, KY |  | Nov 18 |
-| Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - 5th Floor - Ortho/Neuro - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-5th-floor-ortho-neuro-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Paducah, KY |  | Nov 18 |
 | Mercy Health (Ohio and Kentucky) | [2027 Summer Student Nursing Program - Cincinnati Market](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/2027-summer-student-nursing-program-cincinnati-market?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  | Nov 17 |
 | Mercy Health (Ohio and Kentucky) | [2027 Summer Student Nursing Program - St. Rita's Medical Center](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/2027-summer-student-nursing-program-st-rita-s-medical-center?utm_source=github&utm_medium=nurse-externship-list) | Lima, OH |  | Nov 4 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student (LPN) - Med Surg Unit - Springfield Regional Medical Center - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-lpn-med-surg-unit-springfield-regional-medical-center-prn?utm_source=github&utm_medium=nurse-externship-list) | Springfield, OH |  | Oct 30 |

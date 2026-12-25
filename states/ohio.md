@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Ohio (2027)"
-description: "41 open nurse extern, nurse intern and student nurse jobs in Ohio, at Mercy Health (Ohio and Kentucky), The MetroHealth System, University Hospitals and others. Updated every day."
+description: "43 open nurse extern, nurse intern and student nurse jobs in Ohio, at Mercy Health (Ohio and Kentucky), The MetroHealth System, University Hospitals and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Ohio (2027)
 
-**41 open at 12 employers, newest first. Updated Dec 25, 2026.**
+**43 open at 12 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/ohio?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -13,6 +13,8 @@ Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| University Hospitals | [Student Nurse - Pediatric Pulmonary](https://nursingjobs.now/jobs/university-hospitals/student-nurse-pediatric-pulmonary?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  | Dec 24 |
+| TriHealth | [Student Nurse Acute Care Technician](https://nursingjobs.now/jobs/trihealth/student-nurse-acute-care-technician?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  | Dec 24 |
 | University Hospitals | [Student Nurse - Neuro, Surgical, Trauma](https://nursingjobs.now/jobs/university-hospitals/student-nurse-neuro-surgical-trauma?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  | Dec 22 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Site Float Pool - The Jewish Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-site-float-pool-the-jewish-hospital?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  | Dec 22 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Nursing Float Pool - St. Elizabeth Boardman Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-nursing-float-pool-st-elizabeth-boardman-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Boardman, OH |  | Dec 21 |

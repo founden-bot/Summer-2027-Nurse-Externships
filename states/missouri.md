@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Missouri (2027)"
-description: "18 open nurse extern, nurse intern and student nurse jobs in Missouri, at Saint Luke's Health System, Mercy, Phelps Health and others. Updated every day."
+description: "17 open nurse extern, nurse intern and student nurse jobs in Missouri, at Saint Luke's Health System, Mercy, Phelps Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Missouri (2027)
 
-**18 open at 10 employers, newest first. Updated Dec 25, 2026.**
+**17 open at 10 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Missouri on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/missouri?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -15,18 +15,17 @@ Before you sign: [what Missouri law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
+| Western Missouri Medical Center | [Nurse Extern](https://nursingjobs.now/jobs/western-missouri-medical-center/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Warrensburg, MO |  | Dec 23 |
 | Western Missouri Medical Center | [Student Nurse Tech w/ Stipend (PRN)](https://nursingjobs.now/jobs/western-missouri-medical-center/student-nurse-tech-w-stipend-prn?utm_source=github&utm_medium=nurse-externship-list) | Warrensburg, MO |  | Dec 22 |
 | Saint Luke's Health System | [Nursing Intern - Surgical Care](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-surgical-care?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's Hospital / 4401 Wornall Rd / Kansas City / MO |  | Dec 22 |
 | Encompass Health | [Nurse Extern](https://nursingjobs.now/jobs/encompass-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Town and Country, MO and 7 more places |  | Dec 21 |
 | The University of Kansas Health System | [Student Nurse Tech (SNT)](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/student-nurse-tech-snt?utm_source=github&utm_medium=nurse-externship-list) | Liberty, MO |  | Dec 20 |
 | Saint Luke's Health System | [Nursing Intern, Medical Specialty](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-medical-specialty?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's East Hospital / 100 NE Saint Lukes Blvd / Lees Summit / MO |  | Dec 18 |
 | Phelps Health | [Student Nurse Intern - Acute Medical Services / 0.1 IPT](https://nursingjobs.now/jobs/phelps-health/student-nurse-intern-acute-medical-services-0-1-ipt?utm_source=github&utm_medium=nurse-externship-list) | Phelps Health Hospital |  | Dec 17 |
-| Western Missouri Medical Center | [Nurse Extern](https://nursingjobs.now/jobs/western-missouri-medical-center/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Warrensburg, MO |  | Dec 16 |
 | Saint Luke's Health System | [Nursing Intern - Pulmonary](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-pulmonary?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's Hospital / 4401 Wornall Rd / Kansas City / MO |  | Dec 16 |
 | Mercy | [Mercy Hospital Springfield Nurse Externship Summer 2027](https://nursingjobs.now/jobs/mercy/mercy-hospital-springfield-nurse-externship-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Mercy Hospital Springfield |  | Dec 14 |
 | Saint Luke's Health System | [Nurse Intern - CVRU](https://nursingjobs.now/jobs/saint-lukes-health-system/nurse-intern-cvru?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's East Hospital / 100 NE Saint Lukes Blvd / Lees Summit / MO |  | Dec 9 |
 | Citizens Memorial | [Student Nurse Apprentice](https://nursingjobs.now/jobs/citizens-memorial/student-nurse-apprentice?utm_source=github&utm_medium=nurse-externship-list) | Bolivar, MO |  | Dec 4 |
-| SSM Health | [Nurse Extern - Medical Surgical](https://nursingjobs.now/jobs/ssm-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Bridgeton, MO |  | Dec 2 |
 | Mercy | [Medical-Surgical Nursing Student Practicum (Earn As You Learn) Spring 2027 – Mercy St. Louis](https://nursingjobs.now/jobs/mercy/medical-surgical-nursing-student-practicum-earn-as-you-learn-spring-2027-mercy-st-louis?utm_source=github&utm_medium=nurse-externship-list) | Mercy Hospital St Louis |  | Nov 30 |
 | Saint Luke's Health System | [Nursing Intern- Medical Telemetry](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-medical-telemetry?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's North Hospital / 5830 NW Barry Rd / Kansas City / MO |  | Nov 24 |
 | MU Health Care | [Student Nurse Externship 2027](https://nursingjobs.now/jobs/mu-health-care/student-nurse-externship-2027?utm_source=github&utm_medium=nurse-externship-list) | Columbia, MO | $19.09/hr | Nov 13 |
