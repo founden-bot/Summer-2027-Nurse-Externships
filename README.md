@@ -11,7 +11,7 @@ Read the job page before you apply: which clinical courses you must have finishe
 48 of these jobs are at 13 employers whose own job sites are down since the iCIMS outage of December 17, 2026. They stay here as last read, and [this list](https://github.com/founden-bot/icims-outage-hospitals) says how to apply meanwhile.
 
 - Graduating in 2027? New grad RN jobs and nurse residencies have their own list: [New Grad Nurse Jobs and Nurse Residencies, 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
-- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 12 windows
+- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 16 windows
 - New jobs by email, once a week: [nursingjobs.now/alerts](https://nursingjobs.now/alerts?utm_source=github&utm_medium=nurse-externship-list)
 - The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)
 
@@ -31,7 +31,7 @@ Only the jobs whose title names a start are counted here.
 
 ## Application dates ahead
 
-[What each program asks](application-dates.md).
+The nearest 12 of 16. [Every date, with what each program asks](application-dates.md).
 
 | Hospital | Apply | Starts |
 |---|---|---|
@@ -41,12 +41,12 @@ Only the jobs whose title names a start are counted here.
 | [Hunterdon Health](https://nursingjobs.now/employers/hunterdon-health-care-system?utm_source=github&utm_medium=nurse-externship-list), Flemington, NJ | open now, until Jan 15, 2027 | May 25, 2027 |
 | [Northwestern Medicine](https://nursingjobs.now/employers/northwestern-medicine?utm_source=github&utm_medium=nurse-externship-list), Chicago, IL | open now, until Jan 15, 2027 | May 26, 2027 |
 | [UVA Community Health](https://nursingjobs.now/nurse-residency-programs/uva-health?utm_source=github&utm_medium=nurse-externship-list), Culpeper, Haymarket and Manassas, VA | open now, until Jan 15, 2027 | June 14, 2027 |
+| [VA Southern Arizona](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), Tucson, AZ | by Feb 1, 2027 | Late May 2027 |
+| [VA Cincinnati](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), Cincinnati, OH | by Feb 12, 2027 | June 2027 |
+| [VA Milwaukee](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), Milwaukee, WI | by Feb 14, 2027 | Early June 2027 |
+| [VA Northeast Ohio](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), Cleveland, OH | Jan 1, 2027 to Jan 31, 2027 | June 2027 |
 | [Northwell Health](https://nursingjobs.now/employers/northwell-health?utm_source=github&utm_medium=nurse-externship-list), New York area | Jan 3, 2027 to Jan 8, 2027 | June 4, 2027 |
 | [UC San Diego Health](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), San Diego, CA | from Jan 4, 2027 | Summer 2027 |
-| [Owensboro Health](https://nursingjobs.now/nurse-residency-programs/owensboro-health?utm_source=github&utm_medium=nurse-externship-list), Owensboro, KY | Jan 11, 2027 to Feb 26, 2027 | May 17, 2027 |
-| [Mayo Clinic Arizona](https://nursingjobs.now/employers/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list), Phoenix and Scottsdale, AZ | Jan 25, 2027 to Jan 29, 2027 | May 24, 2027 |
-| [Children's Health](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), Dallas, TX | Jan 25, 2027 to Feb 3, 2027 | May 24, 2027 |
-| [UC San Diego Health](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), San Diego, CA | from Feb 12, 2027 |  |
 
 ## Guides
 

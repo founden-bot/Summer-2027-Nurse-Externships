@@ -246,7 +246,8 @@ def main():
         lines = [f"**{len(dates)} application windows at {len({w['hospital'] for w in dates})} hospitals and health systems, the first and last day to apply. "
                  f"Read on their own program pages and postings, last checked {day(doc['application_dates']['checked'], year=True)}.**", "",
                  f"The shortest is open for {'a single day' if shortest == 1 else f'{shortest} days'}. Confirm the day and the hour on the hospital's own page before you count on it.", "",
-                 f"[Add these dates to your calendar]({link(me['calendar'])}) · [The same dates on NursingJobs.Now]({link(me['dates'])}) · [All {me['what']}](README.md)", ""]
+                 f"[Add these dates to your calendar]({link(me['calendar'])}) · [The same dates on NursingJobs.Now]({link(me['dates'])}) · [All {me['what']}](README.md)", "",
+                 f"Dates that hospitals publish later come in by themselves if you subscribe instead: give your calendar app this address (in Google Calendar, Other calendars, From URL): `{SITE}{me['calendar']}`", ""]
         for month, some in months.items():
             lines += [f"## {month}", ""]
             for w in some:
