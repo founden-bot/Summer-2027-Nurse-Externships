@@ -5,7 +5,7 @@ description: "6 open nurse extern, nurse intern and student nurse jobs at WellSp
 
 # WellSpan Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**6 open, newest first. Updated Dec 25, 2026.**
+**6 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [WellSpan Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/wellspan-health?utm_source=github&utm_medium=nurse-externship-list).
 

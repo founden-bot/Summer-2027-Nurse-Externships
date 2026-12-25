@@ -5,7 +5,7 @@ description: "7 open nurse extern, nurse intern and student nurse jobs at CHS (C
 
 # CHS (Community Health Systems): nurse extern, nurse intern and student nurse jobs (2027)
 
-**7 open, newest first. Updated Dec 25, 2026.**
+**7 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [CHS (Community Health Systems) on NursingJobs.Now](https://nursingjobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=nurse-externship-list).
 

@@ -5,7 +5,7 @@ description: "10 open nurse extern, nurse intern and student nurse jobs at Marsh
 
 # Marshall Health Network: nurse extern, nurse intern and student nurse jobs (2027)
 
-**10 open, newest first. Updated Dec 25, 2026.**
+**10 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [Marshall Health Network on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/marshall-health-network?utm_source=github&utm_medium=nurse-externship-list).
 

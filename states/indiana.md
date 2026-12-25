@@ -5,7 +5,7 @@ description: "11 open nurse extern, nurse intern and student nurse jobs in India
 
 # Nurse externships and student nurse jobs in Indiana (2027)
 
-**11 open at 5 employers, newest first. Updated Dec 25, 2026.**
+**11 open at 5 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/indiana?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

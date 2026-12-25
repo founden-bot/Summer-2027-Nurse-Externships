@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Idaho (2027)"
-description: "9 open nurse extern, nurse intern and student nurse jobs in Idaho, at Trinity Health, North Canyon Medical Center. Updated every day."
+description: "10 open nurse extern, nurse intern and student nurse jobs in Idaho, at Trinity Health, Heritage Health, North Canyon Medical Center. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Idaho (2027)
 
-**9 open at 2 employers, newest first. Updated Dec 25, 2026.**
+**10 open at 3 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Idaho on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/idaho?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -16,6 +16,7 @@ Read from the hospitals' own job sites. [Idaho on NursingJobs.Now](https://nursi
 | Trinity Health | [Temporary Nurse Apprentice Float Pool (Nights)](https://nursingjobs.now/jobs/trinity-health/temporary-nurse-apprentice-float-pool-nights?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  | Dec 23 |
 | Trinity Health | [Nurse Apprentice Neuro Surgical Trauma (Days)](https://nursingjobs.now/jobs/trinity-health/nurse-apprentice-neuro-surgical-trauma-days?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  | Dec 23 |
 | Trinity Health | [Temporary Nurse Apprentice Telemetry (Days)](https://nursingjobs.now/jobs/trinity-health/temporary-nurse-apprentice-telemetry-days?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  | Dec 15 |
+| Heritage Health | [Medical Assistant, LPN, & Registered Nurse Student Placement/Accepting 2027 Students](https://nursingjobs.now/jobs/heritage-health/medical-assistant-lpn-registered-nurse-student-placement-accepting-2027-students?utm_source=github&utm_medium=nurse-externship-list) | ID |  | Nov 12 |
 | Trinity Health | [Temporary CNA/Nurse Apprentice-Telemetry (Days)](https://nursingjobs.now/jobs/trinity-health/temporary-cna-nurse-apprentice-telemetry-days?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  | Aug 26 |
 | Trinity Health | [CNA/Nursing Assistant/Nurse Apprentice Full-Time Night Shift](https://nursingjobs.now/jobs/trinity-health/cna-nursing-assistant-nurse-apprentice-full-time-night-shift?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  | May 28 |
 | North Canyon Medical Center | [Intern Student RN/ PRN](https://nursingjobs.now/jobs/north-canyon-medical-center/intern-student-rn-prn?utm_source=github&utm_medium=nurse-externship-list) | Gooding, ID |  | May 12 |

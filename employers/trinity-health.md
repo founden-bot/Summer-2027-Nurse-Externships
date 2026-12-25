@@ -5,7 +5,7 @@ description: "17 open nurse extern, nurse intern and student nurse jobs at Trini
 
 # Trinity Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**17 open, newest first. Updated Dec 25, 2026.**
+**17 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [Trinity Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/trinity-health?utm_source=github&utm_medium=nurse-externship-list).
 

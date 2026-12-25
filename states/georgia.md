@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Georgia (2027)"
-description: "11 open nurse extern, nurse intern and student nurse jobs in Georgia, at Comfort Keepers, Piedmont Healthcare, Tift Regional Health System and others. Updated every day."
+description: "13 open nurse extern, nurse intern and student nurse jobs in Georgia, at Comfort Keepers, Northeast Georgia Health System, Piedmont Healthcare and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Georgia (2027)
 
-**11 open at 7 employers, newest first. Updated Dec 25, 2026.**
+**13 open at 8 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/georgia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -19,6 +19,8 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 | Advocate Health | [Summer Nurse Extern - 2027](https://nursingjobs.now/jobs/advocate-health/summer-nurse-extern-2027?utm_source=github&utm_medium=nurse-externship-list) | Macon, GA | $19/hr | Dec 11 |
 | Children's Healthcare of Atlanta | [Nurse Externship, Nursing Students graduating in May/July 2028](https://nursingjobs.now/jobs/childrens-healthcare-of-atlanta/nurse-externship-nursing-students-graduating-in-may-july-2028?utm_source=github&utm_medium=nurse-externship-list) | Atlanta, GA |  | Dec 1 |
 | Wellstar Health System | [Summer Nurse Extern WMCG](https://nursingjobs.now/jobs/wellstar-health-system/summer-nurse-extern-wmcg?utm_source=github&utm_medium=nurse-externship-list) | Augusta, GA |  | Nov 24 |
+| Northeast Georgia Health System | [2027 Nurse Extern Program](https://nursingjobs.now/jobs/northeast-georgia-health-system/2027-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | GA |  | Nov 23 |
+| Northeast Georgia Health System | [Patient Care Tech - PCT Scholar Summer 2027- Nursing Students at Georgia Gwinnett College GGC](https://nursingjobs.now/jobs/northeast-georgia-health-system/patient-care-tech-pct-scholar-summer-2027-nursing-students-at-georgia-gwinnett-college-ggc?utm_source=github&utm_medium=nurse-externship-list) | GA |  | Nov 20 |
 | Comfort Keepers | [CNA/PCA/Nursing Student](https://nursingjobs.now/jobs/comfort-keepers/cna-pca-nursing-student?utm_source=github&utm_medium=nurse-externship-list) | Smyrna, GA and 1 more place | $15 to $18/hr | Oct 23 |
 | Shepherd Center | [Nurse Extern](https://nursingjobs.now/jobs/shepherd-center/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Atlanta, GA |  | Oct 7 |
 | Tift Regional Health System | [Nurse Extern II - Nursing Students Only](https://nursingjobs.now/jobs/tift-regional-health-system/nurse-extern-ii-nursing-students-only?utm_source=github&utm_medium=nurse-externship-list) | Tifton, GA |  | Sep 28 |

@@ -5,7 +5,7 @@ description: "9 open nurse extern, nurse intern and student nurse jobs at Common
 
 # CommonSpirit Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**9 open, newest first. Updated Dec 25, 2026.**
+**9 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [CommonSpirit Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/commonspirit-health?utm_source=github&utm_medium=nurse-externship-list).
 

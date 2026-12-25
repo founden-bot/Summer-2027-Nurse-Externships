@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Wisconsin (2027)"
-description: "57 open nurse extern, nurse intern and student nurse jobs in Wisconsin, at Advocate Health, Froedtert South, Ascension and others. Updated every day."
+description: "58 open nurse extern, nurse intern and student nurse jobs in Wisconsin, at Advocate Health, Froedtert South, Ascension and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Wisconsin (2027)
 
-**57 open at 14 employers, newest first. Updated Dec 25, 2026.**
+**58 open at 15 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -16,6 +16,7 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 | SSM Health | [Nurse Extern](https://nursingjobs.now/jobs/ssm-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Fond du Lac, WI |  | Dec 21 |
 | ScionHealth | [Nurse Extern](https://nursingjobs.now/jobs/scionhealth/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Watertown, WI and 1 more place |  | Dec 18 |
 | Ascension | [Nursing Intern](https://nursingjobs.now/jobs/ascension/nursing-intern?utm_source=github&utm_medium=nurse-externship-list) | Oshkosh, WI and 2 more places | $17.84 to $21.29/hr | Dec 18 |
+| ThedaCare | [Summer 2027 Nurse Externship](https://nursingjobs.now/jobs/thedacare/summer-2027-nurse-externship?utm_source=github&utm_medium=nurse-externship-list) | WI |  | Dec 17 |
 | Sanford Health | [Sanford Student Nurse Internship Program - Marshfield Medical Center](https://nursingjobs.now/jobs/sanford-health/sanford-student-nurse-internship-program-marshfield-medical-center?utm_source=github&utm_medium=nurse-externship-list) | WI, Marshfield |  | Dec 17 |
 | Beloit Health System | [Student Nurse - Cardiac ICU](https://nursingjobs.now/jobs/beloit-health-system/student-nurse-cardiac-icu?utm_source=github&utm_medium=nurse-externship-list) | Beloit, WI | $20/hr | Dec 15 |
 | Hospital Sisters Health System | [Nurse Extern I](https://nursingjobs.now/jobs/hospital-sisters-health-system/nurse-extern-i?utm_source=github&utm_medium=nurse-externship-list) | Springfield, IL and 8 more places | $18 to $25.20/hr | Dec 14 |

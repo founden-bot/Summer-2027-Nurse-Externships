@@ -247,7 +247,8 @@ def main():
                  f"Read on their own program pages and postings, last checked {day(doc['application_dates']['checked'], year=True)}.**", "",
                  f"The shortest is open for {'a single day' if shortest == 1 else f'{shortest} days'}. Confirm the day and the hour on the hospital's own page before you count on it.", "",
                  f"[Add these dates to your calendar]({link(me['calendar'])}) · [The same dates on NursingJobs.Now]({link(me['dates'])}) · [All {me['what']}](README.md)", "",
-                 f"Dates that hospitals publish later come in by themselves if you subscribe instead: give your calendar app this address (in Google Calendar, Other calendars, From URL): `{SITE}{me['calendar']}`", ""]
+                 f"[Get each week's dates by email]({link(me['dates'])}), free, on Sundays, Tuesdays and Fridays: what opens or closes in the next 7 days.", "",
+                 f"Dates that hospitals publish later come into your calendar by themselves if you subscribe instead: give your calendar app this address (in Google Calendar, Other calendars, From URL): `{SITE}{me['calendar']}`", ""]
         for month, some in months.items():
             lines += [f"## {month}", ""]
             for w in some:

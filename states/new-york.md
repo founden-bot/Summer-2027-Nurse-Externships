@@ -5,7 +5,7 @@ description: "11 open nurse extern, nurse intern and student nurse jobs in New Y
 
 # Nurse externships and student nurse jobs in New York (2027)
 
-**11 open at 9 employers, newest first. Updated Dec 25, 2026.**
+**11 open at 9 employers, newest first. Updated Dec 24, 2026.**
 
 Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -16,7 +16,7 @@ Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nu
 | Access: Supports for Living | [I/DD Nursing Intern](https://nursingjobs.now/jobs/access-supports-for-living/i-dd-nursing-intern?utm_source=github&utm_medium=nurse-externship-list) | Middletown, NY |  | Dec 23 |
 | Rochester Regional Health | [Patient Care Tech - Registered Nursing Student: RGH PCT Float Pool - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/patient-care-tech-registered-nursing-student-rgh-pct-float-pool-rochester-ny?utm_source=github&utm_medium=nurse-externship-list) | Rochester, NY | $20/hr | Dec 14 |
 | NewYork-Presbyterian | [Summer Nurse Extern Full-Time / Summer Program / Rotating Shifts](https://nursingjobs.now/jobs/newyork-presbyterian/summer-nurse-extern-full-time-summer-program-rotating-shifts?utm_source=github&utm_medium=nurse-externship-list) | White Plains, NY | $22 to $26.40/hr | Dec 13 |
-| United Health Services (New York) | [Summer Nurse Extern](https://nursingjobs.now/jobs/united-health-services-new-york/summer-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Johnson City, NY; Norwich +2 more | $19.37 to $28.09/hr | Dec 4 |
+| United Health Services (New York) | [Summer Nurse Extern](https://nursingjobs.now/jobs/united-health-services-new-york/summer-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Johnson City, NY; Norwich, NY; Binghamton, NY | $19.37 to $28.09/hr | Dec 4 |
 | Trinity Health | [Patient Care Tech - NURSING STUDENTS ONLY - Albany, Schenectady, Troy](https://nursingjobs.now/jobs/trinity-health/patient-care-tech-nursing-students-only-albany-schenectady-troy?utm_source=github&utm_medium=nurse-externship-list) | Albany, NY | $17.25 to $25/hr | Dec 3 |
 | Rochester Regional Health | [Patient Care Tech - RN Nursing Student - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/patient-care-tech-rn-nursing-student-rochester-ny?utm_source=github&utm_medium=nurse-externship-list) | Rochester, NY | $20/hr | Dec 2 |
 | Guthrie | [Student Nurse Extern - Full Time Summer 2027](https://nursingjobs.now/jobs/guthrie/student-nurse-extern-full-time-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Binghamton, NY | $17.34 to $24.32/hr | Nov 2 |

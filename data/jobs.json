@@ -1,7 +1,7 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-25",
+ "updated": "2026-12-24",
  "jobs": [
   {
    "hospital": "PIH Health",
@@ -613,7 +613,9 @@
    "hospital": "Unity Health",
    "title": "Nurse Intern L, 6p-6a, PRN, Float Pool",
    "places": [],
-   "states": [],
+   "states": [
+    "AR"
+   ],
    "pay_per_hour": null,
    "start": null,
    "apply_by": null,
@@ -901,7 +903,7 @@
    "hospital": "MUSC Health",
    "title": "Nurse Scholar (Nurse Extern) - 10W Trauma & Spine",
    "places": [
-    "University Hospital"
+    "UNIVERSITY HOSPITAL"
    ],
    "states": [
     "SC"
@@ -916,7 +918,7 @@
    "hospital": "MUSC Health",
    "title": "Nurse Scholar (Nurse Extern) - 10E Orthopedics",
    "places": [
-    "University Hospital"
+    "UNIVERSITY HOSPITAL"
    ],
    "states": [
     "SC"
@@ -1082,7 +1084,9 @@
    "hospital": "ThedaCare",
    "title": "Summer 2027 Nurse Externship",
    "places": [],
-   "states": [],
+   "states": [
+    "WI"
+   ],
    "pay_per_hour": null,
    "start": "Summer 2027",
    "apply_by": null,
@@ -1303,7 +1307,7 @@
    "hospital": "MUSC Health",
    "title": "Nurse Scholar (Nurse Extern) - 8W Neuro Acute Care",
    "places": [
-    "University Hospital"
+    "UNIVERSITY HOSPITAL"
    ],
    "states": [
     "SC"
@@ -1601,10 +1605,11 @@
    "hospital": "Jefferson Health",
    "title": "Nurse Extern & New Grad Nurse Open Houses 2027",
    "places": [
-    "Philadelphia, PA; Camden County +4 more"
+    "Philadelphia, PA; Camden County, NJ; Montgomery County, PA; Northeast Philadelphia, PA; Bucks County, PA"
    ],
    "states": [
-    "PA"
+    "PA",
+    "NJ"
    ],
    "pay_per_hour": null,
    "start": null,
@@ -1845,7 +1850,7 @@
    "hospital": "Denver Health",
    "title": "Nursing Extern 1 (NE1) - Acute Care - Medical/Cardiology",
    "places": [
-    "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO"
+    "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204"
    ],
    "states": [
     "CO"
@@ -2258,7 +2263,7 @@
    "hospital": "Universal Health Services",
    "title": "Nurse Apprentice Program (NAP) - Days",
    "places": [
-    "Grand Rapids, MI"
+    "GRAND RAPIDS, MI"
    ],
    "states": [
     "MI"
@@ -2854,7 +2859,7 @@
    "hospital": "United Health Services (New York)",
    "title": "Summer Nurse Extern",
    "places": [
-    "Johnson City, NY; Norwich +2 more"
+    "Johnson City, NY; Norwich, NY; Binghamton, NY"
    ],
    "states": [
     "NY"
@@ -3305,10 +3310,11 @@
    "hospital": "St. Luke's University Health Network",
    "title": "Patient Care (All Areas) or LPN – St. Luke’s School of Nursing Students",
    "places": [
-    "Bethlehem, PA - 801 Ostrum St; Coaldale +14 more"
+    "Bethlehem, PA - 801 Ostrum St; Coaldale, PA - 360 W Ruddle St; Quakertown, PA - 3000 John Fries Highway; Orwigsburg, PA - 100 Paramount Blvd; Easton, PA - 250 S 21st St; Lehighton, PA - 211 N. 12th St; Allentown, PA - 421 Chew St; Lehighton, PA - 500 St. Luke's Drive; Stroudsburg, PA - 100 St. Lukes Lane; Easton, PA - 1872 St Lukes Blvd; Allentown, PA - 1736 Hamilton St; Phillipsburg, NJ - 185 Roseberry St; Quakertown, PA - 1021 Park Ave; Sellersville, PA - 807 Lawn Avenue; Allentown, PA - 521 Cetronia Rd"
    ],
    "states": [
-    "PA"
+    "PA",
+    "NJ"
    ],
    "pay_per_hour": null,
    "start": null,
@@ -3623,7 +3629,9 @@
    "hospital": "Pioneers Memorial Healthcare District",
    "title": "Nurse Intern Neo-Natal ICU",
    "places": [],
-   "states": [],
+   "states": [
+    "CA"
+   ],
    "pay_per_hour": {
     "low": 30,
     "high": 30
@@ -3796,7 +3804,7 @@
    "hospital": "Universal Health Services",
    "title": "Nurse Extern per Diem Nights",
    "places": [
-    "Palm Beach Gardens, FL"
+    "PALM BEACH GARDENS, FL"
    ],
    "states": [
     "FL"
@@ -3862,7 +3870,9 @@
    "hospital": "Northeast Georgia Health System",
    "title": "2027 Nurse Extern Program",
    "places": [],
-   "states": [],
+   "states": [
+    "GA"
+   ],
    "pay_per_hour": null,
    "start": null,
    "apply_by": null,
@@ -3999,7 +4009,9 @@
    "hospital": "Northeast Georgia Health System",
    "title": "Patient Care Tech - PCT Scholar Summer 2027- Nursing Students at Georgia Gwinnett College GGC",
    "places": [],
-   "states": [],
+   "states": [
+    "GA"
+   ],
    "pay_per_hour": null,
    "start": "Summer 2027",
    "apply_by": null,
@@ -4625,7 +4637,9 @@
    "hospital": "Unity Health",
    "title": "Nurse Intern R, Float Pool, PRN, 6a-6p",
    "places": [],
-   "states": [],
+   "states": [
+    "AR"
+   ],
    "pay_per_hour": null,
    "start": null,
    "apply_by": null,
@@ -4772,7 +4786,9 @@
    "hospital": "Heritage Health",
    "title": "Medical Assistant, LPN, & Registered Nurse Student Placement|Accepting 2027 Students",
    "places": [],
-   "states": [],
+   "states": [
+    "ID"
+   ],
    "pay_per_hour": null,
    "start": null,
    "apply_by": null,
@@ -5455,7 +5471,7 @@
    "hospital": "Universal Health Services",
    "title": "Nurse Extern- Ortho Med/Surg",
    "places": [
-    "West Palm Beach, FL"
+    "WEST PALM BEACH, FL"
    ],
    "states": [
     "FL"
@@ -6128,7 +6144,7 @@
    "hospital": "Tenet Healthcare",
    "title": "Palm Beach Health Network - Nurse Extern Opportunities",
    "places": [
-    "West Palm Beach, FL; Palm Beach Gardens +3 more"
+    "West Palm Beach, FL; Palm Beach Gardens, FL; Delray Beach, FL; Boca Raton, FL"
    ],
    "states": [
     "FL"
@@ -7171,7 +7187,7 @@
    "hospital": "Singing River Health System",
    "title": "Student Nurse Tech (Level 3 and Level 4 Nursing Students) | Part-Time | Flexible Scheduling",
    "places": [
-    "Pascagoula, MS; Gulfport +2 more"
+    "Pascagoula, MS; Gulfport, MS; Ocean Springs, MS"
    ],
    "states": [
     "MS"
@@ -7252,7 +7268,7 @@
    "hospital": "Singing River Health System",
    "title": "Nurse Technician (Level 1 and Level 2 Nursing Students) | Float Pool | Days and Nights Available | Pascagoula, Ocean Springs, or Gulfport Hospital",
    "places": [
-    "Pascagoula, MS; Gulfport +2 more"
+    "Pascagoula, MS; Gulfport, MS; Ocean Springs, MS"
    ],
    "states": [
     "MS"
@@ -7420,7 +7436,9 @@
    "hospital": "Moffitt Cancer Center",
    "title": "Nurse Extern II PRN",
    "places": [],
-   "states": [],
+   "states": [
+    "FL"
+   ],
    "pay_per_hour": null,
    "start": null,
    "apply_by": null,

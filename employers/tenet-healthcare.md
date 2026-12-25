@@ -5,7 +5,7 @@ description: "9 open nurse extern, nurse intern and student nurse jobs at Tenet 
 
 # Tenet Healthcare: nurse extern, nurse intern and student nurse jobs (2027)
 
-**9 open, newest first. Updated Dec 25, 2026.**
+**9 open, newest first. Updated Dec 24, 2026.**
 
 Read from its own job site. [Tenet Healthcare on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/tenet-healthcare?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -18,7 +18,7 @@ Read from its own job site. [Tenet Healthcare on NursingJobs.Now](https://nursin
 | Tenet Healthcare | [Nurse Extern Program](https://nursingjobs.now/jobs/tenet-healthcare/nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | Rock Hill, SC; Fort Mill, SC |  | Nov 2 |
 | Tenet Healthcare | [West Boca Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/west-boca-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | Boca Raton, FL |  | Oct 27 |
 | Tenet Healthcare | [St. Mary's Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/st-mary-s-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | West Palm Beach, FL |  | Oct 27 |
-| Tenet Healthcare | [Palm Beach Health Network - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-health-network-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | West Palm Beach, FL; Palm Beach Gardens +3 more |  | Oct 27 |
+| Tenet Healthcare | [Palm Beach Health Network - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-health-network-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | West Palm Beach, FL; Palm Beach Gardens, FL; Delray Beach, FL; Boca Raton, FL |  | Oct 27 |
 | Tenet Healthcare | [Good Samaritan Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/good-samaritan-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | West Palm Beach, FL |  | Oct 27 |
 | Tenet Healthcare | [Delray Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/delray-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | Delray Beach, FL |  | Oct 27 |
 | Tenet Healthcare | [Palm Beach Gardens Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-gardens-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | Palm Beach Gardens, FL |  | Oct 7 |
