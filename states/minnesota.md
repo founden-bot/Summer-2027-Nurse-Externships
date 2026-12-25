@@ -1,0 +1,23 @@
+---
+title: "Nurse externships and student nurse jobs in Minnesota (2027)"
+description: "8 open nurse extern, nurse intern and student nurse jobs in Minnesota, at Fairview Health Services, Mayo Clinic, UnitedHealth Group and others. Updated every day."
+---
+
+# Nurse externships and student nurse jobs in Minnesota (2027)
+
+**8 open at 4 employers, newest first. Updated Dec 25, 2026.**
+
+Read from the hospitals' own job sites. [Minnesota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/minnesota?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+| Employer | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Welia Health | [Student Nurse Intern](https://nursingjobs.now/jobs/welia-health/student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Mora, MN |  | Dec 8 |
+| UnitedHealth Group | [Clinical Remediation Nurse Intern](https://nursingjobs.now/jobs/unitedhealth-group/clinical-remediation-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Eden Prairie, MN | $18 to $24/hr | Nov 30 |
+| Fairview Health Services | [Summer Nurse Intern](https://nursingjobs.now/jobs/fairview-health-services/summer-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Grand Rapids, MN | $22/hr | Nov 11 |
+| Mayo Clinic | [Summer III Student Nurse Internship](https://nursingjobs.now/jobs/mayo-clinic/summer-iii-student-nurse-internship?utm_source=github&utm_medium=nurse-externship-list) | Rochester, MN | $23.30/hr | Nov 2 |
+| Mayo Clinic | [SWMN Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/swmn-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | Mankato, MN | $23.30/hr | Nov 2 |
+| Mayo Clinic | [SEMN Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/semn-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | Austin, MN and 1 more place | $23.30/hr | Nov 2 |
+| Fairview Health Services | [Summer Nurse Intern 2027 - TCU/LTC Lake City, MN](https://nursingjobs.now/jobs/fairview-health-services/summer-nurse-intern-2027-tcu-ltc-lake-city-mn?utm_source=github&utm_medium=nurse-externship-list) | Lake City, MN | $24/hr | Nov 2 |
+| Fairview Health Services | [Summer Nurse Intern 2027 - Ebenezer TCU](https://nursingjobs.now/jobs/fairview-health-services/summer-nurse-intern-2027-ebenezer-tcu?utm_source=github&utm_medium=nurse-externship-list) | Burnsville, MN | $24/hr | Nov 2 |

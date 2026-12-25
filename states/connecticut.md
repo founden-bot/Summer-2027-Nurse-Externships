@@ -1,0 +1,22 @@
+---
+title: "Nurse externships and student nurse jobs in Connecticut (2027)"
+description: "7 open nurse extern, nurse intern and student nurse jobs in Connecticut, at Hartford HealthCare, Trinity Health. Updated every day."
+---
+
+# Nurse externships and student nurse jobs in Connecticut (2027)
+
+**7 open at 2 employers, newest first. Updated Dec 25, 2026.**
+
+Read from the hospitals' own job sites. [Connecticut on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/connecticut?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+| Employer | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Hartford HealthCare | [Student Nursing Technician - Per Diem](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Meriden, CT and 1 more place |  | Dec 7 |
+| Hartford HealthCare | [Student Nursing Technician](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician?utm_source=github&utm_medium=nurse-externship-list) | Bridgeport, CT |  | Nov 27 |
+| Hartford HealthCare | [Student Nursing Technician (SNT) - Shea](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician-snt-shea?utm_source=github&utm_medium=nurse-externship-list) | Willimantic, CT |  | Nov 25 |
+| Trinity Health | [Student Nurse Internship Program](https://nursingjobs.now/jobs/trinity-health/student-nurse-internship-program?utm_source=github&utm_medium=nurse-externship-list) | Hartford, CT | $20/hr | Nov 23 |
+| Trinity Health | [Student Nurse Internship](https://nursingjobs.now/jobs/trinity-health/student-nurse-internship?utm_source=github&utm_medium=nurse-externship-list) | Waterbury, CT | $17.50 to $23.80/hr | Nov 23 |
+| Hartford HealthCare | [Student Nurse Tech (Per Diem) - Med Surg](https://nursingjobs.now/jobs/hartford-healthcare/student-nurse-tech-per-diem-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Bridgeport, CT |  | Nov 10 |
+| Hartford HealthCare | [2027 Summer Student Nurse Intern Program](https://nursingjobs.now/jobs/hartford-healthcare/2027-summer-student-nurse-intern-program?utm_source=github&utm_medium=nurse-externship-list) | Hartford, CT |  | Oct 15 |

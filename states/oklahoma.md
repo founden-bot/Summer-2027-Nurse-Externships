@@ -1,0 +1,19 @@
+---
+title: "Nurse externships and student nurse jobs in Oklahoma (2027)"
+description: "4 open nurse extern, nurse intern and student nurse jobs in Oklahoma, at Mercy, Universal Health Services. Updated every day."
+---
+
+# Nurse externships and student nurse jobs in Oklahoma (2027)
+
+**4 open at 2 employers, newest first. Updated Dec 25, 2026.**
+
+Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+| Employer | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Universal Health Services | [Nurse Tech - RN Student- Med Surg - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | ENID, OK |  | Dec 10 |
+| Universal Health Services | [Nurse Tech - RN Student - Stepdown - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-stepdown-prn?utm_source=github&utm_medium=nurse-externship-list) | ENID, OK |  | Dec 10 |
+| Mercy | [Mercy OKC Summer Externship Program - Open to December 2027 & May 2028 RN Graduates](https://nursingjobs.now/jobs/mercy/mercy-okc-summer-externship-program-open-to-december-2027-may-2028-rn-graduates?utm_source=github&utm_medium=nurse-externship-list) | Mercy Hospital Oklahoma City | $18/hr | Dec 8 |
+| Mercy | [Nurse Intern (Non-Exempt)](https://nursingjobs.now/jobs/mercy/nurse-intern-non-exempt?utm_source=github&utm_medium=nurse-externship-list) | Mercy Hospital Oklahoma City |  | Nov 2 |

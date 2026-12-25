@@ -1,0 +1,20 @@
+---
+title: "Mayo Clinic: nurse extern, nurse intern and student nurse jobs (2027)"
+description: "5 open nurse extern, nurse intern and student nurse jobs at Mayo Clinic. Updated every day."
+---
+
+# Mayo Clinic: nurse extern, nurse intern and student nurse jobs (2027)
+
+**5 open, newest first. Updated Dec 25, 2026.**
+
+Read from its own job site. [Mayo Clinic on NursingJobs.Now](https://nursingjobs.now/employers/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list).
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other employers](../README.md#by-employer)
+
+| Employer | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Mayo Clinic | [Summer III Student Nurse Internship](https://nursingjobs.now/jobs/mayo-clinic/summer-iii-student-nurse-internship?utm_source=github&utm_medium=nurse-externship-list) | Rochester, MN | $23.30/hr | Nov 2 |
+| Mayo Clinic | [SWWI - Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/swwi-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | La Crosse, WI | $22.05/hr | Nov 2 |
+| Mayo Clinic | [SWMN Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/swmn-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | Mankato, MN | $23.30/hr | Nov 2 |
+| Mayo Clinic | [SEMN Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/semn-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | Austin, MN and 1 more place | $23.30/hr | Nov 2 |
+| Mayo Clinic | [NWWI Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/nwwi-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | Eau Claire, WI | $22.05/hr | Nov 2 |

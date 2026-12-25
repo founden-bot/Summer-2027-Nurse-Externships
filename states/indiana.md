@@ -1,0 +1,26 @@
+---
+title: "Nurse externships and student nurse jobs in Indiana (2027)"
+description: "11 open nurse extern, nurse intern and student nurse jobs in Indiana, at Reid Health, Good Samaritan Hospital (Vincennes), Franciscan Health and others. Updated every day."
+---
+
+# Nurse externships and student nurse jobs in Indiana (2027)
+
+**11 open at 5 employers, newest first. Updated Dec 25, 2026.**
+
+Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/indiana?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
+
+| Employer | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| CHS (Community Health Systems) | [Student Nurse Intern PRN House Rotation](https://nursingjobs.now/jobs/chs-community-health-systems/student-nurse-intern-prn-house-rotation?utm_source=github&utm_medium=nurse-externship-list) | Fort Wayne, IN |  | Dec 21 |
+| Good Samaritan Hospital (Vincennes) | [Summer Student Nurse Intern Program](https://nursingjobs.now/jobs/good-samaritan-hospital-vincennes/summer-student-nurse-intern-program?utm_source=github&utm_medium=nurse-externship-list) | Vincennes, IN |  | Dec 16 |
+| Reid Health | [Student Nurse Technician](https://nursingjobs.now/jobs/reid-health/student-nurse-technician?utm_source=github&utm_medium=nurse-externship-list) | Reid Health Main Campus |  | Nov 25 |
+| Franciscan Health | [Student Nurse Extern](https://nursingjobs.now/jobs/franciscan-health/student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Indianapolis, IN |  | Nov 5 |
+| Franciscan Health | [Franciscan Nurse Internship Indianapolis or Mooresville](https://nursingjobs.now/jobs/franciscan-health/franciscan-nurse-internship-indianapolis-or-mooresville?utm_source=github&utm_medium=nurse-externship-list) | Indianapolis, IN |  | Oct 28 |
+| Marion Health | [Student Nurse Intern](https://nursingjobs.now/jobs/marion-health/student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Marion, IN |  | Oct 19 |
+| Reid Health | [Student Nurse Technician-4](https://nursingjobs.now/jobs/reid-health/student-nurse-technician-4?utm_source=github&utm_medium=nurse-externship-list) | Reid Health Main Campus |  | Jun 5 |
+| Reid Health | [Student Nurse Technician-Float](https://nursingjobs.now/jobs/reid-health/student-nurse-technician-float?utm_source=github&utm_medium=nurse-externship-list) | Reid Health Main Campus |  | Jun 2 |
+| Reid Health | [Student Nurse Technician PRN](https://nursingjobs.now/jobs/reid-health/student-nurse-technician-prn?utm_source=github&utm_medium=nurse-externship-list) | Reid Health Main Campus |  | May 15 |
+| Good Samaritan Hospital (Vincennes) | [Student Nurse Extern](https://nursingjobs.now/jobs/good-samaritan-hospital-vincennes/student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Vincennes, IN |  | May 8 |
+| Good Samaritan Hospital (Vincennes) | [Advanced Student Nurse Extern](https://nursingjobs.now/jobs/good-samaritan-hospital-vincennes/advanced-student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Vincennes, IN |  | May 8 |

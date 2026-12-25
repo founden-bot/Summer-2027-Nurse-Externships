@@ -1,0 +1,20 @@
+---
+title: "Saint Luke's Health System: nurse extern, nurse intern and student nurse jobs (2027)"
+description: "5 open nurse extern, nurse intern and student nurse jobs at Saint Luke's Health System. Updated every day."
+---
+
+# Saint Luke's Health System: nurse extern, nurse intern and student nurse jobs (2027)
+
+**5 open, newest first. Updated Dec 25, 2026.**
+
+Read from its own job site. [Saint Luke's Health System on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/saint-lukes-health-system?utm_source=github&utm_medium=nurse-externship-list).
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other employers](../README.md#by-employer)
+
+| Employer | Job | Where | Pay in the posting | Posted |
+|---|---|---|---|---|
+| Saint Luke's Health System | [Nursing Intern - Surgical Care](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-surgical-care?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's Hospital / 4401 Wornall Rd / Kansas City / MO |  | Dec 22 |
+| Saint Luke's Health System | [Nursing Intern, Medical Specialty](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-medical-specialty?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's East Hospital / 100 NE Saint Lukes Blvd / Lees Summit / MO |  | Dec 18 |
+| Saint Luke's Health System | [Nursing Intern - Pulmonary](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-pulmonary?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's Hospital / 4401 Wornall Rd / Kansas City / MO |  | Dec 16 |
+| Saint Luke's Health System | [Nurse Intern - CVRU](https://nursingjobs.now/jobs/saint-lukes-health-system/nurse-intern-cvru?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's East Hospital / 100 NE Saint Lukes Blvd / Lees Summit / MO |  | Dec 9 |
+| Saint Luke's Health System | [Nursing Intern- Medical Telemetry](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-medical-telemetry?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's North Hospital / 5830 NW Barry Rd / Kansas City / MO |  | Nov 24 |
