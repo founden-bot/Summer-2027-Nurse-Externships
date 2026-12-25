@@ -247,7 +247,7 @@ def main():
                   "start": j["start"]["label"] if j.get("start") else None, "posted": j["posted"], "url": link(j["url"])} for j in jobs],
     }, indent=1, ensure_ascii=False) + "\n"
     pages = f"https://{OWNER}.github.io/{me['repo']}/"
-    written["data/pages.txt"] = "\n".join([pages] + sorted(pages + p[:-3] for p in written if p.endswith(".md") and p != "README.md")) + "\n"
+    written["data/pages.txt"] = "\n".join([pages] + sorted(pages + p[:-3] + ".html" for p in written if p.endswith(".md") and p != "README.md")) + "\n"
 
     for path, body in written.items():
         full = os.path.join(ROOT, path)
