@@ -274,6 +274,8 @@ def main():
         f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
         *([f"- When hospitals take applications: [{me['dates_title']}](application-dates.md), {len(dates)} windows"] if dates else []),
         f"- New jobs by email, once a week: [nursingjobs.now/alerts]({link('/alerts')})",
+        f"- 376 practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/{OWNER}/nursing-practice-questions)",
+        f"- Before you sign: [what a contract can make a nurse pay back, state by state](https://github.com/{OWNER}/us-nurse-contract-laws)",
         "- The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)", "",
     ]
     if starts:
