@@ -5,7 +5,7 @@ description: "10 open nurse extern, nurse intern and student nurse jobs in Texas
 
 # Nurse externships and student nurse jobs in Texas (2027)
 
-**10 open at 8 employers, newest first. Updated Dec 24, 2026.**
+**10 open at 8 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/texas?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

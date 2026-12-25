@@ -5,7 +5,7 @@ description: "21 open nurse extern, nurse intern and student nurse jobs at Unive
 
 # Universal Health Services: nurse extern, nurse intern and student nurse jobs (2027)
 
-**21 open, newest first. Updated Dec 24, 2026.**
+**21 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Universal Health Services on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/universal-health-services?utm_source=github&utm_medium=nurse-externship-list).
 

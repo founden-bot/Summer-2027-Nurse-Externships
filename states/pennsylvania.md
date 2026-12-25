@@ -5,7 +5,7 @@ description: "31 open nurse extern, nurse intern and student nurse jobs in Penns
 
 # Nurse externships and student nurse jobs in Pennsylvania (2027)
 
-**31 open at 9 employers, newest first. Updated Dec 24, 2026.**
+**31 open at 9 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

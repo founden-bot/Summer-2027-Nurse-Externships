@@ -5,7 +5,7 @@ description: "1 open nurse extern, nurse intern and student nurse jobs in Alaska
 
 # Nurse externships and student nurse jobs in Alaska (2027)
 
-**1 open at 1 employer, newest first. Updated Dec 24, 2026.**
+**1 open at 1 employer, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites.
 

@@ -5,7 +5,7 @@ description: "10 open nurse extern, nurse intern and student nurse jobs in Idaho
 
 # Nurse externships and student nurse jobs in Idaho (2027)
 
-**10 open at 3 employers, newest first. Updated Dec 24, 2026.**
+**10 open at 3 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Idaho on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/idaho?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

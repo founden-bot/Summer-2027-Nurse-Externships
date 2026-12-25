@@ -5,7 +5,7 @@ description: "16 open nurse extern, nurse intern and student nurse jobs in West 
 
 # Nurse externships and student nurse jobs in West Virginia (2027)
 
-**16 open at 2 employers, newest first. Updated Dec 24, 2026.**
+**16 open at 2 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/west-virginia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

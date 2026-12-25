@@ -2,7 +2,7 @@
 
 Paid jobs for nursing students at US hospitals: nurse externships, nurse internships and student nurse positions. You work on a hospital unit beside a registered nurse, most often in the summer before your last year.
 
-**512 open jobs at 168 hospitals and care companies in 43 states. Updated Dec 24, 2026.**
+**512 open jobs at 168 hospitals and care companies in 43 states. Updated Dec 25, 2026.**
 
 [NursingJobs.Now](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list) reads the hospitals' own job sites every night and this list follows once a day. A job is added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it (169 of them do).
 
@@ -11,7 +11,7 @@ Read the job page before you apply: which clinical courses you must have finishe
 48 of these jobs are at 13 employers whose own job sites are down since the iCIMS outage of December 17, 2026. They stay here as last read, and [this list](https://github.com/founden-bot/icims-outage-hospitals) says how to apply meanwhile.
 
 - Graduating in 2027? New grad RN jobs and nurse residencies have their own list: [New Grad Nurse Jobs and Nurse Residencies, 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
-- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 16 windows
+- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 29 windows
 - New jobs by email, once a week: [nursingjobs.now/alerts](https://nursingjobs.now/alerts?utm_source=github&utm_medium=nurse-externship-list)
 - The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)
 
@@ -31,22 +31,22 @@ Only the jobs whose title names a start are counted here.
 
 ## Application dates ahead
 
-The nearest 12 of 16. [Every date, with what each program asks](application-dates.md).
+The nearest 12 of 29. [Every date, with what each program asks](application-dates.md).
 
 | Hospital | Apply | Starts |
 |---|---|---|
 | [OSF HealthCare](https://nursingjobs.now/nurse-residency-programs/osf-healthcare?utm_source=github&utm_medium=nurse-externship-list), Peoria, IL | open now, until Dec 25, 2026 | May 17, 2027 |
+| [Nemours Children's Health](https://nursingjobs.now/nurse-residency-programs/nemours?utm_source=github&utm_medium=nurse-externship-list), Wilmington, DE | by Dec 30, 2026 |  |
+| [Mayo Clinic](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list) | by Dec 31, 2026 |  |
+| [Trinity Health](https://nursingjobs.now/nurse-residency-programs/trinity-health?utm_source=github&utm_medium=nurse-externship-list) | by Dec 31, 2026 |  |
 | [Dayton Children's Hospital](https://nursingjobs.now/nurse-residency-programs/dayton-childrens-hospital?utm_source=github&utm_medium=nurse-externship-list), Dayton, OH | by Jan 4, 2027 | May 17, 2027 |
+| [UW Health](https://nursingjobs.now/jobs/uw-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list), Madison, WI | by Jan 4, 2027 |  |
+| [AnMed](https://nursingjobs.now/jobs/anmed/summer-nurse-extern-summer-only?utm_source=github&utm_medium=nurse-externship-list), Anderson, SC | by Jan 8, 2027 |  |
 | [UnityPoint Health - Meriter](https://nursingjobs.now/nurse-residency-programs/unitypoint-health?utm_source=github&utm_medium=nurse-externship-list), Madison, WI | open now, until Jan 10, 2027 | May 25, 2027 |
 | [Hunterdon Health](https://nursingjobs.now/nurse-residency-programs/hunterdon-health-care-system?utm_source=github&utm_medium=nurse-externship-list), Flemington, NJ | open now, until Jan 15, 2027 | May 25, 2027 |
 | [Northwestern Medicine](https://nursingjobs.now/nurse-residency-programs/northwestern-medicine?utm_source=github&utm_medium=nurse-externship-list), Chicago, IL | open now, until Jan 15, 2027 | May 26, 2027 |
 | [UVA Community Health](https://nursingjobs.now/nurse-residency-programs/uva-health?utm_source=github&utm_medium=nurse-externship-list), Culpeper, Haymarket and Manassas, VA | open now, until Jan 15, 2027 | June 14, 2027 |
-| [VA Southern Arizona](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), Tucson, AZ | by Feb 1, 2027 | late May 2027 |
-| [VA Cincinnati](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), Cincinnati, OH | by Feb 12, 2027 | June 2027 |
-| [VA Milwaukee](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), Milwaukee, WI | by Feb 14, 2027 | early June 2027 |
-| [VA Northeast Ohio](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), Cleveland, OH | Jan 1, 2027 to Jan 31, 2027 | June 2027 |
-| [Northwell Health](https://nursingjobs.now/nurse-residency-programs/northwell-health?utm_source=github&utm_medium=nurse-externship-list), New York area | Jan 3, 2027 to Jan 8, 2027 | June 4, 2027 |
-| [UC San Diego Health](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates), San Diego, CA | from Jan 4, 2027 | summer 2027 |
+| [Guthrie](https://nursingjobs.now/jobs/guthrie/student-nurse-extern-full-time-summer-2027?utm_source=github&utm_medium=nurse-externship-list), Binghamton, NY | by Jan 17, 2027 | Summer 2027 |
 
 ## Guides
 
@@ -54,6 +54,8 @@ The nearest 12 of 16. [Every date, with what each program asks](application-date
 - [Hospitals that help pay for nursing school](https://nursingjobs.now/tuition-reimbursement-and-student-loan-help?utm_source=github&utm_medium=nurse-externship-list)
 - [Hospitals hiring nursing assistants, a common first job in nursing school](https://nursingjobs.now/hospitals-hiring-cnas?utm_source=github&utm_medium=nurse-externship-list)
 - [Free NCLEX-RN practice questions with sourced answers](https://nursingjobs.now/nclex-practice-questions?utm_source=github&utm_medium=nurse-externship-list)
+- [216 dosage calculation practice problems, solved step by step](https://nursingjobs.now/dosage-calculation-practice?utm_source=github&utm_medium=nurse-externship-list)
+- [Nursing note examples for clinical paperwork, with blank versions](https://nursingjobs.now/nursing-note-examples?utm_source=github&utm_medium=nurse-externship-list)
 
 ## The newest 400 jobs
 

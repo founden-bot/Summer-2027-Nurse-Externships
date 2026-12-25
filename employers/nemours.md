@@ -5,7 +5,7 @@ description: "5 open nurse extern, nurse intern and student nurse jobs at Nemour
 
 # Nemours Children's Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**5 open, newest first. Updated Dec 24, 2026.**
+**5 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Nemours Children's Health on NursingJobs.Now](https://nursingjobs.now/employers/nemours?utm_source=github&utm_medium=nurse-externship-list).
 

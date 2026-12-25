@@ -1,11 +1,11 @@
 ---
 title: "Nurse Externship Application Dates for Summer 2027"
-description: "When UC San Diego Health, Children's Health, Dayton Children's Hospital and others take applications: 16 windows with first day, last day and start date."
+description: "When UC San Diego Health, AnMed, Carilion Clinic and others take applications: 29 windows with first day, last day and start date."
 ---
 
 # Nurse Externship Application Dates for Summer 2027
 
-**16 application windows at 15 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 25, 2026.**
+**29 application windows at 28 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 25, 2026.**
 
 The shortest is open for 5 days. Confirm the day and the hour on the hospital's own page before you count on it.
 
@@ -18,13 +18,26 @@ Dates that hospitals publish later come into your calendar by themselves if you 
 ## Open now
 
 - **[OSF HealthCare](https://nursingjobs.now/nurse-residency-programs/osf-healthcare?utm_source=github&utm_medium=nurse-externship-list)**, Peoria, IL: Open now, until Dec 25, 2026. Starts May 17, 2027. For students who are seniors in fall 2027, with a 2.5 GPA and a current American Heart Association BLS card. Ends July 23.
+- **[Nemours Children's Health](https://nursingjobs.now/nurse-residency-programs/nemours?utm_source=github&utm_medium=nurse-externship-list)**, Wilmington, DE: By Dec 30, 2026. 5 open jobs close on this day.
+- **[Mayo Clinic](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list)**: By Dec 31, 2026. 5 open jobs close on this day.
+- **[Trinity Health](https://nursingjobs.now/nurse-residency-programs/trinity-health?utm_source=github&utm_medium=nurse-externship-list)**: By Dec 31, 2026. 2 open jobs close on this day.
 - **[Dayton Children's Hospital](https://nursingjobs.now/nurse-residency-programs/dayton-childrens-hospital?utm_source=github&utm_medium=nurse-externship-list)**, Dayton, OH: By Jan 4, 2027. Starts May 17, 2027. Only for Wright State and Cedarville students who graduate by spring 2028. Two faculty references are due the same day, by noon. Ends July 16.
+- **[UW Health](https://nursingjobs.now/jobs/uw-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list)**, Madison, WI: By Jan 4, 2027. Nurse Extern
+- **[AnMed](https://nursingjobs.now/jobs/anmed/summer-nurse-extern-summer-only?utm_source=github&utm_medium=nurse-externship-list)**, Anderson, SC: By Jan 8, 2027. Summer Nurse Extern (summer only)
 - **[UnityPoint Health - Meriter](https://nursingjobs.now/nurse-residency-programs/unitypoint-health?utm_source=github&utm_medium=nurse-externship-list)**, Madison, WI: Open now, until Jan 10, 2027. Starts May 25, 2027. For students who graduate in December 2027 or May 2028, with one acute care clinical done. Ends July 31.
 - **[Hunterdon Health](https://nursingjobs.now/nurse-residency-programs/hunterdon-health-care-system?utm_source=github&utm_medium=nurse-externship-list)**, Flemington, NJ: Open now, until Jan 15, 2027. Starts May 25, 2027. For rising seniors in ADN or BSN programs whose core clinicals are done by spring 2027. Ends July 24.
 - **[Northwestern Medicine](https://nursingjobs.now/nurse-residency-programs/northwestern-medicine?utm_source=github&utm_medium=nurse-externship-list)**, Chicago, IL: Open now, until Jan 15, 2027. Starts May 26, 2027. Pays $17.05 to $25.00 an hour, in 12-hour day or night shifts.
 - **[UVA Community Health](https://nursingjobs.now/nurse-residency-programs/uva-health?utm_source=github&utm_medium=nurse-externship-list)**, Culpeper, Haymarket and Manassas, VA: Open now, until Jan 15, 2027. Starts June 14, 2027. Eight weeks in Culpeper, Haymarket or Manassas, for students who graduate between December 2027 and May 2028. Offers go out as applications arrive.
+- **[Guthrie](https://nursingjobs.now/jobs/guthrie/student-nurse-extern-full-time-summer-2027?utm_source=github&utm_medium=nurse-externship-list)**, Binghamton, NY: By Jan 17, 2027. Starts Summer 2027. Student Nurse Extern - Full Time Summer 2027
+- **[Franciscan Health](https://nursingjobs.now/jobs/franciscan-health/student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list)**, Indianapolis: By Jan 25, 2027. Student Nurse Extern
+- **[Northern Light Health](https://nursingjobs.now/jobs/northern-light-health/nursing-student-extern-cna?utm_source=github&utm_medium=nurse-externship-list)**, Bangor, ME: By Jan 29, 2027. Nursing Student Extern/CNA
+- **[Hartford HealthCare](https://nursingjobs.now/jobs/hartford-healthcare/2027-summer-student-nurse-intern-program?utm_source=github&utm_medium=nurse-externship-list)**, Hartford, CT: By Jan 31, 2027. Starts Summer 2027. 2027 Summer Student Nurse Intern Program
+- **[Centra Health](https://nursingjobs.now/jobs/centra-health/2027-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list)**, Lynchburg, VA: By Feb 1, 2027. 2027 Nurse Extern Program
 - **[VA Southern Arizona](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates)**, Tucson, AZ: By Feb 1, 2027. Starts late May 2027. VA-STEP, ten paid weeks for BSN students who finish their junior year by then, with a GPA of 3.0. For US citizens.
 - **[VA Cincinnati](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates)**, Cincinnati, OH: By Feb 12, 2027. Starts June 2027. VA-STEP, ten weeks at 80% of a new nurse's pay, for BSN students with a GPA of 3.5 who have finished their junior year. For US citizens.
+- **[Carilion Clinic](https://nursingjobs.now/jobs/carilion-clinic/summer-soar-nurse-externship?utm_source=github&utm_medium=nurse-externship-list)**, Roanoke, VA: By Feb 13, 2027. Summer SOAR Nurse Externship
+- **[ChristianaCare](https://nursingjobs.now/jobs/christianacare/summer-only-or-year-round-nurse-extern-cecil-newark-and-wilmington-available?utm_source=github&utm_medium=nurse-externship-list)**, Wilmington, DE: By Feb 14, 2027. Summer Only OR Year- Round Nurse Extern (Cecil, Newark and Wilmington Available)
+- **[Magnolia Regional Health Center](https://nursingjobs.now/jobs/magnolia-regional-health-center/nursing-extern?utm_source=github&utm_medium=nurse-externship-list)**, Corinth, MS: By Feb 14, 2027. Nursing Extern
 - **[VA Milwaukee](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates)**, Milwaukee, WI: By Feb 14, 2027. Starts early June 2027. VA-STEP, ten weeks at 80% of a new nurse's pay, for BSN students about to enter their senior year, with a GPA of 3.0. For US citizens.
 
 ## Opening in January 2027

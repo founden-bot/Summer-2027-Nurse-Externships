@@ -5,7 +5,7 @@ description: "4 open nurse extern, nurse intern and student nurse jobs in Massac
 
 # Nurse externships and student nurse jobs in Massachusetts (2027)
 
-**4 open at 3 employers, newest first. Updated Dec 24, 2026.**
+**4 open at 3 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

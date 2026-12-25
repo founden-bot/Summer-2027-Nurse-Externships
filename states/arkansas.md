@@ -5,7 +5,7 @@ description: "8 open nurse extern, nurse intern and student nurse jobs in Arkans
 
 # Nurse externships and student nurse jobs in Arkansas (2027)
 
-**8 open at 5 employers, newest first. Updated Dec 24, 2026.**
+**8 open at 5 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Arkansas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/arkansas?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

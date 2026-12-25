@@ -5,7 +5,7 @@ description: "8 open nurse extern, nurse intern and student nurse jobs at GBMC H
 
 # GBMC HealthCare: nurse extern, nurse intern and student nurse jobs (2027)
 
-**8 open, newest first. Updated Dec 24, 2026.**
+**8 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [GBMC HealthCare on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/gbmc-healthcare?utm_source=github&utm_medium=nurse-externship-list).
 

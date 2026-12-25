@@ -5,7 +5,7 @@ description: "5 open nurse extern, nurse intern and student nurse jobs in Colora
 
 # Nurse externships and student nurse jobs in Colorado (2027)
 
-**5 open at 5 employers, newest first. Updated Dec 24, 2026.**
+**5 open at 5 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/colorado?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

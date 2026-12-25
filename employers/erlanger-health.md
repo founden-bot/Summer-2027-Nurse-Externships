@@ -5,7 +5,7 @@ description: "9 open nurse extern, nurse intern and student nurse jobs at Erlang
 
 # Erlanger Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**9 open, newest first. Updated Dec 24, 2026.**
+**9 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Erlanger Health on NursingJobs.Now](https://nursingjobs.now/employers/erlanger-health?utm_source=github&utm_medium=nurse-externship-list).
 
