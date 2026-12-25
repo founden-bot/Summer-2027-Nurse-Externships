@@ -20,6 +20,7 @@ SOURCE = os.environ.get("SOURCE", "https://nursingjobs.now/new-grad-nurse-jobs.j
 SITE = "https://nursingjobs.now"
 OWNER = "founden-bot"
 OUTAGE_LIST = f"https://github.com/{OWNER}/icims-outage-hospitals"
+LAWS = f"https://raw.githubusercontent.com/{OWNER}/us-nurse-contract-laws/main/laws.json"
 ROOT = os.environ.get("ROOT", os.path.dirname(os.path.abspath(__file__)))
 
 FEWEST = 100        # fewer rows than this is a broken file, not a list
@@ -137,6 +138,16 @@ def slug(label):
     return re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
 
 
+def states_with_contract_law():
+    """The states whose own rules on money back our open table holds; none when it cannot be read, so the list still goes out."""
+    try:
+        with urllib.request.urlopen(LAWS, timeout=30) as r:
+            return {law["state_code"] for law in json.load(r)["laws"]} - {"US"}
+    except (OSError, ValueError, KeyError) as e:
+        print("contract laws not read:", e)
+        return set()
+
+
 def main():
     kind = os.environ.get("LIST")
     if kind not in LISTS:
@@ -203,15 +214,17 @@ def main():
     outage = [f"{at_down} of these jobs are at {len(down)} employers whose own job sites are down since the iCIMS outage of December 17, 2026. "
               f"They stay here as last read, and [this list]({OUTAGE_LIST}) says how to apply meanwhile.", ""] if down else []
 
+    lawful = states_with_contract_law()
     for code, some in ranked:
         s = states[code]
         who = employers_of(some)
         n = len(some)
+        sign = [f"Before you sign: [what {s['name']} law lets an employer ask back from a nurse who leaves](https://{OWNER}.github.io/us-nurse-contract-laws/states/{s['slug']}.html).", ""] if code in lawful else []
         more = f" [{s['name']} on NursingJobs.Now]({link(s['url'])}) has the same jobs with pay and filters." if s["url"] else ""
         page(f"states/{s['slug']}.md", f"{me['group']} in {s['name']} (2027)",
              f"{n} open {me['what']} in {s['name']}, at {names(who, 3)}. Updated every day.",
              [f"**{n} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
-              f"Read from the hospitals' own job sites.{more}", "", f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
+              f"Read from the hospitals' own job sites.{more}", "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
     for key, some in big:
         name = some[0]["employer"]
         n = len(some)
@@ -274,7 +287,7 @@ def main():
         f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
         *([f"- When hospitals take applications: [{me['dates_title']}](application-dates.md), {len(dates)} windows"] if dates else []),
         f"- New jobs by email, once a week: [nursingjobs.now/alerts]({link('/alerts')})",
-        f"- 376 practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/{OWNER}/nursing-practice-questions)",
+        f"- Practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/{OWNER}/nursing-practice-questions)",
         f"- Before you sign: [what a contract can make a nurse pay back, state by state](https://github.com/{OWNER}/us-nurse-contract-laws)",
         "- The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)", "",
     ]
