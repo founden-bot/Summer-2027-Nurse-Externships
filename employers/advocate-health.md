@@ -1,11 +1,11 @@
 ---
 title: "Advocate Health: nurse extern, nurse intern and student nurse jobs (2027)"
-description: "40 open nurse extern, nurse intern and student nurse jobs at Advocate Health. Updated every day."
+description: "39 open nurse extern, nurse intern and student nurse jobs at Advocate Health. Updated every day."
 ---
 
 # Advocate Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**40 open, newest first. Updated Dec 25, 2026.**
+**39 open, newest first. Updated Dec 25, 2026.**
 
 Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/advocate-health?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -52,4 +52,3 @@ Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursing
 | Advocate Health | [Student Nurse Extern Summer 2027 - Atrium Health Cleveland/Kings Mountain](https://nursingjobs.now/jobs/advocate-health/student-nurse-extern-summer-2027-atrium-health-cleveland-kings-mountain?utm_source=github&utm_medium=nurse-externship-list) | Shelby, NC | $19.80 to $29.70/hr | Oct 12 |
 | Advocate Health | [Student Nurse Extern Summer 2027 - Atrium Health Carolinas Rehabilitation](https://nursingjobs.now/jobs/advocate-health/student-nurse-extern-summer-2027-atrium-health-carolinas-rehabilitation?utm_source=github&utm_medium=nurse-externship-list) | Concord, NC | $19.80 to $29.70/hr | Oct 12 |
 | Advocate Health | [Nurse Extern II - Stroke Certified Inpatient Rehab - Spring 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-stroke-certified-inpatient-rehab-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr | Jul 6 |
-| Advocate Health | [Student Registered Nurse Anesthetist (SRNA) - Inpatient](https://nursingjobs.now/jobs/advocate-health/student-registered-nurse-anesthetist-srna-inpatient?utm_source=github&utm_medium=nurse-externship-list) | Winston Salem, NC | $99.75 to $159.60/hr | Jun 12 |

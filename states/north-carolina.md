@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in North Carolina (2027)"
-description: "13 open nurse extern, nurse intern and student nurse jobs in North Carolina, at Advocate Health, Duke Health, ECU Health and others. Updated every day."
+description: "10 open nurse extern, nurse intern and student nurse jobs in North Carolina, at Advocate Health, ECU Health, Cone Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in North Carolina (2027)
 
-**13 open at 6 employers, newest first. Updated Dec 25, 2026.**
+**10 open at 6 employers, newest first. Updated Dec 25, 2026.**
 
 Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -22,7 +22,4 @@ Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](http
 | Cone Health | [Nurse Extern Program](https://nursingjobs.now/jobs/cone-health/nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | Greensboro, NC |  | Oct 12 |
 | Advocate Health | [Student Nurse Extern Summer 2027 - Atrium Health Cleveland/Kings Mountain](https://nursingjobs.now/jobs/advocate-health/student-nurse-extern-summer-2027-atrium-health-cleveland-kings-mountain?utm_source=github&utm_medium=nurse-externship-list) | Shelby, NC | $19.80 to $29.70/hr | Oct 12 |
 | Advocate Health | [Student Nurse Extern Summer 2027 - Atrium Health Carolinas Rehabilitation](https://nursingjobs.now/jobs/advocate-health/student-nurse-extern-summer-2027-atrium-health-carolinas-rehabilitation?utm_source=github&utm_medium=nurse-externship-list) | Concord, NC | $19.80 to $29.70/hr | Oct 12 |
-| Duke Health | [Student Registered Nurse Anesthetist SRNA - Stipend Program](https://nursingjobs.now/jobs/duke-health/student-registered-nurse-anesthetist-srna-stipend-program?utm_source=github&utm_medium=nurse-externship-list) | Durham, NC |  | Oct 8 |
 | ECU Health | [Student Nurse Extern Program](https://nursingjobs.now/jobs/ecu-health/student-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | Greenville, NC |  | Sep 14 |
-| Duke Health | [Student Nurse Anesthetist, SRNA - STIPEND](https://nursingjobs.now/jobs/duke-health/student-nurse-anesthetist-srna-stipend?utm_source=github&utm_medium=nurse-externship-list) | Durham, NC |  | Sep 1 |
-| Advocate Health | [Student Registered Nurse Anesthetist (SRNA) - Inpatient](https://nursingjobs.now/jobs/advocate-health/student-registered-nurse-anesthetist-srna-inpatient?utm_source=github&utm_medium=nurse-externship-list) | Winston Salem, NC | $99.75 to $159.60/hr | Jun 12 |
