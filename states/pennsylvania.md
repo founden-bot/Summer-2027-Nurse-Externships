@@ -5,7 +5,7 @@ description: "30 open nurse extern, nurse intern and student nurse jobs in Penns
 
 # Nurse externships and student nurse jobs in Pennsylvania (2027)
 
-**30 open at 9 employers, newest first. Updated Dec 25, 2026.**
+**30 open at 9 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -17,6 +17,7 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 |---|---|---|---|---|
 | Jefferson Health | [Nurse Extern - Telemetry - FT - Day - Jefferson Einstein Philly](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-telemetry-ft-day-jefferson-einstein-philly?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA |  | Dec 17 |
 | Guthrie | [Student Nurse Care Partner - 6SW - Per Diem](https://nursingjobs.now/jobs/guthrie/student-nurse-care-partner-6sw-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Sayre, PA |  | Dec 16 |
+| UPMC | [Patient Care Technician, Nursing Student - 7E Neurology](https://nursingjobs.now/jobs/upmc/patient-care-technician-nursing-student-7e-neurology?utm_source=github&utm_medium=nurse-externship-list) | Altoona, PA | $19.99 to $29.59/hr | Dec 15 |
 | Jefferson Health | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA; Camden County, NJ; Montgomery County, PA; Northeast Philadelphia, PA; Bucks County, PA |  | Dec 15 |
 | WellSpan Health | [Nurse Extern - Summer 2027 - York Hospital](https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-york-hospital?utm_source=github&utm_medium=nurse-externship-list) | York, PA |  | Dec 11 |
 | UPMC | [Casual Patient Care Technician/Nursing Student - Neurosurgery (UPMC Presbyterian/6D)](https://nursingjobs.now/jobs/upmc/casual-patient-care-technician-nursing-student-neurosurgery-upmc-presbyterian-6d?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA | $20.40 to $31.69/hr | Dec 10 |
@@ -43,5 +44,4 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | UPMC | [Student Nurse Internship (SNI) Program: West Central PA Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-west-central-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | Aug 14 |
 | UPMC | [Student Nurse Internship (SNI) Program: Northwestern PA & Western NY Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-northwestern-pa-western-ny-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | Aug 14 |
 | UPMC | [Student Nurse Internship (SNI) Program: Central PA Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-central-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | Aug 14 |
-| UPMC | [Student Nurse Internship (SNI) Program: Southwestern PA Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-southwestern-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | Aug 12 |
 | Good Shepherd Rehabilitation Network | [Licensed Practical Nurse - LPN -- RN Students](https://nursingjobs.now/jobs/good-shepherd-rehabilitation-network/licensed-practical-nurse-lpn-rn-students?utm_source=github&utm_medium=nurse-externship-list) | Allentown, PA |  | Mar 13 |

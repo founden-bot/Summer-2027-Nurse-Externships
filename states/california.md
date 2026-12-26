@@ -5,7 +5,7 @@ description: "6 open nurse extern, nurse intern and student nurse jobs in Califo
 
 # Nurse externships and student nurse jobs in California (2027)
 
-**6 open at 4 employers, newest first. Updated Dec 25, 2026.**
+**6 open at 4 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [California on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/california?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

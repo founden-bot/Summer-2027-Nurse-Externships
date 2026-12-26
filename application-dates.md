@@ -1,11 +1,11 @@
 ---
 title: "Nurse Externship Application Dates for Summer 2027"
-description: "When UC San Diego Health, AnMed, Carilion Clinic and others take applications: 29 windows with first day, last day and start date."
+description: "When UC San Diego Health, AnMed, Carilion Clinic and others take applications: 28 windows with first day, last day and start date."
 ---
 
 # Nurse Externship Application Dates for Summer 2027
 
-**29 application windows at 28 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 25, 2026.**
+**28 application windows at 27 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 26, 2026.**
 
 The shortest is open for 5 days. Confirm the day and the hour on the hospital's own page before you count on it.
 
@@ -17,7 +17,6 @@ Dates that hospitals publish later come into your calendar by themselves if you 
 
 ## Open now
 
-- **[OSF HealthCare](https://nursingjobs.now/nurse-residency-programs/osf-healthcare?utm_source=github&utm_medium=nurse-externship-list)**, Peoria, IL: Open now, until Dec 25, 2026. Starts May 17, 2027. For students who are seniors in fall 2027, with a 2.5 GPA and a current American Heart Association BLS card. Ends July 23.
 - **[Nemours Children's Health](https://nursingjobs.now/nurse-residency-programs/nemours?utm_source=github&utm_medium=nurse-externship-list)**, Wilmington, DE: By Dec 30, 2026. 5 open jobs close on this day.
 - **[Mayo Clinic](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list)**: By Dec 31, 2026. 5 open jobs close on this day.
 - **[Trinity Health](https://nursingjobs.now/nurse-residency-programs/trinity-health?utm_source=github&utm_medium=nurse-externship-list)**: By Dec 31, 2026. 2 open jobs close on this day.

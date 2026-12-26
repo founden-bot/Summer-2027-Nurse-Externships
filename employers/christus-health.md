@@ -1,11 +1,11 @@
 ---
 title: "CHRISTUS Health: nurse extern, nurse intern and student nurse jobs (2027)"
-description: "7 open nurse extern, nurse intern and student nurse jobs at CHRISTUS Health. Updated every day."
+description: "8 open nurse extern, nurse intern and student nurse jobs at CHRISTUS Health. Updated every day."
 ---
 
 # CHRISTUS Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**7 open, newest first. Updated Dec 25, 2026.**
+**8 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own job site. [CHRISTUS Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/christus-health?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -15,6 +15,7 @@ Read from its own job site. [CHRISTUS Health on NursingJobs.Now](https://nursing
 |---|---|---|---|---|
 | CHRISTUS Health | [Student Clinical - Nursing Internship - Lake Charles, LA](https://nursingjobs.now/jobs/christus-health/student-clinical-nursing-internship-lake-charles-la?utm_source=github&utm_medium=nurse-externship-list) | Lake Charles, LA |  | Dec 15 |
 | CHRISTUS Health | [Nurse Extern I - Nursing Internship - Shreveport, LA](https://nursingjobs.now/jobs/christus-health/nurse-extern-i-nursing-internship-shreveport-la?utm_source=github&utm_medium=nurse-externship-list) | Shreveport, LA |  | Dec 7 |
+| CHRISTUS Health | [Medical Assistant Non Certified - Nursing Externship Program - Sulphur Springs, TX](https://nursingjobs.now/jobs/christus-health/medical-assistant-non-certified-nursing-externship-program-sulphur-springs-tx?utm_source=github&utm_medium=nurse-externship-list) | Sulphur Springs, TX |  | Oct 27 |
 | CHRISTUS Health | [Radiology Technician Extern I - Nursing Internship - Shreveport, LA](https://nursingjobs.now/jobs/christus-health/radiology-technician-extern-i-nursing-internship-shreveport-la?utm_source=github&utm_medium=nurse-externship-list) | Shreveport, LA |  | Oct 15 |
 | CHRISTUS Health | [Nurse Extern II - Nursing Internship - Alamogordo, NM](https://nursingjobs.now/jobs/christus-health/nurse-extern-ii-nursing-internship-alamogordo-nm?utm_source=github&utm_medium=nurse-externship-list) | Alamogordo, NM |  | Aug 7 |
 | CHRISTUS Health | [Registered Nurse I - Nursing Internship - Alexandria, LA](https://nursingjobs.now/jobs/christus-health/registered-nurse-i-nursing-internship-alexandria-la?utm_source=github&utm_medium=nurse-externship-list) | Alexandria, LA |  | Aug 4 |

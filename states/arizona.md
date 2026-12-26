@@ -5,7 +5,7 @@ description: "2 open nurse extern, nurse intern and student nurse jobs in Arizon
 
 # Nurse externships and student nurse jobs in Arizona (2027)
 
-**2 open at 2 employers, newest first. Updated Dec 25, 2026.**
+**2 open at 2 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/arizona?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

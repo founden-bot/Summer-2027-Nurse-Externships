@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in South Carolina (2027)"
-description: "25 open nurse extern, nurse intern and student nurse jobs in South Carolina, at MUSC Health, Novant Health, Spartanburg Regional Healthcare System and others. Updated every day."
+description: "27 open nurse extern, nurse intern and student nurse jobs in South Carolina, at MUSC Health, McLeod Health, Novant Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in South Carolina (2027)
 
-**25 open at 7 employers, newest first. Updated Dec 25, 2026.**
+**27 open at 8 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-carolina?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -29,8 +29,10 @@ Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](http
 | MUSC Health | [Nurse Extern - PRN Cardiac Observation](https://nursingjobs.now/jobs/musc-health/nurse-extern-prn-cardiac-observation?utm_source=github&utm_medium=nurse-externship-list) | Florence |  | Oct 27 |
 | MUSC Health | [RN Extern MUSC Florence Orthopedics/Neurology/Stroke Unit - PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-orthopedics-neurology-stroke-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  | Oct 20 |
 | MUSC Health | [RN Extern MUSC Florence Medical Unit PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-medical-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  | Oct 20 |
+| McLeod Health | [Nurse Extern - Medical Surgical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  | Oct 15 |
 | MUSC Health | [RN Extern Med/Surg - MUSC Black River PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-med-surg-musc-black-river-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  | Oct 12 |
 | MUSC Health | [RN Extern - PRN General Surgery/ GYN](https://nursingjobs.now/jobs/musc-health/rn-extern-prn-general-surgery-gyn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  | Oct 9 |
+| McLeod Health | [Nurse Extern Coast - Medical Surgical - PRN, 7pm-7am, Weekends Only (Saturday/Sunday)](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-coast-medical-surgical-prn-7pm-7am-weekends-only-saturday-sunday?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  | Oct 6 |
 | MUSC Health | [RN Extern MUSC Florence 5th Floor Medical Unit - PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-5th-floor-medical-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  | Oct 6 |
 | ScionHealth | [Nurse Extern - ER PRN Nights](https://nursingjobs.now/jobs/scionhealth/nurse-extern-er-prn-nights?utm_source=github&utm_medium=nurse-externship-list) | Hartsville, SC |  | Sep 17 |
 | MUSC Health | [RN Extern MUSC Florence Inpatient Oncology Unit - PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-inpatient-oncology-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  | Sep 8 |

@@ -5,7 +5,7 @@ description: "5 open nurse extern, nurse intern and student nurse jobs at Geisin
 
 # Geisinger: nurse extern, nurse intern and student nurse jobs (2027)
 
-**5 open, newest first. Updated Dec 25, 2026.**
+**5 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own job site. [Geisinger on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/geisinger?utm_source=github&utm_medium=nurse-externship-list).
 

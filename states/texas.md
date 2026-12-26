@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Texas (2027)"
-description: "10 open nurse extern, nurse intern and student nurse jobs in Texas, at Creative Solutions in Healthcare, Universal Health Services, Ardent Health and others. Updated every day."
+description: "11 open nurse extern, nurse intern and student nurse jobs in Texas, at Creative Solutions in Healthcare, Universal Health Services, Ardent Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Texas (2027)
 
-**10 open at 8 employers, newest first. Updated Dec 25, 2026.**
+**11 open at 9 employers, newest first. Updated Dec 26, 2026.**
 
 Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/texas?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -20,6 +20,7 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 | Universal Health Services | [Nursing Student/Apprentice Austin Community College](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-austin-community-college?utm_source=github&utm_medium=nurse-externship-list) | AUSTIN, TX |  | Nov 22 |
 | Universal Health Services | [NURSING STUDENT/APPRENTICE Galen College](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-galen-college?utm_source=github&utm_medium=nurse-externship-list) | AUSTIN, TX |  | Nov 22 |
 | Tenet Healthcare | [Nurse Extern - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/nurse-extern-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Framingham, MA and 2 more places | $18.50/hr | Nov 4 |
+| CHRISTUS Health | [Medical Assistant Non Certified - Nursing Externship Program - Sulphur Springs, TX](https://nursingjobs.now/jobs/christus-health/medical-assistant-non-certified-nursing-externship-program-sulphur-springs-tx?utm_source=github&utm_medium=nurse-externship-list) | Sulphur Springs, TX |  | Oct 27 |
 | Hunt Regional Healthcare | [PRN Nursing Extern](https://nursingjobs.now/jobs/hunt-regional-healthcare/prn-nursing-extern?utm_source=github&utm_medium=nurse-externship-list) | Greenville, TX |  | Sep 29 |
 | Ardent Health | [BSA Clinical Nurse Intern Fall 2026](https://nursingjobs.now/jobs/ardent-health/bsa-clinical-nurse-intern-fall-2026?utm_source=github&utm_medium=nurse-externship-list) | Amarillo, TX |  | May 21 |
 | Concho Health and Rehabilitation Center | [Student Nurse Aide](https://nursingjobs.now/jobs/concho-health-and-rehabilitation-center/student-nurse-aide?utm_source=github&utm_medium=nurse-externship-list) | Eden, TX |  | Apr 1 |

@@ -5,7 +5,7 @@ description: "5 open nurse extern, nurse intern and student nurse jobs at Baptis
 
 # Baptist Health (Kentucky): nurse extern, nurse intern and student nurse jobs (2027)
 
-**5 open, newest first. Updated Dec 25, 2026.**
+**5 open, newest first. Updated Dec 26, 2026.**
 
 Read from its own job site. [Baptist Health (Kentucky) on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/baptist-health-kentucky?utm_source=github&utm_medium=nurse-externship-list).
 
