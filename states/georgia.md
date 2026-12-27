@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Georgia (2027)"
-description: "13 open nurse extern, nurse intern and student nurse jobs in Georgia, at Comfort Keepers, Northeast Georgia Health System, Piedmont Healthcare and others. Updated every day."
+description: "15 open nurse extern, nurse intern and student nurse jobs in Georgia, at Right at Home Peachtree City, Comfort Keepers, Northeast Georgia Health System and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Georgia (2027)
 
-**13 open at 8 employers, newest first. Updated Dec 26, 2026.**
+**15 open at 9 employers, newest first. Updated Dec 27, 2026.**
 
 Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/georgia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -13,7 +13,7 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Wellstar Health System | [Nurse Extern - PRN 7 South ENT/Med-Surg](https://nursingjobs.now/jobs/wellstar-health-system/nurse-extern-prn-7-south-ent-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Augusta, GA |  | Dec 21 |
+| Right at Home Peachtree City | [Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg](https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-flexible-schedule-same-day-pay-benefit-pkg?utm_source=github&utm_medium=nurse-externship-list) | Columbus, GA and 5 more places | $14 to $15/hr | Dec 27 |
 | Piedmont Healthcare | [Nurse Extern, PRN, Nights](https://nursingjobs.now/jobs/piedmont-healthcare/nurse-extern-prn-nights?utm_source=github&utm_medium=nurse-externship-list) | Cartersville, GA |  | Dec 17 |
 | Piedmont Healthcare | [Nurse Extern, Cardiac/Tele, PRN](https://nursingjobs.now/jobs/piedmont-healthcare/nurse-extern-cardiac-tele-prn?utm_source=github&utm_medium=nurse-externship-list) | Athens, GA |  | Dec 17 |
 | Advocate Health | [Summer Nurse Extern - 2027](https://nursingjobs.now/jobs/advocate-health/summer-nurse-extern-2027?utm_source=github&utm_medium=nurse-externship-list) | Macon, GA | $19/hr | Dec 11 |
@@ -25,4 +25,6 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 | Shepherd Center | [Nurse Extern](https://nursingjobs.now/jobs/shepherd-center/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Atlanta, GA |  | Oct 7 |
 | Tift Regional Health System | [Nurse Extern II - Nursing Students Only](https://nursingjobs.now/jobs/tift-regional-health-system/nurse-extern-ii-nursing-students-only?utm_source=github&utm_medium=nurse-externship-list) | Tifton, GA |  | Sep 28 |
 | Tift Regional Health System | [Nurse Extern I - Nursing Students Only](https://nursingjobs.now/jobs/tift-regional-health-system/nurse-extern-i-nursing-students-only?utm_source=github&utm_medium=nurse-externship-list) | Tifton, GA |  | Sep 28 |
+| Right at Home Peachtree City | [Nursing Students Needed - Same Day Pay Available](https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-needed-same-day-pay-available?utm_source=github&utm_medium=nurse-externship-list) | Newnan, GA and 1 more place | $14 to $15/hr | Nov 21, 2024 |
 | Comfort Keepers | [CNA/PCA/Nursing Students](https://nursingjobs.now/jobs/comfort-keepers/cna-pca-nursing-students?utm_source=github&utm_medium=nurse-externship-list) | Alpharetta, GA and 2 more places |  | Apr 15, 2024 |
+| Right at Home Peachtree City | [Nursing Student - Same Day Pay Available](https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-student-same-day-pay-available?utm_source=github&utm_medium=nurse-externship-list) | Peachtree City, GA | $14 to $15/hr | Sep 21, 2022 |

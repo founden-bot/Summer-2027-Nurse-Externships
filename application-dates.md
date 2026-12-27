@@ -5,7 +5,7 @@ description: "When UC San Diego Health, AnMed, Carilion Clinic and others take a
 
 # Nurse Externship Application Dates for Summer 2027
 
-**28 application windows at 27 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 26, 2026.**
+**28 application windows at 27 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 27, 2026.**
 
 The shortest is open for 5 days. Confirm the day and the hour on the hospital's own page before you count on it.
 

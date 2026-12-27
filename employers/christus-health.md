@@ -5,7 +5,7 @@ description: "8 open nurse extern, nurse intern and student nurse jobs at CHRIST
 
 # CHRISTUS Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**8 open, newest first. Updated Dec 26, 2026.**
+**8 open, newest first. Updated Dec 27, 2026.**
 
 Read from its own job site. [CHRISTUS Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/christus-health?utm_source=github&utm_medium=nurse-externship-list).
 

@@ -1,8 +1,61 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "jobs": [
+  {
+   "hospital": "Right at Home Peachtree City",
+   "title": "Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg",
+   "places": [
+    "Columbus, GA",
+    "Newnan, GA",
+    "Peachtree City, GA",
+    "Fayetteville, GA",
+    "Lagrange, GA",
+    "Griffin, GA"
+   ],
+   "states": [
+    "GA"
+   ],
+   "pay_per_hour": {
+    "low": 14,
+    "high": 15
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-27",
+   "url": "https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-flexible-schedule-same-day-pay-benefit-pkg?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "University Hospitals",
+   "title": "Student Nurse - Pediatric Pulmonary",
+   "places": [
+    "Cleveland, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/university-hospitals/student-nurse-pediatric-pulmonary?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "TriHealth",
+   "title": "Student Nurse Acute Care Technician",
+   "places": [
+    "Cincinnati, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/trihealth/student-nurse-acute-care-technician?utm_source=github&utm_medium=nurse-externship-list"
+  },
   {
    "hospital": "PIH Health",
    "title": "Student Nurse, DOU, Per Diem, Days",
@@ -62,6 +115,129 @@
    "apply_by": null,
    "posted": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-east-wing-2-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Denver Health",
+   "title": "Nursing Extern 1 (NE1) - Surgical ICU (SICU)",
+   "places": [
+    "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204"
+   ],
+   "states": [
+    "CO"
+   ],
+   "pay_per_hour": {
+    "low": 26,
+    "high": 26
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-surgical-icu-sicu?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Denver Health",
+   "title": "Nursing Extern 1 (NE1) - Acute Care - Medical/Oncology",
+   "places": [
+    "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204"
+   ],
+   "states": [
+    "CO"
+   ],
+   "pay_per_hour": {
+    "low": 26,
+    "high": 26
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-acute-care-medical-oncology?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Denver Health",
+   "title": "Nursing Extern 1 (NE1) - Acute Care - Med/Surg/Tele",
+   "places": [
+    "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204"
+   ],
+   "states": [
+    "CO"
+   ],
+   "pay_per_hour": {
+    "low": 26,
+    "high": 26
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-acute-care-med-surg-tele?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Baptist Health South Florida",
+   "title": "Nurse Intern, Observation, Per Diem, 07A-7:30P",
+   "places": [
+    "Miami, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay_per_hour": {
+    "low": 23.5,
+    "high": 23.5
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-observation-per-diem-07a-7-30p?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Baptist Health South Florida",
+   "title": "Nurse Intern, Emergency Department, PT, 7P-4:30A",
+   "places": [
+    "Miami, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay_per_hour": {
+    "low": 23.5,
+    "high": 23.5
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-emergency-department-pt-7p-4-30a?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Ascension",
+   "title": "Nurse Intern Oncology",
+   "places": [
+    "Wichita, KS"
+   ],
+   "states": [
+    "KS"
+   ],
+   "pay_per_hour": {
+    "low": 16.95,
+    "high": 20.23
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-24",
+   "url": "https://nursingjobs.now/jobs/ascension/nurse-intern-oncology?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Western Missouri Medical Center",
+   "title": "Nurse Extern",
+   "places": [
+    "Warrensburg, MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-23",
+   "url": "https://nursingjobs.now/jobs/western-missouri-medical-center/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Trinity Health",
@@ -125,21 +301,6 @@
    "apply_by": null,
    "posted": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/ssm-health/nurse-extern-cardiac-stepdown-unit?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "PIH Health",
-   "title": "Student Nurse, Renal Telemetry, Resource Pool, Days (Internal Candidates Only)",
-   "places": [
-    "Whittier, CA"
-   ],
-   "states": [
-    "CA"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/pih-health/student-nurse-renal-telemetry-resource-pool-days-internal-candidates-only?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "PIH Health",
@@ -232,19 +393,19 @@
    "url": "https://nursingjobs.now/jobs/nemours/nurse-extern-operating-room?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Memorial Hermann Health System",
-   "title": "Supplemental Professional Student Nurse, Ortho Trauma Acute Care (OTAC) – Days/Nights at TMC",
+   "hospital": "McLeod Health",
+   "title": "Nurse Extern - Intermediate Intensive Care Unit (INCU) - PRN",
    "places": [
-    "Houston, TX"
+    "Florence, SC"
    ],
    "states": [
-    "TX"
+    "SC"
    ],
    "pay_per_hour": null,
    "start": null,
    "apply_by": null,
    "posted": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/memorial-hermann/supplemental-professional-student-nurse-ortho-trauma-acute-care-otac-days-nights-at-tmc?utm_source=github&utm_medium=nurse-externship-list"
+   "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-intermediate-intensive-care-unit-incu-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "LifePoint Health",
@@ -562,6 +723,36 @@
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-site-float-pool-the-jewish-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
+   "hospital": "McLeod Health",
+   "title": "Nurse Extern - Medical Surgical",
+   "places": [
+    "Little River, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "McLeod Health",
+   "title": "Nurse Extern - Medical",
+   "places": [
+    "Little River, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
    "hospital": "Mass General Brigham",
    "title": "ED Unit Service Tech Nursing Student",
    "places": [
@@ -578,21 +769,6 @@
    "apply_by": null,
    "posted": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/mass-general-brigham/ed-unit-service-tech-nursing-student?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Wellstar Health System",
-   "title": "Nurse Extern - PRN 7 South ENT/Med-Surg",
-   "places": [
-    "Augusta, GA"
-   ],
-   "states": [
-    "GA"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/wellstar-health-system/nurse-extern-prn-7-south-ent-med-surg?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "WVU Medicine",
@@ -868,23 +1044,6 @@
    "url": "https://nursingjobs.now/jobs/trihealth/student-nurse-acute-care-tech-inpatient-care-unit?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "ScionHealth",
-   "title": "Nurse Extern",
-   "places": [
-    "Watertown, WI",
-    "Lander, WY"
-   ],
-   "states": [
-    "WI",
-    "WY"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/scionhealth/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Saint Luke's Health System",
    "title": "Nursing Intern, Medical Specialty",
    "places": [
@@ -898,6 +1057,21 @@
    "apply_by": null,
    "posted": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-medical-specialty?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "McLeod Health",
+   "title": "Nurse Extern (PRN) 4th Nursing/Routine",
+   "places": [
+    "Loris, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-prn-4th-nursing-routine?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "MUSC Health",
@@ -928,6 +1102,19 @@
    "apply_by": null,
    "posted": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-10e-orthopedics?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Heritage Health",
+   "title": "Medical Assistant, LPN, & Registered Nurse Student Placement|Accepting 2027 Students",
+   "places": [],
+   "states": [
+    "ID"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-18",
+   "url": "https://nursingjobs.now/jobs/heritage-health/medical-assistant-lpn-registered-nurse-student-placement-accepting-2027-students?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "GBMC HealthCare",
@@ -1353,21 +1540,6 @@
    "url": "https://nursingjobs.now/jobs/deaconess-health-system/lpn-opportunity-for-rn-students-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Western Missouri Medical Center",
-   "title": "Nurse Extern",
-   "places": [
-    "Warrensburg, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/western-missouri-medical-center/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "University of Mississippi Medical Center",
    "title": "Student Nurse Tech- Adult Acute Care- Progressive Care Unit- 4 North",
    "places": [
@@ -1552,24 +1724,6 @@
    "apply_by": null,
    "posted": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/universal-health-services/nurse-apprentice-micu?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "UPMC",
-   "title": "Patient Care Technician, Nursing Student - 7E Neurology",
-   "places": [
-    "Altoona, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "pay_per_hour": {
-    "low": 19.99,
-    "high": 29.59
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/upmc/patient-care-technician-nursing-student-7e-neurology?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Trinity Health",
@@ -1847,24 +2001,6 @@
    "url": "https://nursingjobs.now/jobs/ecu-health/nursing-assistant-na-central-staffing-office-prn-for-nursing-students?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Denver Health",
-   "title": "Nursing Extern 1 (NE1) - Acute Care - Medical/Cardiology",
-   "places": [
-    "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204"
-   ],
-   "states": [
-    "CO"
-   ],
-   "pay_per_hour": {
-    "low": 26,
-    "high": 26
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-acute-care-medical-cardiology?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Centra Health",
    "title": "2027 Nurse Extern Program",
    "places": [
@@ -2076,24 +2212,6 @@
    "apply_by": null,
    "posted": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/commonspirit-health/student-nurse-worker?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Baptist Health South Florida",
-   "title": "Nurse Intern, Observation, Per Diem, 07A-7:30P",
-   "places": [
-    "Miami, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": {
-    "low": 23.5,
-    "high": 23.5
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-observation-per-diem-07a-7-30p?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Baptist Health South Florida",
@@ -2678,6 +2796,21 @@
    "url": "https://nursingjobs.now/jobs/mercy/mercy-okc-summer-externship-program-open-to-december-2027-may-2028-rn-graduates?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
+   "hospital": "McLeod Health",
+   "title": "Nurse Extern (FT) Medical Intensive Care Unit (MICU)",
+   "places": [
+    "Little River, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-12-08",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-ft-medical-intensive-care-unit-micu?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
    "hospital": "Baptist Health Montgomery",
    "title": "Advanced Nursing Extern PRN Neuroscience",
    "places": [
@@ -3175,21 +3308,6 @@
    "url": "https://nursingjobs.now/jobs/st-lukes-university-health-network/graduate-nurse-registered-nurse-internship-opportunities-warren-campus-nj-full-time?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "SSM Health",
-   "title": "Nurse Extern - Medical Surgical",
-   "places": [
-    "Bridgeton, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-02",
-   "url": "https://nursingjobs.now/jobs/ssm-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Rochester Regional Health",
    "title": "Patient Care Tech - RN Nursing Student - Rochester, NY",
    "places": [
@@ -3640,6 +3758,21 @@
    "apply_by": null,
    "posted": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/pioneers-memorial-healthcare-district/nurse-intern-neo-natal-icu?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Lexington Regional Health Center",
+   "title": "Full-time Surgery Nursing Externship",
+   "places": [
+    "Lexington, NE"
+   ],
+   "states": [
+    "NE"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-25",
+   "url": "https://nursingjobs.now/jobs/lexington-regional-health-center/full-time-surgery-nursing-externship?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Hartford HealthCare",
@@ -4353,42 +4486,6 @@
   },
   {
    "hospital": "Advocate Health",
-   "title": "Nurse Extern II - 3CD/EF Surgical - Spring 2027 Grads - St. Luke's",
-   "places": [
-    "Milwaukee, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "pay_per_hour": {
-    "low": 21.85,
-    "high": 32.8
-   },
-   "start": "Spring 2027",
-   "apply_by": null,
-   "posted": "2026-11-19",
-   "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-3cd-ef-surgical-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Advocate Health",
-   "title": "Nurse Extern II - 12ST Oncology (Stem Cell) - Spring 2027 Grads - St. Luke's",
-   "places": [
-    "Milwaukee, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "pay_per_hour": {
-    "low": 21.85,
-    "high": 32.8
-   },
-   "start": "Spring 2027",
-   "apply_by": null,
-   "posted": "2026-11-19",
-   "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-12st-oncology-stem-cell-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Advocate Health",
    "title": "Nurse Extern II - 12S Oncology Unit - Spring 2027 Grads - St. Luke's",
    "places": [
     "Milwaukee, WI"
@@ -4502,21 +4599,6 @@
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-orthopedics-neurology-5th-floor-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Mercy Health (Ohio and Kentucky)",
-   "title": "Clinical Nursing Student - 5th Floor - Ortho/Neuro - Lourdes Hospital - PRN",
-   "places": [
-    "Paducah, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-18",
-   "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-5th-floor-ortho-neuro-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Magnolia Regional Health Center",
    "title": "Nursing Extern",
    "places": [
@@ -4596,6 +4678,24 @@
    "apply_by": null,
    "posted": "2026-11-17",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg-ortho-spring-2027-grads-aurora-baycare?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Advocate Health",
+   "title": "Nurse Extern II - ICU - Spring 2027 Grads - St. Luke's South Shore",
+   "places": [
+    "Cudahy, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "pay_per_hour": {
+    "low": 21.85,
+    "high": 32.8
+   },
+   "start": "Spring 2027",
+   "apply_by": null,
+   "posted": "2026-11-17",
+   "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-icu-spring-2027-grads-st-luke-s-south-shore?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Advocate Health",
@@ -4713,6 +4813,21 @@
    "url": "https://nursingjobs.now/jobs/munson-healthcare/nurse-externship-days?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
+   "hospital": "McLeod Health",
+   "title": "Nurse Extern - 4th Nursing/Routine",
+   "places": [
+    "Loris, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-13",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-4th-nursing-routine?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
    "hospital": "MU Health Care",
    "title": "Student Nurse Externship 2027",
    "places": [
@@ -4781,19 +4896,6 @@
    "apply_by": null,
    "posted": "2026-11-12",
    "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-nurse-extern-ii-spring-summer-2027-new-graduates?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Heritage Health",
-   "title": "Medical Assistant, LPN, & Registered Nurse Student Placement|Accepting 2027 Students",
-   "places": [],
-   "states": [
-    "ID"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-12",
-   "url": "https://nursingjobs.now/jobs/heritage-health/medical-assistant-lpn-registered-nurse-student-placement-accepting-2027-students?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Geisinger",
@@ -5129,6 +5231,21 @@
    "url": "https://nursingjobs.now/jobs/northern-light-health/nursing-student-extern-cna?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
+   "hospital": "McLeod Health",
+   "title": "Nurse Extern - Cardiology - PRN",
+   "places": [
+    "Florence, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-09",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-cardiology-prn?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
    "hospital": "Cleveland Clinic",
    "title": "Student Nurse PRN Nursing Support - Fairview Hospital",
    "places": [
@@ -5343,6 +5460,21 @@
    "apply_by": null,
    "posted": "2026-11-04",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/2027-summer-student-nursing-program-st-rita-s-medical-center?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Jackson Health System",
+   "title": "Nurse Extern, Emergency Department, Per Diem, Day shift",
+   "places": [
+    "Miami, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-04",
+   "url": "https://nursingjobs.now/jobs/jackson-health-system/nurse-extern-emergency-department-per-diem-day-shift?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Terrebonne General Health System",
@@ -5987,6 +6119,21 @@
    "url": "https://nursingjobs.now/jobs/uofl-health/2027-summer-nurse-extern-program-louisville-ky?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
+   "hospital": "ScionHealth",
+   "title": "Nurse Extern",
+   "places": [
+    "Lander, WY"
+   ],
+   "states": [
+    "WY"
+   ],
+   "pay_per_hour": null,
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-30",
+   "url": "https://nursingjobs.now/jobs/scionhealth/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
    "hospital": "Mercy Health (Ohio and Kentucky)",
    "title": "Clinical Nursing Student (LPN) - Med Surg Unit - Springfield Regional Medical Center - PRN",
    "places": [
@@ -6591,21 +6738,6 @@
    "apply_by": null,
    "posted": "2026-10-15",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-med-surg-unit-west-hospital?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "McLeod Health",
-   "title": "Nurse Extern - Medical Surgical",
-   "places": [
-    "Little River, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-10-15",
-   "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Hartford HealthCare",
@@ -8255,6 +8387,25 @@
    "url": "https://nursingjobs.now/jobs/jersey-community-hospital/student-nurse-tech-per-diem?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
+   "hospital": "Right at Home Peachtree City",
+   "title": "Nursing Students Needed - Same Day Pay Available",
+   "places": [
+    "Newnan, GA",
+    "Peachtree City, GA"
+   ],
+   "states": [
+    "GA"
+   ],
+   "pay_per_hour": {
+    "low": 14,
+    "high": 15
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2024-11-21",
+   "url": "https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-needed-same-day-pay-available?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
    "hospital": "Comfort Keepers",
    "title": "CNA/PCA/Nursing Students",
    "places": [
@@ -8303,6 +8454,24 @@
    "apply_by": null,
    "posted": "2022-11-14",
    "url": "https://nursingjobs.now/jobs/senior-helpers/great-part-time-position-for-nursing-student-or-cna?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Right at Home Peachtree City",
+   "title": "Nursing Student - Same Day Pay Available",
+   "places": [
+    "Peachtree City, GA"
+   ],
+   "states": [
+    "GA"
+   ],
+   "pay_per_hour": {
+    "low": 14,
+    "high": 15
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2022-09-21",
+   "url": "https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-student-same-day-pay-available?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Senior Helpers",
