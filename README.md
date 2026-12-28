@@ -11,7 +11,7 @@ Read the job page before you apply: which clinical courses you must have finishe
 48 of these jobs are at 13 employers whose own job sites are down since the iCIMS outage of December 17, 2026. They stay here as last read, and [this list](https://github.com/founden-bot/icims-outage-hospitals) says how to apply meanwhile.
 
 - Graduating in 2027? New grad RN jobs and nurse residencies have their own list: [New Grad Nurse Jobs and Nurse Residencies, 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
-- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 30 windows
+- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 36 windows
 - New jobs by email, once a week: [nursingjobs.now/alerts](https://nursingjobs.now/alerts?utm_source=github&utm_medium=nurse-externship-list)
 - Practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/founden-bot/nursing-practice-questions)
 - Before you sign: [what a contract can make a nurse pay back, state by state](https://github.com/founden-bot/us-nurse-contract-laws)
@@ -34,7 +34,7 @@ Only the jobs whose title names a start are counted here.
 
 ## Application dates ahead
 
-The nearest 12 of 30. [Every date, with what each program asks](application-dates.md).
+The nearest 12 of 36. [Every date, with what each program asks](application-dates.md).
 
 | Hospital | Apply | Starts |
 |---|---|---|

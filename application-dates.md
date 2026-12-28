@@ -1,11 +1,11 @@
 ---
 title: "Nurse Externship Application Dates for Summer 2027"
-description: "When UC San Diego Health, AnMed, Carilion Clinic and others take applications: 30 windows with first day, last day and start date."
+description: "When UC San Diego Health, Advocate Health Care, AnMed and others take applications: 36 windows with first day, last day and start date."
 ---
 
 # Nurse Externship Application Dates for Summer 2027
 
-**30 application windows at 29 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 28, 2026.**
+**36 application windows at 35 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 28, 2026.**
 
 The shortest is open for 5 days. Confirm the day and the hour on the hospital's own page before you count on it.
 
@@ -39,6 +39,8 @@ Dates that hospitals publish later come into your calendar by themselves if you 
 - **[ChristianaCare](https://nursingjobs.now/jobs/christianacare/summer-only-or-year-round-nurse-extern-cecil-newark-and-wilmington-available?utm_source=github&utm_medium=nurse-externship-list)**, Wilmington, DE: By Feb 14, 2027. Summer Only OR Year- Round Nurse Extern (Cecil, Newark and Wilmington Available)
 - **[Magnolia Regional Health Center](https://nursingjobs.now/jobs/magnolia-regional-health-center/nursing-extern?utm_source=github&utm_medium=nurse-externship-list)**, Corinth, MS: By Feb 14, 2027. Nursing Extern
 - **[VA Milwaukee](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates)**, Milwaukee, WI: By Feb 14, 2027. Starts early June 2027. VA-STEP, ten weeks at 80% of a new nurse's pay, for BSN students about to enter their senior year, with a GPA of 3.0. For US citizens.
+- **[Blessing Health](https://nursingjobs.now/nurse-residency-programs/blessing-hospital?utm_source=github&utm_medium=nurse-externship-list)**, Quincy, IL: By Mar 1, 2027. Starts June 7, 2027. Eight weeks at $17.25 an hour, for BSN and ADN students who are seniors in fall 2027. One letter of recommendation, due the same day.
+- **[UofL Health](https://nursingjobs.now/nurse-residency-programs/uofl-health?utm_source=github&utm_medium=nurse-externship-list)**, Louisville, KY: Open now, until Mar 1, 2027. Starts May 10, 2027. The summer program runs until July 16. For students with fundamentals done and a GPA of 3.0 who graduate by September 2028. Webinars about applying on January 5 and February 5.
 
 ## Opening in January 2027
 
@@ -46,11 +48,18 @@ Dates that hospitals publish later come into your calendar by themselves if you 
 - **[VA Northeast Ohio](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates)**, Cleveland, OH: Jan 1, 2027 to Jan 31, 2027. Starts June 2027. VA-STEP, ten paid weeks for BSN students who have finished their junior year, the same days every year.
 - **[Northwell Health](https://nursingjobs.now/nurse-residency-programs/northwell-health?utm_source=github&utm_medium=nurse-externship-list)**, New York area: Jan 3, 2027 to Jan 8, 2027. Starts June 4, 2027. Six days to apply. Which of its hospitals take part varies, and the start date can still change.
 - **[UC San Diego Health](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates)**, San Diego, CA: From Jan 4, 2027. Starts summer 2027. The EXPLORE externship, for BSN and entry-level MSN students. The page gives no last day to apply.
+- **[Advocate Health Care](https://nursingjobs.now/nurse-residency-programs/advocate-health?utm_source=github&utm_medium=nurse-externship-list)**, Chicago area, IL: From Jan 11, 2027. Starts June 2027. Up to 36 hours a week from June to August, for students who have finished pharmacology and medical-surgical nursing. The page gives no last day.
+- **[Aurora Health Care](https://nursingjobs.now/nurse-residency-programs/advocate-health?utm_source=github&utm_medium=nurse-externship-list)**, Wisconsin: From Jan 11, 2027. Starts June 2027. Up to 36 hours a week from June to August, for students who have finished pharmacology and medical-surgical nursing. The page gives no last day.
 - **[Owensboro Health](https://nursingjobs.now/nurse-residency-programs/owensboro-health?utm_source=github&utm_medium=nurse-externship-list)**, Owensboro, KY: Jan 11, 2027 to Feb 26, 2027. Starts May 17, 2027. The program runs until September 11. The application appears on the hospital's careers site on the opening day.
+- **[Texas Health Dallas](https://nursingjobs.now/nurse-residency-programs/texas-health-resources?utm_source=github&utm_medium=nurse-externship-list)**, Dallas, TX: Jan 17, 2027 to Feb 6, 2027. Starts May 31, 2027. Seven paid weeks, 24 to 36 hours a week, until July 23. Open to students with two semesters of nursing school done. A questionnaire comes first, then group interviews.
 - **[Mayo Clinic Arizona](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list)**, Phoenix and Scottsdale, AZ: Jan 25, 2027 to Jan 29, 2027. Starts May 24, 2027. Eight weeks at the Phoenix and Scottsdale campus. BSN students need their junior year done by May 24, ADN students their third semester. Closes at 5 p.m.
 - **[Children's Health](https://nursingjobs.now/nurse-residency-programs/childrens-health-dallas?utm_source=github&utm_medium=nurse-externship-list)**, Dallas, TX: Jan 25, 2027 to Feb 3, 2027. Starts May 24, 2027. For BSN students with their first semester and one clinical rotation done. 36 to 40 hours a week until July 30.
 
 ## Opening in February 2027
 
 - **[UC San Diego Health](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates)**, San Diego, CA: From Feb 12, 2027. The DREAM externship, for ADN students who can commit to two semesters. The page gives no last day to apply.
+
+## Opening in March 2027
+
+- **[Atrium Health Floyd](https://nursingjobs.now/nurse-residency-programs/advocate-health?utm_source=github&utm_medium=nurse-externship-list)**, Rome, GA: From Mar 1, 2027. Starts May 31, 2027. Seven paid weeks of shadowing until July 16, for rising or current seniors with a GPA of 3.0. Students from Northwest Georgia come first.
 
