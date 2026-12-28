@@ -2,7 +2,7 @@
 
 Paid jobs for nursing students at US hospitals: nurse externships, nurse internships and student nurse positions. You work on a hospital unit beside a registered nurse, most often in the summer before your last year.
 
-**523 open jobs at 171 hospitals and care companies in 43 states. Updated Dec 27, 2026.**
+**523 open jobs at 171 hospitals and care companies in 43 states. Updated Dec 28, 2026.**
 
 [NursingJobs.Now](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list) reads the hospitals' own job sites every night and this list follows once a day. A job is added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it (173 of them do).
 
@@ -11,7 +11,7 @@ Read the job page before you apply: which clinical courses you must have finishe
 48 of these jobs are at 13 employers whose own job sites are down since the iCIMS outage of December 17, 2026. They stay here as last read, and [this list](https://github.com/founden-bot/icims-outage-hospitals) says how to apply meanwhile.
 
 - Graduating in 2027? New grad RN jobs and nurse residencies have their own list: [New Grad Nurse Jobs and Nurse Residencies, 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
-- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 28 windows
+- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 30 windows
 - New jobs by email, once a week: [nursingjobs.now/alerts](https://nursingjobs.now/alerts?utm_source=github&utm_medium=nurse-externship-list)
 - Practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/founden-bot/nursing-practice-questions)
 - Before you sign: [what a contract can make a nurse pay back, state by state](https://github.com/founden-bot/us-nurse-contract-laws)
@@ -34,7 +34,7 @@ Only the jobs whose title names a start are counted here.
 
 ## Application dates ahead
 
-The nearest 12 of 28. [Every date, with what each program asks](application-dates.md).
+The nearest 12 of 30. [Every date, with what each program asks](application-dates.md).
 
 | Hospital | Apply | Starts |
 |---|---|---|
@@ -47,9 +47,9 @@ The nearest 12 of 28. [Every date, with what each program asks](application-date
 | [UnityPoint Health - Meriter](https://nursingjobs.now/nurse-residency-programs/unitypoint-health?utm_source=github&utm_medium=nurse-externship-list), Madison, WI | open now, until Jan 10, 2027 | May 25, 2027 |
 | [Hunterdon Health](https://nursingjobs.now/nurse-residency-programs/hunterdon-health-care-system?utm_source=github&utm_medium=nurse-externship-list), Flemington, NJ | open now, until Jan 15, 2027 | May 25, 2027 |
 | [Northwestern Medicine](https://nursingjobs.now/nurse-residency-programs/northwestern-medicine?utm_source=github&utm_medium=nurse-externship-list), Chicago, IL | open now, until Jan 15, 2027 | May 26, 2027 |
+| [United Health Services](https://nursingjobs.now/nurse-residency-programs/united-health-services-new-york?utm_source=github&utm_medium=nurse-externship-list), Binghamton, NY | by Jan 15, 2027 | late May 2027 |
 | [UVA Community Health](https://nursingjobs.now/nurse-residency-programs/uva-health?utm_source=github&utm_medium=nurse-externship-list), Culpeper, Haymarket and Manassas, VA | open now, until Jan 15, 2027 | June 14, 2027 |
 | [Guthrie](https://nursingjobs.now/jobs/guthrie/student-nurse-extern-full-time-summer-2027?utm_source=github&utm_medium=nurse-externship-list), Binghamton, NY | by Jan 17, 2027 | Summer 2027 |
-| [Franciscan Health](https://nursingjobs.now/jobs/franciscan-health/student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list), Indianapolis | by Jan 25, 2027 |  |
 
 ## Guides
 
@@ -66,7 +66,6 @@ The state pages above hold the rest.
 
 | Employer | Job | Where | Pay in the posting | Posted |
 |---|---|---|---|---|
-| Right at Home Peachtree City | [Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg](https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-flexible-schedule-same-day-pay-benefit-pkg?utm_source=github&utm_medium=nurse-externship-list) | Columbus, GA and 5 more places | $14 to $15/hr | Dec 27 |
 | University Hospitals | [Student Nurse - Pediatric Pulmonary](https://nursingjobs.now/jobs/university-hospitals/student-nurse-pediatric-pulmonary?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  | Dec 24 |
 | TriHealth | [Student Nurse Acute Care Technician](https://nursingjobs.now/jobs/trihealth/student-nurse-acute-care-technician?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  | Dec 24 |
 | PIH Health | [Student Nurse, DOU, Per Diem, Days](https://nursingjobs.now/jobs/pih-health/student-nurse-dou-per-diem-days?utm_source=github&utm_medium=nurse-externship-list) | Los Angeles, CA |  | Dec 24 |
@@ -288,6 +287,7 @@ The state pages above hold the rest.
 | Ascension | [Student Nurse Intern](https://nursingjobs.now/jobs/ascension/student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Jacksonville, FL | $16.95 to $20.23/hr | Nov 30 |
 | Trinity Health | [Grand Rapids - Nurse Extern - Nursing Students Externship](https://nursingjobs.now/jobs/trinity-health/grand-rapids-nurse-extern-nursing-students-externship?utm_source=github&utm_medium=nurse-externship-list) | Grand Rapids, MI |  | Nov 29 |
 | Hartford HealthCare | [Student Nursing Technician](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician?utm_source=github&utm_medium=nurse-externship-list) | Bridgeport, CT |  | Nov 27 |
+| Right at Home Peachtree City | [Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg](https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-flexible-schedule-same-day-pay-benefit-pkg?utm_source=github&utm_medium=nurse-externship-list) | Fayetteville, GA and 5 more places | $14 to $15/hr | Nov 26 |
 | Wooster Community Hospital | [Nursing Student Intern - Women's Pavilion](https://nursingjobs.now/jobs/wooster-community-hospital/nursing-student-intern-women-s-pavilion?utm_source=github&utm_medium=nurse-externship-list) | Wooster, OH | $18/hr | Nov 25 |
 | UF Health | [Nurse Intern II / ED / PRN](https://nursingjobs.now/jobs/uf-health/nurse-intern-ii-ed-prn?utm_source=github&utm_medium=nurse-externship-list) | Jacksonville, FL |  | Nov 25 |
 | The MetroHealth System | [Nurse Intern- Operating Room - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-operating-room-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  | Nov 25 |

@@ -1,11 +1,11 @@
 ---
 title: "Nurse Externship Application Dates for Summer 2027"
-description: "When UC San Diego Health, AnMed, Carilion Clinic and others take applications: 28 windows with first day, last day and start date."
+description: "When UC San Diego Health, AnMed, Carilion Clinic and others take applications: 30 windows with first day, last day and start date."
 ---
 
 # Nurse Externship Application Dates for Summer 2027
 
-**28 application windows at 27 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 27, 2026.**
+**30 application windows at 29 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 28, 2026.**
 
 The shortest is open for 5 days. Confirm the day and the hour on the hospital's own page before you count on it.
 
@@ -26,6 +26,7 @@ Dates that hospitals publish later come into your calendar by themselves if you 
 - **[UnityPoint Health - Meriter](https://nursingjobs.now/nurse-residency-programs/unitypoint-health?utm_source=github&utm_medium=nurse-externship-list)**, Madison, WI: Open now, until Jan 10, 2027. Starts May 25, 2027. For students who graduate in December 2027 or May 2028, with one acute care clinical done. Ends July 31.
 - **[Hunterdon Health](https://nursingjobs.now/nurse-residency-programs/hunterdon-health-care-system?utm_source=github&utm_medium=nurse-externship-list)**, Flemington, NJ: Open now, until Jan 15, 2027. Starts May 25, 2027. For rising seniors in ADN or BSN programs whose core clinicals are done by spring 2027. Ends July 24.
 - **[Northwestern Medicine](https://nursingjobs.now/nurse-residency-programs/northwestern-medicine?utm_source=github&utm_medium=nurse-externship-list)**, Chicago, IL: Open now, until Jan 15, 2027. Starts May 26, 2027. Pays $17.05 to $25.00 an hour, in 12-hour day or night shifts.
+- **[United Health Services](https://nursingjobs.now/nurse-residency-programs/united-health-services-new-york?utm_source=github&utm_medium=nurse-externship-list)**, Binghamton, NY: By Jan 15, 2027. Starts late May 2027. The day to apply by for priority; the page gives no last day. Ten paid weeks before your final year, about 36 hours a week, with a GPA of 3.0.
 - **[UVA Community Health](https://nursingjobs.now/nurse-residency-programs/uva-health?utm_source=github&utm_medium=nurse-externship-list)**, Culpeper, Haymarket and Manassas, VA: Open now, until Jan 15, 2027. Starts June 14, 2027. Eight weeks in Culpeper, Haymarket or Manassas, for students who graduate between December 2027 and May 2028. Offers go out as applications arrive.
 - **[Guthrie](https://nursingjobs.now/jobs/guthrie/student-nurse-extern-full-time-summer-2027?utm_source=github&utm_medium=nurse-externship-list)**, Binghamton, NY: By Jan 17, 2027. Starts Summer 2027. Student Nurse Extern - Full Time Summer 2027
 - **[Franciscan Health](https://nursingjobs.now/jobs/franciscan-health/student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list)**, Indianapolis: By Jan 25, 2027. Student Nurse Extern
@@ -41,6 +42,7 @@ Dates that hospitals publish later come into your calendar by themselves if you 
 
 ## Opening in January 2027
 
+- **[Houston Methodist](https://nursingjobs.now/nurse-residency-programs/houston-methodist?utm_source=github&utm_medium=nurse-externship-list)**, Houston, TX: Jan 1, 2027 to Jan 31, 2027. Starts the first week of June 2027. The summer track of MAPP, only for BSN students at a school more than 50 miles from the Texas Medical Center, with a GPA of 3.2. Closes at 4 p.m.
 - **[VA Northeast Ohio](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates)**, Cleveland, OH: Jan 1, 2027 to Jan 31, 2027. Starts June 2027. VA-STEP, ten paid weeks for BSN students who have finished their junior year, the same days every year.
 - **[Northwell Health](https://nursingjobs.now/nurse-residency-programs/northwell-health?utm_source=github&utm_medium=nurse-externship-list)**, New York area: Jan 3, 2027 to Jan 8, 2027. Starts June 4, 2027. Six days to apply. Which of its hospitals take part varies, and the start date can still change.
 - **[UC San Diego Health](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#application-dates)**, San Diego, CA: From Jan 4, 2027. Starts summer 2027. The EXPLORE externship, for BSN and entry-level MSN students. The page gives no last day to apply.

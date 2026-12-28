@@ -5,7 +5,7 @@ description: "36 open nurse extern, nurse intern and student nurse jobs in Flori
 
 # Nurse externships and student nurse jobs in Florida (2027)
 
-**36 open at 14 employers, newest first. Updated Dec 27, 2026.**
+**36 open at 14 employers, newest first. Updated Dec 28, 2026.**
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

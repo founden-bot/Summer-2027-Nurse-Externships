@@ -5,7 +5,7 @@ description: "8 open nurse extern, nurse intern and student nurse jobs at McLeod
 
 # McLeod Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**8 open, newest first. Updated Dec 27, 2026.**
+**8 open, newest first. Updated Dec 28, 2026.**
 
 Read from its own job site. [McLeod Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/mcleod-health?utm_source=github&utm_medium=nurse-externship-list).
 

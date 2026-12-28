@@ -1,31 +1,8 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "jobs": [
-  {
-   "hospital": "Right at Home Peachtree City",
-   "title": "Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg",
-   "places": [
-    "Columbus, GA",
-    "Newnan, GA",
-    "Peachtree City, GA",
-    "Fayetteville, GA",
-    "Lagrange, GA",
-    "Griffin, GA"
-   ],
-   "states": [
-    "GA"
-   ],
-   "pay_per_hour": {
-    "low": 14,
-    "high": 15
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-12-27",
-   "url": "https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-flexible-schedule-same-day-pay-benefit-pkg?utm_source=github&utm_medium=nurse-externship-list"
-  },
   {
    "hospital": "University Hospitals",
    "title": "Student Nurse - Pediatric Pulmonary",
@@ -3649,6 +3626,29 @@
    "apply_by": null,
    "posted": "2026-11-27",
    "url": "https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Right at Home Peachtree City",
+   "title": "Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg",
+   "places": [
+    "Fayetteville, GA",
+    "Peachtree City, GA",
+    "Newnan, GA",
+    "Columbus, GA",
+    "Lagrange, GA",
+    "Griffin, GA"
+   ],
+   "states": [
+    "GA"
+   ],
+   "pay_per_hour": {
+    "low": 14,
+    "high": 15
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-11-26",
+   "url": "https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-flexible-schedule-same-day-pay-benefit-pkg?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Wooster Community Hospital",

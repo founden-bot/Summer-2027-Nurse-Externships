@@ -5,7 +5,7 @@ description: "33 open nurse extern, nurse intern and student nurse jobs in South
 
 # Nurse externships and student nurse jobs in South Carolina (2027)
 
-**33 open at 8 employers, newest first. Updated Dec 27, 2026.**
+**33 open at 8 employers, newest first. Updated Dec 28, 2026.**
 
 Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-carolina?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
