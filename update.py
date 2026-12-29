@@ -14,7 +14,11 @@ import json
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+from html.parser import HTMLParser
 
 SOURCE = os.environ.get("SOURCE", "https://nursingjobs.now/new-grad-nurse-jobs.json")
 SITE = "https://nursingjobs.now"
@@ -73,6 +77,7 @@ LISTS = {
                   "and which start date the posting is for.",
         "guides": [
             ("Nurse residency programs, hospital by hospital", "/nurse-residency-programs"),
+            ("Compare 2027 new-grad sign-on bonuses & hospital clawbacks", "/sign-on-bonus-comparison?track=new-grad-rn"),
             ("New grad jobs that take an associate degree (ADN)", "/adn-new-grad-nurse-jobs"),
             ("Nurse interview questions, with answers", "/nurse-interview-questions"),
             ("Free NCLEX-RN practice questions with sourced answers", "/nclex-practice-questions"),
@@ -148,6 +153,90 @@ def states_with_contract_law():
         return set()
 
 
+# The site's rss/jobs.xml filteredFeed owns job selection, rates and alert settings.
+# This companion is separate from the jobs that explicitly accept new graduates.
+OPENINGS = "licensed-nurse-jobs.md"
+FEEDS = {
+    "rn": ("Registered nurses", "occupation=registered-nurse"),
+    "lpn": ("LPNs and LVNs", "occupation=licensed-practical-nurse"),
+    "np": ("Nurse practitioners", "occupation=nurse-practitioner"),
+    "travel": ("Travel nurses", "kind=nurses&list=travel"),
+}
+
+
+class FeedDescription(HTMLParser):
+    def __init__(self, value):
+        super().__init__()
+        self.alert, self.rate = None, None
+        self.feed(value)
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.alert = dict(attrs).get("href")
+
+    def handle_data(self, data):
+        # Ignore the employer's typical band when this particular job gives no pay.
+        _, marker, tail = data.partition("Posted pay: ")
+        if marker:
+            self.rate = text(tail.split(". Full job description")[0])
+
+
+def tracked(url, expected, group, action):
+    parts = urllib.parse.urlsplit(url)
+    if (parts.scheme != "https" or parts.netloc != urllib.parse.urlsplit(SITE).netloc
+            or not parts.path.startswith(expected) or not re.fullmatch(r"/[a-zA-Z0-9._%/-]+", parts.path)
+            or ".." in parts.path or parts.fragment):
+        raise ValueError(f"Unexpected {action} destination")
+    params = {k: v for k, v in urllib.parse.parse_qsl(parts.query) if not k.startswith("utm_")}
+    params.update(utm_source="github", utm_medium="nurse-openings",
+                  utm_campaign="jobs-by-license", utm_content=f"{group}-{action}")
+    return f"{SITE}{parts.path}?{urllib.parse.urlencode(params)}"
+
+
+def licensed_jobs():
+    entries, sections = {}, []
+    for key, (label, query) in FEEDS.items():
+        feed_url = f"{SITE}/rss/jobs.xml?{query}&source=github"
+        request = urllib.request.Request(feed_url, headers={"User-Agent": "nursingjobsnow-public-list/1.0"})
+        with urllib.request.urlopen(request, timeout=30) as response:
+            channel = ET.parse(response).find("channel")
+        if channel is None or not channel.findall("item"):
+            raise ValueError(f"No {key} items in feed")
+        hub = tracked(channel.findtext("link"), "/travel-healthcare-jobs" if key == "travel" else "/occupations/", key, "all")
+        rows, alert = [], None
+        for item in channel.findall("item"):
+            job = tracked(item.findtext("link"), "/jobs/", key, "job")
+            title = text(item.findtext("title"))
+            posted = parsedate_to_datetime(item.findtext("pubDate")).date()
+            description = FeedDescription(item.findtext("description"))
+            if not title or not description.alert:
+                raise ValueError(f"Incomplete {key} item")
+            alert = tracked(description.alert, "/job-alerts", key, "alert")
+            identity = urllib.parse.urlsplit(job).path
+            if identity in entries:
+                continue
+            entries[identity] = key
+            amount = f" · {description.rate}" if description.rate else ""
+            rows.append(f"- [{title}]({job}){amount} · Posted {posted:%b %d, %Y}")
+        sections.extend([f"## {label}", "",
+                         f"[All openings]({hub}) · [Weekly email]({alert}) · [Follow by RSS]({feed_url})", "",
+                         *(rows or ["All current matches also appear above."]), ""])
+    now = dt.datetime.now(dt.timezone.utc).date()
+    month = now.replace(day=1)
+    following = (month + dt.timedelta(days=32)).replace(day=1)
+    starts = []
+    for m in (month, following):
+        address = f"{SITE}/travel-healthcare-jobs/starting-{m:%B-%Y}".lower()
+        starts.append(f"[{m:%B %Y}]({tracked(address, '/travel-healthcare-jobs/starting-', 'travel', 'start')})")
+    return [f"**{len(entries)} distinct job pages** from the four NursingJobs.Now feeds, read {now:%B %d, %Y} (UTC).",
+            "", "Browse by travel contract start date · " + " · ".join(starts), "",
+            "The dates below are posting dates. Pay appears only when the listing gives a rate. "
+            "A job in several feeds appears once. Check experience requirements before applying.", "",
+            "Looking for your first position? [See new graduate jobs and residencies](README.md).", "",
+            " · ".join(f"[{label}](#{slug(label)})" for label, _ in FEEDS.values()), "", *sections]
+
+
 def main():
     kind = os.environ.get("LIST")
     if kind not in LISTS:
@@ -207,6 +296,20 @@ def main():
     def page(path, title, description, lines):
         head = ["---", f"title: {json.dumps(title)}", f"description: {json.dumps(description)}", "---", "", f"# {title}", ""]
         written[path] = "\n".join(head + lines + [""])
+
+    related = [f"[Working as an LPN or LVN while in school? Browse current openings]"
+               f"(https://github.com/{OWNER}/{LISTS['residencies']['repo']}/blob/main/{OPENINGS}#lpns-and-lvns)", ""]
+    if kind == "residencies":
+        try:
+            page(OPENINGS, "US nursing jobs by license and travel assignment",
+                 "Recent RN, LPN, LVN, nurse practitioner and travel jobs with dates, posted pay and weekly alerts.",
+                 licensed_jobs())
+        except (OSError, ValueError, TypeError, ET.ParseError) as error:
+            # Keep today's graduate list usable even if an independent role feed is unavailable.
+            print(f"::warning::Nursing feeds unavailable: {error}", file=sys.stderr)
+            page(OPENINGS, "US nursing jobs by license and travel assignment", "Nursing job feeds",
+                 ["The latest openings are temporarily unavailable here. [Browse current nursing jobs](%s)." % link("/")])
+        related = [f"[Already licensed? Browse RN, LPN, LVN, nurse practitioner and travel jobs]({OPENINGS})", ""]
 
     back = f"[All {me['what']}](../README.md)"
     down = [key for key in by_hospital if hospitals[key]["job_site_down"]]
@@ -283,7 +386,7 @@ def main():
         f"**{len(jobs):,} open jobs at {len(by_hospital)} hospitals and care companies in {len(by_state)} states. Updated {updated}.**", "",
         f"[NursingJobs.Now]({link(me['page'])}) reads the hospitals' own job sites every night and this list follows once a day. A job is "
         f"added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it ({with_pay:,} of them do).", "",
-        me["before"], "", *outage,
+        me["before"], "", *outage, *related,
         f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
         *([f"- When hospitals take applications: [{me['dates_title']}](application-dates.md), {len(dates)} windows"] if dates else []),
         f"- New jobs by email, once a week: [nursingjobs.now/alerts]({link('/alerts')})",
