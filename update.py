@@ -222,6 +222,20 @@ def main():
         if j.get("start"):
             by_start.setdefault((j["start"]["order"], j["start"]["label"]), []).append(j)
     big = [(k, v) for k, v in sorted(by_hospital.items(), key=lambda x: (-len(x[1]), x[1][0]["employer"])) if len(v) >= GROUP_MIN]
+    # New graduates ask for a unit ("new grad cardiac nurse residency"), so the units are the pages, as on the site. A salary
+    # specialty keeps a page of its own only where most of its jobs name no unit (LPN, a clinic).
+    units = {u["slug"]: u for u in doc.get("units") or []}
+    if units:
+        by_specialty = {k: v for k, v in by_specialty.items() if 2 * sum(any(u in units for u in j["units"]) for j in v) <= len(v)}
+        by_specialty.update({(u["slug"], u["name"] + (" nurse" if kind == "residencies" else "")): [j for j in jobs if u["slug"] in j["units"]] for u in units.values()})
+
+    def pay_slug(key, some):
+        if key not in units:
+            return key
+        named = [j["specialty"]["slug"] for j in some if j.get("specialty")]
+        most = max(set(named), key=named.count, default=None)
+        return most if most and 2 * named.count(most) > len(some) else None
+
     ranked = sorted(by_state.items(), key=lambda x: (-len(x[1]), states[x[0]]["name"]))
     specialties = [(k, v) for k, v in sorted(by_specialty.items(), key=lambda x: (-len(x[1]), x[0][1])) if len(v) >= GROUP_MIN]
     cities = [(k, v) for k, v in sorted(by_city.items(), key=lambda x: (-len(x[1]), x[0])) if len(v) >= CITY_MIN]
@@ -303,19 +317,27 @@ def main():
               f"{back} · [All of {states[code]['name']}](../states/{states[code]['slug']}.md) · [Other cities](../README.md#by-city)", ""] + rows(some))
     for (key, name), some in specialties:
         who = employers_of(some)
+        u = units.get(key)
+        after = "" if kind == "residencies" else "Where you could work next: "
+        whole = [f"{after}**[New grad {u['name']} nurse jobs and residencies]({link(u['url'])})** on NursingJobs.Now: {u['employers']} employers side by side, with their pay, start dates and states.", ""] if u else []
+        paid = pay_slug(key, some)
+        pay_page = [f"[{name[0].upper() + name[1:]} pay, state by state]({link('/salaries/' + paid)})", ""] if paid else []
         n, titled = len(some), re.sub(r"(?<![A-Za-z])(?!and |of )[a-z]", lambda m: m.group().upper(), name)
         page(f"specialties/{key}.md", f"New Grad {titled} Jobs and Residencies (2027)" if kind == "residencies" else f"{me['group']}: {name} (2027)",
-             f"{n} open {me['what']} for a new {name}, at {names(who, 3)}. Updated every day.",
+             f"{n} open {me['what']} {'for a new ' + name if kind == 'residencies' else 'whose title names ' + name}, at {names(who, 3)}. Updated every day.",
              [f"**{n} open at {len(who)} employer{'s' if len(who) != 1 else ''} in {len({c for j in some for c in j['states']})} states, newest first. Updated {updated}.**", "",
-              f"Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later, so read [your state](../README.md#by-state) too.", "",
-              note, "", f"[{titled} pay, state by state]({link('/salaries/' + key)})", "",
+              ("Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later" if kind == "residencies"
+               else "Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later") + ", so read [your state](../README.md#by-state) too.", "",
+              *whole, note, "", *pay_page,
               f"{back} · [Other specialties](../README.md#by-specialty)", ""] + rows(some))
     for label, some in starts:
         who = employers_of(some)
+        start_page = (doc.get("start_pages") or {}).get(label) if kind == "residencies" else None
+        whole = [f"**[{label} nurse residency programs, hospital by hospital]({link(start_page)})** on NursingJobs.Now, with units, pay and states.", ""] if start_page else []
         page(f"starts/{slug(label)}.md", f"{me['group']} starting {label}",
              f"{len(some)} open {me['what']} whose title names {label}, at {names(who, 3)}. Updated every day.",
              [f"**{len(some)} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
-              "Only jobs whose title names this start are here. Many postings leave the date out of the title.", "", note, "", f"{back} · [Other start dates](../README.md#by-start-date)", ""] + rows(some))
+              *whole, "Only jobs whose title names this start are here. Many postings leave the date out of the title.", "", note, "", f"{back} · [Other start dates](../README.md#by-start-date)", ""] + rows(some))
 
     # Every window still ahead for these readers: from the hospitals' program pages, and the last day their postings state.
     dates = [w for w in doc["application_dates"]["windows"] if w.get("for", "new_graduates") == me["rows"]]
@@ -407,7 +429,7 @@ def main():
 
     written["data/jobs.json"] = json.dumps({
         "source": "NursingJobs.Now (https://nursingjobs.now)", "license": "CC BY 4.0", "updated": read, "note": note,
-        "jobs": [{"hospital": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "pay_per_hour": j["pay"], "specialty": (j.get("specialty") or {}).get("name"),
+        "jobs": [{"hospital": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "pay_per_hour": j["pay"], "specialty": (j.get("specialty") or {}).get("name"), "units": [units[u]["name"] for u in j.get("units") or [] if u in units],
                   "start": j["start"]["label"] if j.get("start") else None, "apply_by": apply_by.get(j["url"]), "posted_on": j["posted"], "url": link(j["url"])} for j in jobs],
     }, indent=1, ensure_ascii=False) + "\n"
     pages = f"https://{OWNER}.github.io/{me['repo']}/"

@@ -23,6 +23,12 @@ Read the job page before you apply: which clinical courses you must have finishe
 - Trained outside the United States: [recruiters that sponsor you, and nurse jobs that offer a visa](https://github.com/founden-bot/USA-Nurse-Jobs-Visa-Sponsorship)
 - The same list as data: [data/jobs.json](data/jobs.json), free to reuse with credit (CC BY 4.0)
 
+## By specialty
+
+[Med-Surg](specialties/med-surg.md) (45), [ICU](specialties/icu.md) (24), [Telemetry](specialties/telemetry.md) (24), [Cardiac](specialties/cardiac.md) (23), [Neuro](specialties/neuro.md) (22), [Float Pool](specialties/float-pool.md) (21), [Ortho](specialties/orthopedics.md) (19), [ER](specialties/emergency.md) (18), [Step-Down and PCU](specialties/step-down.md) (18), [Oncology](specialties/oncology.md) (14), [Observation Unit](specialties/observation.md) (8), [NICU](specialties/nicu.md) (5), [Pediatric](specialties/pediatrics.md) (5)
+
+Only the jobs whose title names a unit or a license are counted here.
+
 ## By start date
 
 [Spring 2027](starts/spring-2027.md) (20), [May 2027](starts/may-2027.md) (11), [Summer 2027](starts/summer-2027.md) (40)
@@ -69,7 +75,7 @@ The nearest 12 of 37. [Every date, with what each program asks](application-date
 - [216 dosage calculation practice problems, solved step by step](https://nursingjobs.now/dosage-calculation-practice?utm_source=github&utm_medium=nurse-externship-list)
 - [Nursing note examples for clinical paperwork, with blank versions](https://nursingjobs.now/nursing-note-examples?utm_source=github&utm_medium=nurse-externship-list)
 
-## The newest 303 jobs
+## The newest 300 jobs
 
 At most 5 of one employer. The state pages above hold all 523.
 
@@ -375,9 +381,6 @@ At most 5 of one employer. The state pages above hold all 523.
 | Crouse Hospital | [Student Nurse Assistant](https://nursingjobs.now/jobs/crouse-hospital/student-nurse-assistant?utm_source=github&utm_medium=nurse-externship-list) | Syracuse, NY |  |  | Oct 23 |
 | Comfort Keepers | [Caregiver - CNA/PCA/Nursing Student](https://nursingjobs.now/jobs/comfort-keepers/caregiver-cna-pca-nursing-student?utm_source=github&utm_medium=nurse-externship-list) | Kennesaw, GA and 1 more place | $15 to $18/hr |  | Oct 23 |
 | Comfort Keepers | [CNA/PCA/Nursing Student](https://nursingjobs.now/jobs/comfort-keepers/cna-pca-nursing-student?utm_source=github&utm_medium=nurse-externship-list) | Smyrna, GA and 1 more place | $15 to $18/hr |  | Oct 23 |
-| Banner Health | [Nursing Extern](https://nursingjobs.now/jobs/banner-health/nursing-extern?utm_source=github&utm_medium=nurse-externship-list) | Ogallala Community Hosp (2601 N Spruce St) |  |  | Oct 23 |
-| Sanford Health | [Student Nurse Internship Program - Sanford Aberdeen](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-program-sanford-aberdeen?utm_source=github&utm_medium=nurse-externship-list) | SD, Aberdeen |  |  | Oct 22 |
-| Good Shepherd Rehabilitation Network | [Nurse Extern](https://nursingjobs.now/jobs/good-shepherd-rehabilitation-network/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Center Valley, PA |  |  | Oct 21 |
 
 ## Missing a hospital, or is a job closed?
 
