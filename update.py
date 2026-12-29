@@ -39,6 +39,7 @@ LISTS = {
         "title": "Nurse Externships and Student Nurse Jobs, Summer 2027",
         "what": "nurse extern, nurse intern and student nurse jobs",
         "group": "Nurse externships and student nurse jobs",
+        "area": "Nurse externships and student nurse jobs",
         "page": "/nurse-externship-programs",
         "dates": "/nurse-externship-deadlines",
         "calendar": "/api/nurse-residencies/dates.ics?kind=externship",
@@ -65,6 +66,7 @@ LISTS = {
         "title": "New Grad Nurse Jobs and Nurse Residencies, 2027",
         "what": "new grad nurse jobs and nurse residencies",
         "group": "New grad nurse jobs and residencies",
+        "area": "New grad RN jobs and nurse residencies",
         "page": "/new-grad-nurse-jobs",
         "dates": "/nurse-residency-deadlines",
         "calendar": "/api/nurse-residencies/dates.ics",
@@ -159,6 +161,8 @@ LICENSED = [
     ("LPNs and LVNs", "LPN-LVN-Jobs-2027", "nursing homes, clinics, hospitals and home health, by state", "/occupations/licensed-practical-nurse"),
     ("Travel nurses", "Travel-Nurse-Jobs-2027", "contracts by state, specialty, agency and start month", "/travel-healthcare-jobs"),
     ("Nursing assistants and patient care technicians", "CNA-and-Patient-Care-Tech-Jobs-2027", "hospitals, nursing homes, hospice and home care, by state", "/occupations/certified-nursing-assistant"),
+    ("Nurses changing units", "RN-Specialty-Training-Programs-2027", "paid programs that train you for the operating room (Periop 101), ICU, ER and more", "/paid-training-healthcare-jobs/nurses"),
+    ("People who want to become a nursing assistant", "Paid-CNA-Training-by-State-2027", "jobs that hire you and train you, with each state's hours, exam and fee", "/paid-training-healthcare-jobs/nursing-assistants"),
     ("Remote nursing jobs", "Remote-Nursing-Jobs", "case management, telephone triage, utilization review and virtual care", "/remote-healthcare-jobs"),
 ]
 
@@ -248,7 +252,8 @@ def main():
         written[path] = "\n".join(head + lines + [""])
 
     related = [f"[Working as an LPN or LVN while in school? Browse current openings]"
-               f"(https://github.com/{OWNER}/LPN-LVN-Jobs-2027)", ""]
+               f"(https://github.com/{OWNER}/LPN-LVN-Jobs-2027)"
+               f" · [Jobs that train you as a nursing assistant](https://github.com/{OWNER}/Paid-CNA-Training-by-State-2027)", ""]
     if kind == "residencies":
         page(OPENINGS, "US nursing jobs by license and travel assignment", "Lists of open RN, LPN, LVN, CNA, travel and remote nursing jobs in every US state, with posted pay. Updated every day.",
              ["Each kind of work has a list of its own, read every day from the employers' own job sites, with the pay each posting states.", "",
@@ -263,16 +268,22 @@ def main():
               f"They stay here as last read, and [this list]({OUTAGE_LIST}) says how to apply meanwhile.", ""] if down else []
 
     lawful = states_with_contract_law()
+    # The cities with a page of their own on the site, by the towns their jobs are in ("TX/sugar-land").
+    areas = (doc.get("areas") or {}).get(me["rows"]) or []
+    area_of = {town: a for a in areas for town in a["towns"]}
+
     for code, some in ranked:
         s = states[code]
         who = employers_of(some)
         n = len(some)
         sign = [f"Before you sign: [what {s['name']} law lets an employer ask back from a nurse who leaves](https://{OWNER}.github.io/us-nurse-contract-laws/states/{s['slug']}.html).", ""] if code in lawful else []
         more = f" [{s['name']} on NursingJobs.Now]({link(s['url'])}) has the same jobs with pay and filters." if s["url"] else ""
+        near = [a for a in areas if any(town.startswith(code + "/") for town in a["towns"])]
+        near = ["**City by city, with the hospitals, units and pay side by side:** " + ", ".join(f"[{a['name']}]({link(a['url'])})" for a in near) + ".", ""] if near else []
         page(f"states/{s['slug']}.md", f"{me['group']} in {s['name']} (2027)",
              f"{n} open {me['what']} in {s['name']}, at {names(who, 3)}. Updated every day.",
              [f"**{n} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
-              f"Read from the hospitals' own job sites.{more}", "", note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
+              f"Read from the hospitals' own job sites.{more}", "", *near, note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
     for key, some in big:
         name = some[0]["employer"]
         n = len(some)
@@ -284,9 +295,11 @@ def main():
               note, "", f"{back} · [Other employers](../README.md#by-employer)", ""] + rows(some))
     for (city, code), some in cities:
         who = employers_of(some)
+        a = area_of.get(f"{code}/{next(t['slug'] for t in some[0]['towns'] if (t['name'], t['state']) == (city, code))}")
+        whole = [f"**[{me['area']} in the {a['name']} area]({link(a['url'])})** on NursingJobs.Now: {a['employers']} employers side by side, with their units, start dates and pay.", ""] if a else []
         page(f"cities/{slug(city)}-{code.lower()}.md", f"{me['group']} in {city}, {code} (2027)",
              f"{len(some)} open {me['what']} in {city}, {states[code]['name']}, at {names(who, 3)}. Updated every day.",
-             [f"**{len(some)} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "", note, "",
+             [f"**{len(some)} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "", *whole, note, "",
               f"{back} · [All of {states[code]['name']}](../states/{states[code]['slug']}.md) · [Other cities](../README.md#by-city)", ""] + rows(some))
     for (key, name), some in specialties:
         who = employers_of(some)

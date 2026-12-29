@@ -9,6 +9,8 @@ description: "11 open nurse extern, nurse intern and student nurse jobs in New Y
 
 Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+**City by city, with the hospitals, units and pay side by side:** [New York City, NY](https://nursingjobs.now/nurse-externship-programs/in/new-york-city-ny?utm_source=github&utm_medium=nurse-externship-list).
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what New York law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/new-york.html).

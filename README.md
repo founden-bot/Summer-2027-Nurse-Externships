@@ -12,7 +12,7 @@ Read the job page before you apply: which clinical courses you must have finishe
 
 48 of these jobs are at 13 employers whose own job sites are down since the iCIMS outage of December 17, 2026. They stay here as last read, and [this list](https://github.com/founden-bot/icims-outage-hospitals) says how to apply meanwhile.
 
-[Working as an LPN or LVN while in school? Browse current openings](https://github.com/founden-bot/LPN-LVN-Jobs-2027)
+[Working as an LPN or LVN while in school? Browse current openings](https://github.com/founden-bot/LPN-LVN-Jobs-2027) · [Jobs that train you as a nursing assistant](https://github.com/founden-bot/Paid-CNA-Training-by-State-2027)
 
 - Graduating in 2027? New grad RN jobs and nurse residencies have their own list: [New Grad Nurse Jobs and Nurse Residencies, 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
 - When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 37 windows
