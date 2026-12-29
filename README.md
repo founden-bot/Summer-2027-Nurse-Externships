@@ -13,7 +13,7 @@ Read the job page before you apply: which clinical courses you must have finishe
 [Working as an LPN or LVN while in school? Browse current openings](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs/blob/main/licensed-nurse-jobs.md#lpns-and-lvns)
 
 - Graduating in 2027? New grad RN jobs and nurse residencies have their own list: [New Grad Nurse Jobs and Nurse Residencies, 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
-- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 36 windows
+- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 37 windows
 - Meet the people who hire: [Nurse hiring events and job fairs](https://github.com/founden-bot/Nurse-Hiring-Events), the days hospitals interview nurses, in person and online
 - New jobs by email, once a week: [nursingjobs.now/alerts](https://nursingjobs.now/alerts?utm_source=github&utm_medium=nurse-externship-list)
 - Practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/founden-bot/nursing-practice-questions)
@@ -37,7 +37,7 @@ Only the jobs whose title names a start are counted here.
 
 ## Application dates ahead
 
-The nearest 12 of 36. [Every date, with what each program asks](application-dates.md).
+The nearest 12 of 37. [Every date, with what each program asks](application-dates.md).
 
 | Hospital | Apply | Starts |
 |---|---|---|
@@ -52,7 +52,7 @@ The nearest 12 of 36. [Every date, with what each program asks](application-date
 | [Northwestern Medicine](https://nursingjobs.now/nurse-residency-programs/northwestern-medicine?utm_source=github&utm_medium=nurse-externship-list), Chicago, IL | open now, until Jan 15, 2027 | May 26, 2027 |
 | [United Health Services](https://nursingjobs.now/nurse-residency-programs/united-health-services-new-york?utm_source=github&utm_medium=nurse-externship-list), Binghamton, NY | by Jan 15, 2027 | late May 2027 |
 | [UVA Community Health](https://nursingjobs.now/nurse-residency-programs/uva-health?utm_source=github&utm_medium=nurse-externship-list), Culpeper, Haymarket and Manassas, VA | open now, until Jan 15, 2027 | June 14, 2027 |
-| [Guthrie](https://nursingjobs.now/jobs/guthrie/student-nurse-extern-full-time-summer-2027?utm_source=github&utm_medium=nurse-externship-list), Binghamton, NY | by Jan 17, 2027 | Summer 2027 |
+| [Guthrie](https://nursingjobs.now/nurse-residency-programs/guthrie?utm_source=github&utm_medium=nurse-externship-list), Binghamton, NY | by Jan 17, 2027 | May 24, 2027 |
 
 ## Guides
 
