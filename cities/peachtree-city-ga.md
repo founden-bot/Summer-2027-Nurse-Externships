@@ -1,0 +1,18 @@
+---
+title: "Nurse externships and student nurse jobs in Peachtree City, GA (2027)"
+description: "3 open nurse extern, nurse intern and student nurse jobs in Peachtree City, Georgia, at Right at Home Peachtree City. Updated every day."
+---
+
+# Nurse externships and student nurse jobs in Peachtree City, GA (2027)
+
+**3 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Georgia](../states/georgia.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Right at Home Peachtree City | [Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg](https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-flexible-schedule-same-day-pay-benefit-pkg?utm_source=github&utm_medium=nurse-externship-list) | Fayetteville, GA and 5 more places | $14 to $15/hr |  | Nov 26 |
+| Right at Home Peachtree City | [Nursing Students Needed - Same Day Pay Available](https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-needed-same-day-pay-available?utm_source=github&utm_medium=nurse-externship-list) | Newnan, GA and 1 more place | $14 to $15/hr |  | Nov 21, 2024 |
+| Right at Home Peachtree City | [Nursing Student - Same Day Pay Available](https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-student-same-day-pay-available?utm_source=github&utm_medium=nurse-externship-list) | Peachtree City, GA | $14 to $15/hr |  | Sep 21, 2022 |

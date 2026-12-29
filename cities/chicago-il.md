@@ -1,0 +1,23 @@
+---
+title: "Nurse externships and student nurse jobs in Chicago, IL (2027)"
+description: "8 open nurse extern, nurse intern and student nurse jobs in Chicago, Illinois, at Advocate Health, Northwestern Medicine, Shirley Ryan AbilityLab and others. Updated every day."
+---
+
+# Nurse externships and student nurse jobs in Chicago, IL (2027)
+
+**8 open at 5 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Illinois](../states/illinois.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Northwestern Medicine | [Student Nurse Intern Program - Summer 2027](https://nursingjobs.now/jobs/northwestern-medicine/student-nurse-intern-program-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL |  |  | Dec 11 |
+| Northwestern Medicine | [Student Nurse Extern Program - Summer 2027](https://nursingjobs.now/jobs/northwestern-medicine/student-nurse-extern-program-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL |  |  | Dec 11 |
+| Shirley Ryan AbilityLab | [Nursing Student/PCT - Nursing Flex Staff, Registry](https://nursingjobs.now/jobs/shirley-ryan-abilitylab/nursing-student-pct-nursing-flex-staff-registry?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $25/hr |  | Dec 8 |
+| UChicago Medicine | [Specialty Nurse Intern, Registry , Adult Emergency Department](https://nursingjobs.now/jobs/uchicago-medicine/specialty-nurse-intern-registry-adult-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $20/hr |  | Dec 1 |
+| Saint Anthony Hospital | [Student Nurse Extern I](https://nursingjobs.now/jobs/saint-anthony-hospital/student-nurse-extern-i?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL |  |  | Nov 25 |
+| Shirley Ryan AbilityLab | [Summer Nurse Intern](https://nursingjobs.now/jobs/shirley-ryan-abilitylab/summer-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL |  |  | Nov 23 |
+| Advocate Health | [Nurse Extern - Tele/Observation](https://nursingjobs.now/jobs/advocate-health/nurse-extern-tele-observation?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $21.85 to $32.80/hr |  | Nov 17 |
+| Advocate Health | [Nurse Extern - Medical/Surgical (9 Stone)](https://nursingjobs.now/jobs/advocate-health/nurse-extern-medical-surgical-9-stone?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $21.85 to $32.80/hr |  | Nov 17 |

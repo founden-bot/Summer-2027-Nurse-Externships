@@ -9,11 +9,13 @@ description: "4 open nurse extern, nurse intern and student nurse jobs in Missis
 
 Read from the hospitals' own job sites. [Mississippi on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/mississippi?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-| Employer | Job | Where | Pay in the posting | Posted |
-|---|---|---|---|---|
-| University of Mississippi Medical Center | [Student Nurse Tech- Adult Acute Care- Progressive Care Unit- 4 North](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/student-nurse-tech-adult-acute-care-progressive-care-unit-4-north?utm_source=github&utm_medium=nurse-externship-list) | Jackson, MS - Main Campus |  | Dec 16 |
-| Magnolia Regional Health Center | [Nursing Extern](https://nursingjobs.now/jobs/magnolia-regional-health-center/nursing-extern?utm_source=github&utm_medium=nurse-externship-list) | Corinth, MS |  | Nov 18 |
-| Singing River Health System | [Student Nurse Tech (Level 3 and Level 4 Nursing Students) / Part-Time / Flexible Scheduling](https://nursingjobs.now/jobs/singing-river-health-system/student-nurse-tech-level-3-and-level-4-nursing-students-part-time-flexible-scheduling?utm_source=github&utm_medium=nurse-externship-list) | Pascagoula, MS; Gulfport, MS; Ocean Springs, MS |  | Sep 22 |
-| Singing River Health System | [Nurse Technician (Level 1 and Level 2 Nursing Students) / Float Pool / Days and Nights Available / Pascagoula, Ocean Springs, or Gulfport Hospital](https://nursingjobs.now/jobs/singing-river-health-system/nurse-technician-level-1-and-level-2-nursing-students-float-pool-days-and-nights?utm_source=github&utm_medium=nurse-externship-list) | Pascagoula, MS; Gulfport, MS; Ocean Springs, MS |  | Sep 8 |
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| University of Mississippi Medical Center | [Student Nurse Tech- Adult Acute Care- Progressive Care Unit- 4 North](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/student-nurse-tech-adult-acute-care-progressive-care-unit-4-north?utm_source=github&utm_medium=nurse-externship-list) | Jackson, MS - Main Campus |  |  | Dec 16 |
+| Magnolia Regional Health Center | [Nursing Extern](https://nursingjobs.now/jobs/magnolia-regional-health-center/nursing-extern?utm_source=github&utm_medium=nurse-externship-list) | Corinth, MS |  | **Feb 14** | Nov 18 |
+| Singing River Health System | [Student Nurse Tech (Level 3 and Level 4 Nursing Students) / Part-Time / Flexible Scheduling](https://nursingjobs.now/jobs/singing-river-health-system/student-nurse-tech-level-3-and-level-4-nursing-students-part-time-flexible-scheduling?utm_source=github&utm_medium=nurse-externship-list) | Pascagoula, MS; Gulfport, MS; Ocean Springs, MS |  |  | Sep 22 |
+| Singing River Health System | [Nurse Technician (Level 1 and Level 2 Nursing Students) / Float Pool / Days and Nights Available / Pascagoula, Ocean Springs, or Gulfport Hospital](https://nursingjobs.now/jobs/singing-river-health-system/nurse-technician-level-1-and-level-2-nursing-students-float-pool-days-and-nights?utm_source=github&utm_medium=nurse-externship-list) | Pascagoula, MS; Gulfport, MS; Ocean Springs, MS |  |  | Sep 8 |

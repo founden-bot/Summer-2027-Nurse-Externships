@@ -1,0 +1,20 @@
+---
+title: "Nurse externships and student nurse jobs in West Allis, WI (2027)"
+description: "5 open nurse extern, nurse intern and student nurse jobs in West Allis, Wisconsin, at Advocate Health. Updated every day."
+---
+
+# Nurse externships and student nurse jobs in West Allis, WI (2027)
+
+**5 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Wisconsin](../states/wisconsin.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Advocate Health | [Nurse Extern II - Stroke/ACE MedSurg - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-stroke-ace-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |
+| Advocate Health | [Nurse Extern II - Ortho MedSurg - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-ortho-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |
+| Advocate Health | [Nurse Extern II - Oncology MedSurg - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-oncology-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |
+| Advocate Health | [Nurse Extern II - Intermediate Care - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-intermediate-care-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |
+| Advocate Health | [Nurse Extern II - Cardiac Telemetry - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-telemetry-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |

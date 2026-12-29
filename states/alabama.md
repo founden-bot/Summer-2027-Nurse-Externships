@@ -9,18 +9,20 @@ description: "11 open nurse extern, nurse intern and student nurse jobs in Alaba
 
 Read from the hospitals' own job sites. [Alabama on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/alabama?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-| Employer | Job | Where | Pay in the posting | Posted |
-|---|---|---|---|---|
-| CHS (Community Health Systems) | [Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL and 1 more place |  | Dec 23 |
-| CHS (Community Health Systems) | [PT Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/pt-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Foley, AL |  | Dec 18 |
-| CHS (Community Health Systems) | [Nurse Intern Ortho](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-ortho?utm_source=github&utm_medium=nurse-externship-list) | Gadsden, AL |  | Dec 18 |
-| CHS (Community Health Systems) | [Nurse Intern Float Pool](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-float-pool?utm_source=github&utm_medium=nurse-externship-list) | Gadsden, AL |  | Dec 9 |
-| Baptist Health Montgomery | [Advanced Nursing Extern PRN Neuroscience](https://nursingjobs.now/jobs/baptist-health-montgomery/advanced-nursing-extern-prn-neuroscience?utm_source=github&utm_medium=nurse-externship-list) | Baptist Medical Center South |  | Dec 8 |
-| Baptist Health Montgomery | [Student Nurse Apprentice I PRN CDU](https://nursingjobs.now/jobs/baptist-health-montgomery/student-nurse-apprentice-i-prn-cdu?utm_source=github&utm_medium=nurse-externship-list) | Baptist Medical Center East |  | Nov 23 |
-| Southeast Health | [Patient Care Student Nurse Intern II 0.6 Critical Care Unit](https://nursingjobs.now/jobs/southeast-health/patient-care-student-nurse-intern-ii-0-6-critical-care-unit?utm_source=github&utm_medium=nurse-externship-list) | SE Health Hospital |  | Nov 18 |
-| Baptist Health Montgomery | [Advanced Nursing Extern/Patient Care Technician PRN (As Needed)](https://nursingjobs.now/jobs/baptist-health-montgomery/advanced-nursing-extern-patient-care-technician-prn-as-needed?utm_source=github&utm_medium=nurse-externship-list) | Prattville Baptist Hospital |  | Oct 7 |
-| Baptist Health Montgomery | [Advanced Nursing Extern PRN (As Needed) Emergency Department](https://nursingjobs.now/jobs/baptist-health-montgomery/advanced-nursing-extern-prn-as-needed-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Prattville Baptist Hospital |  | Oct 7 |
-| UAB Medicine | [RN - Registered Nurse Intern Program - AM](https://nursingjobs.now/jobs/uab-medicine/rn-registered-nurse-intern-program-am?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL | $30 to $48/hr | Sep 9 |
-| UAB Medicine | [NSGA - Nursing Student Graduate Aide - Flexi (890)](https://nursingjobs.now/jobs/uab-medicine/nsga-nursing-student-graduate-aide-flexi-890?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL | $15.50 to $20.30/hr | Sep 9 |
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| CHS (Community Health Systems) | [Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL and 1 more place |  |  | Dec 23 |
+| CHS (Community Health Systems) | [PT Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/pt-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Foley, AL |  |  | Dec 18 |
+| CHS (Community Health Systems) | [Nurse Intern Ortho](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-ortho?utm_source=github&utm_medium=nurse-externship-list) | Gadsden, AL |  |  | Dec 18 |
+| CHS (Community Health Systems) | [Nurse Intern Float Pool](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-float-pool?utm_source=github&utm_medium=nurse-externship-list) | Gadsden, AL |  |  | Dec 9 |
+| Baptist Health Montgomery | [Advanced Nursing Extern PRN Neuroscience](https://nursingjobs.now/jobs/baptist-health-montgomery/advanced-nursing-extern-prn-neuroscience?utm_source=github&utm_medium=nurse-externship-list) | Baptist Medical Center South |  |  | Dec 8 |
+| Baptist Health Montgomery | [Student Nurse Apprentice I PRN CDU](https://nursingjobs.now/jobs/baptist-health-montgomery/student-nurse-apprentice-i-prn-cdu?utm_source=github&utm_medium=nurse-externship-list) | Baptist Medical Center East |  |  | Nov 23 |
+| Southeast Health | [Patient Care Student Nurse Intern II 0.6 Critical Care Unit](https://nursingjobs.now/jobs/southeast-health/patient-care-student-nurse-intern-ii-0-6-critical-care-unit?utm_source=github&utm_medium=nurse-externship-list) | SE Health Hospital |  |  | Nov 18 |
+| Baptist Health Montgomery | [Advanced Nursing Extern/Patient Care Technician PRN (As Needed)](https://nursingjobs.now/jobs/baptist-health-montgomery/advanced-nursing-extern-patient-care-technician-prn-as-needed?utm_source=github&utm_medium=nurse-externship-list) | Prattville Baptist Hospital |  |  | Oct 7 |
+| Baptist Health Montgomery | [Advanced Nursing Extern PRN (As Needed) Emergency Department](https://nursingjobs.now/jobs/baptist-health-montgomery/advanced-nursing-extern-prn-as-needed-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Prattville Baptist Hospital |  |  | Oct 7 |
+| UAB Medicine | [RN - Registered Nurse Intern Program - AM](https://nursingjobs.now/jobs/uab-medicine/rn-registered-nurse-intern-program-am?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL | $30 to $48/hr |  | Sep 9 |
+| UAB Medicine | [NSGA - Nursing Student Graduate Aide - Flexi (890)](https://nursingjobs.now/jobs/uab-medicine/nsga-nursing-student-graduate-aide-flexi-890?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL | $15.50 to $20.30/hr |  | Sep 9 |

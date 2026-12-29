@@ -1,0 +1,18 @@
+---
+title: "Nurse externships and student nurse jobs in Kansas City, MO (2027)"
+description: "3 open nurse extern, nurse intern and student nurse jobs in Kansas City, Missouri, at Saint Luke's Health System. Updated every day."
+---
+
+# Nurse externships and student nurse jobs in Kansas City, MO (2027)
+
+**3 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Missouri](../states/missouri.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Saint Luke's Health System | [Nursing Intern - Surgical Care](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-surgical-care?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's Hospital / 4401 Wornall Rd / Kansas City / MO |  |  | Dec 22 |
+| Saint Luke's Health System | [Nursing Intern - Pulmonary](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-pulmonary?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's Hospital / 4401 Wornall Rd / Kansas City / MO |  |  | Dec 16 |
+| Saint Luke's Health System | [Nursing Intern- Medical Telemetry](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-medical-telemetry?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's North Hospital / 5830 NW Barry Rd / Kansas City / MO |  |  | Nov 24 |

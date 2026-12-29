@@ -1,0 +1,18 @@
+---
+title: "Nurse externships and student nurse jobs in Decatur, IL (2027)"
+description: "3 open nurse extern, nurse intern and student nurse jobs in Decatur, Illinois, at Hospital Sisters Health System. Updated every day."
+---
+
+# Nurse externships and student nurse jobs in Decatur, IL (2027)
+
+**3 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Illinois](../states/illinois.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Hospital Sisters Health System | [RN Residency and Nurse Extern II - Winter 2026 grads](https://nursingjobs.now/jobs/hospital-sisters-health-system/rn-residency-and-nurse-extern-ii-winter-2026-grads?utm_source=github&utm_medium=nurse-externship-list) | Shelbyville, IL and 8 more places | $30.50 to $55.50/hr |  | Dec 14 |
+| Hospital Sisters Health System | [RN Residency and Nurse Extern II - Summer 2027 Grads](https://nursingjobs.now/jobs/hospital-sisters-health-system/rn-residency-and-nurse-extern-ii-summer-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Decatur, IL and 8 more places | $19 to $51/hr |  | Dec 14 |
+| Hospital Sisters Health System | [Nurse Extern I](https://nursingjobs.now/jobs/hospital-sisters-health-system/nurse-extern-i?utm_source=github&utm_medium=nurse-externship-list) | Springfield, IL and 8 more places | $18 to $25.20/hr |  | Dec 14 |

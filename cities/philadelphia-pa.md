@@ -1,0 +1,18 @@
+---
+title: "Nurse externships and student nurse jobs in Philadelphia, PA (2027)"
+description: "3 open nurse extern, nurse intern and student nurse jobs in Philadelphia, Pennsylvania, at Jefferson Health, Deer Meadows. Updated every day."
+---
+
+# Nurse externships and student nurse jobs in Philadelphia, PA (2027)
+
+**3 open at 2 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Jefferson Health | [Nurse Extern - Telemetry - FT - Day - Jefferson Einstein Philly](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-telemetry-ft-day-jefferson-einstein-philly?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA |  |  | Dec 17 |
+| Jefferson Health | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA; Camden County, NJ; Montgomery County, PA; Northeast Philadelphia, PA; Bucks County, PA |  |  | Dec 15 |
+| Deer Meadows | [Residential Med Tech- Excellent Opportunity for Nursing Students!](https://nursingjobs.now/jobs/deer-meadows/residential-med-tech-excellent-opportunity-for-nursing-students?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA | $16/hr |  | Nov 1 |

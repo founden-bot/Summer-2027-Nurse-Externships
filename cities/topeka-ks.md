@@ -1,0 +1,20 @@
+---
+title: "Nurse externships and student nurse jobs in Topeka, KS (2027)"
+description: "5 open nurse extern, nurse intern and student nurse jobs in Topeka, Kansas, at Stormont Vail Health, Encompass Health, The University of Kansas Health System. Updated every day."
+---
+
+# Nurse externships and student nurse jobs in Topeka, KS (2027)
+
+**5 open at 3 employers, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Kansas](../states/kansas.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Encompass Health | [Nurse Extern](https://nursingjobs.now/jobs/encompass-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Town and Country, MO and 7 more places |  |  | Dec 21 |
+| The University of Kansas Health System | [Student Nurse Tech - SF](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/student-nurse-tech-sf?utm_source=github&utm_medium=nurse-externship-list) | Topeka, KS |  |  | Dec 20 |
+| Stormont Vail Health | [Student Nurse Tech 2 - Variable Shifts](https://nursingjobs.now/jobs/stormont-vail-health/student-nurse-tech-2-variable-shifts?utm_source=github&utm_medium=nurse-externship-list) | Topeka, KS |  |  | Nov 3 |
+| Stormont Vail Health | [Student Nurse Tech 1 - Variable Shifts](https://nursingjobs.now/jobs/stormont-vail-health/student-nurse-tech-1-variable-shifts?utm_source=github&utm_medium=nurse-externship-list) | Topeka, KS |  |  | Nov 3 |
+| Stormont Vail Health | [Student Nurse Intern - Variable Shifts](https://nursingjobs.now/jobs/stormont-vail-health/student-nurse-intern-variable-shifts?utm_source=github&utm_medium=nurse-externship-list) | Topeka, KS |  |  | Nov 3 |

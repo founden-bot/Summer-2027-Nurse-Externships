@@ -9,8 +9,10 @@ description: "1 open nurse extern, nurse intern and student nurse jobs in Alaska
 
 Read from the hospitals' own job sites.
 
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
-| Employer | Job | Where | Pay in the posting | Posted |
-|---|---|---|---|---|
-| Providence | [Nurse Extern - NICU - Providence Anchorage](https://nursingjobs.now/jobs/providence/nurse-extern-nicu-providence-anchorage?utm_source=github&utm_medium=nurse-externship-list) | Anchorage, AK | $19.40 to $29.08/hr | Dec 4 |
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Providence | [Nurse Extern - NICU - Providence Anchorage](https://nursingjobs.now/jobs/providence/nurse-extern-nicu-providence-anchorage?utm_source=github&utm_medium=nurse-externship-list) | Anchorage, AK | $19.40 to $29.08/hr |  | Dec 4 |

@@ -1,0 +1,18 @@
+---
+title: "Nurse externships and student nurse jobs in Grafton, WI (2027)"
+description: "3 open nurse extern, nurse intern and student nurse jobs in Grafton, Wisconsin, at Advocate Health. Updated every day."
+---
+
+# Nurse externships and student nurse jobs in Grafton, WI (2027)
+
+**3 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Wisconsin](../states/wisconsin.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Advocate Health | [Nurse Extern II - Inpatient Float Pool - May 2027 grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-inpatient-float-pool-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Grafton, WI | $21.85 to $32.80/hr |  | Nov 9 |
+| Advocate Health | [Nurse Extern II - Cardiac/Neuro Med/Surg Unit - May 2027 Grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-neuro-med-surg-unit-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Grafton, WI | $21.85 to $32.80/hr |  | Nov 9 |
+| Advocate Health | [Nurse Extern II - MS1 General Surgical Unit - Winter 2027 Grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-ms1-general-surgical-unit-winter-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Grafton, WI | $21.85 to $32.80/hr |  | Oct 29 |

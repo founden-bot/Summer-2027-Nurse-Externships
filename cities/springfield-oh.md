@@ -1,0 +1,19 @@
+---
+title: "Nurse externships and student nurse jobs in Springfield, OH (2027)"
+description: "4 open nurse extern, nurse intern and student nurse jobs in Springfield, Ohio, at Mercy Health (Ohio and Kentucky). Updated every day."
+---
+
+# Nurse externships and student nurse jobs in Springfield, OH (2027)
+
+**4 open at 1 employer, newest first. Updated Dec 29, 2026.**
+
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+
+[All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Ohio](../states/ohio.md) · [Other cities](../README.md#by-city)
+
+| Employer | Job | Where | Pay in the posting | Apply by | Posted on |
+|---|---|---|---|---|---|
+| Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Springfield Regional Medical Center - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-springfield-regional-medical-center-prn?utm_source=github&utm_medium=nurse-externship-list) | Springfield, OH |  |  | Dec 9 |
+| Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Oncology Services - Springfield Regional Medical Center](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-oncology-services-springfield-regional-medical-center?utm_source=github&utm_medium=nurse-externship-list) | Springfield, OH |  |  | Dec 8 |
+| Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student (RN) - Med Surg Unit - Springfield Regional Medical Center - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-rn-med-surg-unit-springfield-regional-medical-center-prn?utm_source=github&utm_medium=nurse-externship-list) | Springfield, OH |  |  | Dec 3 |
+| Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student (LPN) - Med Surg Unit - Springfield Regional Medical Center - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-lpn-med-surg-unit-springfield-regional-medical-center-prn?utm_source=github&utm_medium=nurse-externship-list) | Springfield, OH |  |  | Oct 30 |
