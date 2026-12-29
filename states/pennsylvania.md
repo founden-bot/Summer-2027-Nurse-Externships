@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Pennsylvania (2027)"
-description: "29 open nurse extern, nurse intern and student nurse jobs in Pennsylvania, at UPMC, WellSpan Health, Geisinger and others. Updated every day."
+description: "28 open nurse extern, nurse intern and student nurse jobs in Pennsylvania, at UPMC, WellSpan Health, Geisinger and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Pennsylvania (2027)
 
-**29 open at 9 employers, newest first. Updated Dec 28, 2026.**
+**28 open at 8 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -39,7 +39,6 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | WellSpan Health | [Summer 2027 Nurse Extern - Behavioral Health](https://nursingjobs.now/jobs/wellspan-health/summer-2027-nurse-extern-behavioral-health?utm_source=github&utm_medium=nurse-externship-list) | Lebanon, PA |  | Oct 8 |
 | WellSpan Health | [Nurse Extern - Summer 2027 - Good Samaritan Hospital](https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-good-samaritan-hospital?utm_source=github&utm_medium=nurse-externship-list) | Lebanon, PA |  | Oct 7 |
 | Geisinger | [Nursing Student Summer Externship- Apply here for all locations!](https://nursingjobs.now/jobs/geisinger/nursing-student-summer-externship-apply-here-for-all-locations?utm_source=github&utm_medium=nurse-externship-list) | Danville, PA |  | Oct 1 |
-| Penn State Health | [Nurse Extern - Acute Care 3 Medical Oncology](https://nursingjobs.now/jobs/penn-state-health/nurse-extern-acute-care-3-medical-oncology?utm_source=github&utm_medium=nurse-externship-list) | Hershey, PA |  | Sep 29 |
 | UPMC | [Student Nurse Internship (SNI) Program: West Central PA Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-west-central-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | Aug 14 |
 | UPMC | [Student Nurse Internship (SNI) Program: Northwestern PA & Western NY Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-northwestern-pa-western-ny-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | Aug 14 |
 | UPMC | [Student Nurse Internship (SNI) Program: Central PA Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-central-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | Aug 14 |

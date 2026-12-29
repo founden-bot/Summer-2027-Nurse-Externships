@@ -42,7 +42,7 @@ LISTS = {
         "what": "nurse extern, nurse intern and student nurse jobs",
         "group": "Nurse externships and student nurse jobs",
         "page": "/nurse-externship-programs",
-        "dates": "/nurse-externship-programs#application-dates",
+        "dates": "/nurse-externship-deadlines",
         "calendar": "/api/nurse-residencies/dates.ics?kind=externship",
         "dates_title": "Nurse Externship Application Dates for Summer 2027",
         "intro": "Paid jobs for nursing students at US hospitals: nurse externships, nurse internships and student nurse "
@@ -68,7 +68,7 @@ LISTS = {
         "what": "new grad nurse jobs and nurse residencies",
         "group": "New grad nurse jobs and residencies",
         "page": "/new-grad-nurse-jobs",
-        "dates": "/nurse-residency-programs#application-dates",
+        "dates": "/nurse-residency-deadlines",
         "calendar": "/api/nurse-residencies/dates.ics",
         "dates_title": "Nurse Residency Application Dates 2027",
         "intro": "Open jobs for new nurses at US hospitals: nurse residencies, new grad RN jobs and graduate nurse (GN) jobs. "
@@ -237,11 +237,22 @@ def licensed_jobs():
             " · ".join(f"[{label}](#{slug(label)})" for label, _ in FEEDS.values()), "", *sections]
 
 
+def served(path):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(SITE + path, headers={"User-Agent": "nursingjobsnow-public-list/1.0"}), timeout=30) as r:
+            return r.status == 200
+    except OSError:
+        return False
+
+
 def main():
     kind = os.environ.get("LIST")
     if kind not in LISTS:
         sys.exit(f"LIST must be one of {', '.join(LISTS)}")
-    me = LISTS[kind]
+    me = dict(LISTS[kind])
+    # The deadline pages are new (29 Dec 2026). A link goes to one only once the site serves it.
+    if not served(me["dates"]):
+        me["dates"] = {"externships": "/nurse-externship-programs", "residencies": "/nurse-residency-programs"}[kind] + "#application-dates"
 
     def link(url):
         base, _, section = (url if url.startswith("http") else SITE + url).partition("#")
@@ -389,6 +400,7 @@ def main():
         me["before"], "", *outage, *related,
         f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
         *([f"- When hospitals take applications: [{me['dates_title']}](application-dates.md), {len(dates)} windows"] if dates else []),
+        f"- Meet the people who hire: [Nurse hiring events and job fairs](https://github.com/{OWNER}/Nurse-Hiring-Events), the days hospitals interview nurses, in person and online",
         f"- New jobs by email, once a week: [nursingjobs.now/alerts]({link('/alerts')})",
         f"- Practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/{OWNER}/nursing-practice-questions)",
         f"- Before you sign: [what a contract can make a nurse pay back, state by state](https://github.com/{OWNER}/us-nurse-contract-laws)",

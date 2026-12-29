@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Michigan (2027)"
-description: "14 open nurse extern, nurse intern and student nurse jobs in Michigan, at Trinity Health, Beacon Health System, Munson Healthcare and others. Updated every day."
+description: "15 open nurse extern, nurse intern and student nurse jobs in Michigan, at Trinity Health, Beacon Health System, Munson Healthcare and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Michigan (2027)
 
-**14 open at 6 employers, newest first. Updated Dec 28, 2026.**
+**15 open at 7 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/michigan?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -27,3 +27,4 @@ Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nu
 | Munson Healthcare | [Nurse Externship - Days](https://nursingjobs.now/jobs/munson-healthcare/nurse-externship-days?utm_source=github&utm_medium=nurse-externship-list) | Traverse City, Michigan |  | Nov 13 |
 | Beacon Health System | [Nursing Intern KAL](https://nursingjobs.now/jobs/beacon-health-system/nursing-intern-kal?utm_source=github&utm_medium=nurse-externship-list) | Kalamazoo, MI |  | Nov 13 |
 | Beacon Health System | [Nursing Student Intern, Emergency Dept, PRN, Evenings](https://nursingjobs.now/jobs/beacon-health-system/nursing-student-intern-emergency-dept-prn-evenings?utm_source=github&utm_medium=nurse-externship-list) | Allegan, MI |  | Jun 26 |
+| Senior Helpers | [Weekend, Overnights, and PRN Caregiver (CNAs, Nursing Students, and Retired Healthcare Professionals Encouraged to Apply)](https://nursingjobs.now/jobs/senior-helpers/weekend-overnights-and-prn-caregiver-cnas-nursing-students-and-retired-healthcare?utm_source=github&utm_medium=nurse-externship-list) | Grandville, MI | $16 to $18/hr | Jun 23 |

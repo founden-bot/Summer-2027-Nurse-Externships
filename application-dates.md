@@ -5,7 +5,7 @@ description: "When UC San Diego Health, Advocate Health Care, AnMed and others t
 
 # Nurse Externship Application Dates for Summer 2027
 
-**36 application windows at 35 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 28, 2026.**
+**36 application windows at 35 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 29, 2026.**
 
 The shortest is open for 5 days. Confirm the day and the hour on the hospital's own page before you count on it.
 

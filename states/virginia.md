@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Virginia (2027)"
-description: "25 open nurse extern, nurse intern and student nurse jobs in Virginia, at UVA Health, Riverside Health, Ballad Health and others. Updated every day."
+description: "24 open nurse extern, nurse intern and student nurse jobs in Virginia, at UVA Health, Riverside Health, Ballad Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Virginia (2027)
 
-**25 open at 10 employers, newest first. Updated Dec 28, 2026.**
+**24 open at 10 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -26,7 +26,6 @@ Before you sign: [what Virginia law lets an employer ask back from a nurse who l
 | Riverside Health | [N.E.A.T. - Nurse Extern Advancement Training Program](https://nursingjobs.now/jobs/riverside-health/n-e-a-t-nurse-extern-advancement-training-program?utm_source=github&utm_medium=nurse-externship-list) | Riverside College of Health Careers - Newport News, Virginia | $18/hr | Nov 16 |
 | Ballad Health | [Nurse Intern](https://nursingjobs.now/jobs/ballad-health/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Norton, VA and 1 more place |  | Nov 12 |
 | Bon Secours | [2027 Summer Student Nursing Program - Richmond Market](https://nursingjobs.now/jobs/bon-secours/2027-summer-student-nursing-program-richmond-market?utm_source=github&utm_medium=nurse-externship-list) | Richmond, VA | $17.25 to $25.87/hr | Nov 3 |
-| UVA Health | [Nurse Extern-Outpatient Surgical Care](https://nursingjobs.now/jobs/uva-health/nurse-extern-outpatient-surgical-care?utm_source=github&utm_medium=nurse-externship-list) | Culpeper, VA | $17.28/hr | Nov 2 |
 | UVA Health | [Nurse Extern-Med/Tele](https://nursingjobs.now/jobs/uva-health/nurse-extern-med-tele?utm_source=github&utm_medium=nurse-externship-list) | Culpeper, VA | $17.28/hr | Nov 2 |
 | UVA Health | [Nurse Extern- OR](https://nursingjobs.now/jobs/uva-health/nurse-extern-or?utm_source=github&utm_medium=nurse-externship-list) | Haymarket, VA | $17.28/hr | Nov 2 |
 | UVA Health | [Nurse Extern- Medical Oncology](https://nursingjobs.now/jobs/uva-health/nurse-extern-medical-oncology?utm_source=github&utm_medium=nurse-externship-list) | Manassas, VA | $17.28/hr | Nov 2 |

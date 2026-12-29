@@ -1,7 +1,7 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "jobs": [
   {
    "hospital": "University Hospitals",
@@ -5616,24 +5616,6 @@
   },
   {
    "hospital": "UVA Health",
-   "title": "Nurse Extern-Outpatient Surgical Care",
-   "places": [
-    "Culpeper, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "pay_per_hour": {
-    "low": 17.28,
-    "high": 17.28
-   },
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-11-02",
-   "url": "https://nursingjobs.now/jobs/uva-health/nurse-extern-outpatient-surgical-care?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "UVA Health",
    "title": "Nurse Extern-Med/Tele",
    "places": [
     "Culpeper, VA"
@@ -6469,6 +6451,25 @@
   },
   {
    "hospital": "Comfort Keepers",
+   "title": "Caregiver - CNA/PCA/Nursing Student",
+   "places": [
+    "Kennesaw, GA",
+    "Marietta, GA"
+   ],
+   "states": [
+    "GA"
+   ],
+   "pay_per_hour": {
+    "low": 15,
+    "high": 18
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-10-23",
+   "url": "https://nursingjobs.now/jobs/comfort-keepers/caregiver-cna-pca-nursing-student?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Comfort Keepers",
    "title": "CNA/PCA/Nursing Student",
    "places": [
     "Smyrna, GA",
@@ -7253,21 +7254,6 @@
    "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/student-nurse-micu?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Penn State Health",
-   "title": "Nurse Extern - Acute Care 3 Medical Oncology",
-   "places": [
-    "Hershey, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "pay_per_hour": null,
-   "start": null,
-   "apply_by": null,
-   "posted": "2026-09-29",
-   "url": "https://nursingjobs.now/jobs/penn-state-health/nurse-extern-acute-care-3-medical-oncology?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Hunt Regional Healthcare",
    "title": "PRN Nursing Extern",
    "places": [
@@ -7915,6 +7901,24 @@
    "apply_by": null,
    "posted": "2026-06-24",
    "url": "https://nursingjobs.now/jobs/musc-health/nurse-extern-prn-general-surgery-gyn?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Senior Helpers",
+   "title": "Weekend, Overnights, and PRN Caregiver (CNAs, Nursing Students, and Retired Healthcare Professionals Encouraged to Apply)",
+   "places": [
+    "Grandville, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "pay_per_hour": {
+    "low": 16,
+    "high": 18
+   },
+   "start": null,
+   "apply_by": null,
+   "posted": "2026-06-23",
+   "url": "https://nursingjobs.now/jobs/senior-helpers/weekend-overnights-and-prn-caregiver-cnas-nursing-students-and-retired-healthcare?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Reid Health",

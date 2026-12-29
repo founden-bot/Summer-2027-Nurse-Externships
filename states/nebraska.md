@@ -5,7 +5,7 @@ description: "14 open nurse extern, nurse intern and student nurse jobs in Nebra
 
 # Nurse externships and student nurse jobs in Nebraska (2027)
 
-**14 open at 6 employers, newest first. Updated Dec 28, 2026.**
+**14 open at 6 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/nebraska?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
