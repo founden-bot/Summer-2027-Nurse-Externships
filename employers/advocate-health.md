@@ -1,11 +1,11 @@
 ---
 title: "Advocate Health: nurse extern, nurse intern and student nurse jobs (2027)"
-description: "37 open nurse extern, nurse intern and student nurse jobs at Advocate Health. Updated every day."
+description: "38 open nurse extern, nurse intern and student nurse jobs at Advocate Health. Updated every day."
 ---
 
 # Advocate Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**37 open, newest first. Updated Dec 29, 2026.**
+**38 open, newest first. Updated Dec 29, 2026.**
 
 Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/advocate-health?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -15,6 +15,7 @@ Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursing
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Advocate Health | [2027 Nurse Residency Program I Early Application For 2026 Nurse Externs ONLY](https://nursingjobs.now/jobs/advocate-health/2027-nurse-residency-program-i-early-application-for-2026-nurse-externs-only?utm_source=github&utm_medium=nurse-externship-list) | Charlotte, NC | $38.20 to $57.30/hr |  | Dec 21 |
 | Advocate Health | [Summer Nurse Extern - 2027](https://nursingjobs.now/jobs/advocate-health/summer-nurse-extern-2027?utm_source=github&utm_medium=nurse-externship-list) | Macon, GA | $19/hr |  | Dec 11 |
 | Advocate Health | [Nurse Extern II: 11ST Ortho Spine Joint Surgical - Spring 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-11st-ortho-spine-joint-surgical-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - Stroke/ACE MedSurg - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-stroke-ace-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |

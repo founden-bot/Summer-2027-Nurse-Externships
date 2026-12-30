@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in New York (2027)"
-description: "11 open nurse extern, nurse intern and student nurse jobs in New York, at Rochester Regional Health, Access: Supports for Living, Bassett Healthcare Network and others. Updated every day."
+description: "12 open nurse extern, nurse intern and student nurse jobs in New York, at Rochester Regional Health, Mount Sinai Health System, Access: Supports for Living and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in New York (2027)
 
-**11 open at 9 employers, newest first. Updated Dec 29, 2026.**
+**12 open at 9 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -19,6 +19,7 @@ Before you sign: [what New York law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mount Sinai Health System | [2027 Summer Student Nurse Intern - Mount Sinai Health System](https://nursingjobs.now/jobs/mount-sinai-health-system/2027-summer-student-nurse-intern-mount-sinai-health-system?utm_source=github&utm_medium=nurse-externship-list) | NY |  |  | Dec 28 |
 | Access: Supports for Living | [I/DD Nursing Intern](https://nursingjobs.now/jobs/access-supports-for-living/i-dd-nursing-intern?utm_source=github&utm_medium=nurse-externship-list) | Middletown, NY |  |  | Dec 23 |
 | Rochester Regional Health | [Patient Care Tech - Registered Nursing Student: RGH PCT Float Pool - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/patient-care-tech-registered-nursing-student-rgh-pct-float-pool-rochester-ny?utm_source=github&utm_medium=nurse-externship-list) | Rochester, NY | $20/hr |  | Dec 14 |
 | NewYork-Presbyterian | [Summer Nurse Extern Full-Time / Summer Program / Rotating Shifts](https://nursingjobs.now/jobs/newyork-presbyterian/summer-nurse-extern-full-time-summer-program-rotating-shifts?utm_source=github&utm_medium=nurse-externship-list) | White Plains, NY | $22 to $26.40/hr |  | Dec 13 |

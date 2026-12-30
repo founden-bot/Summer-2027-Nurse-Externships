@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs starting Summer 2027"
-description: "40 open nurse extern, nurse intern and student nurse jobs whose title names Summer 2027, at WellSpan Health, Advocate Health, Bon Secours and others. Updated every day."
+description: "41 open nurse extern, nurse intern and student nurse jobs whose title names Summer 2027, at WellSpan Health, Advocate Health, Bon Secours and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs starting Summer 2027
 
-**40 open at 25 employers, newest first. Updated Dec 29, 2026.**
+**41 open at 26 employers, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names this start are here. Many postings leave the date out of the title.
 
@@ -15,6 +15,7 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mount Sinai Health System | [2027 Summer Student Nurse Intern - Mount Sinai Health System](https://nursingjobs.now/jobs/mount-sinai-health-system/2027-summer-student-nurse-intern-mount-sinai-health-system?utm_source=github&utm_medium=nurse-externship-list) | NY |  |  | Dec 28 |
 | Scottish Rite for Children | [2027 Summer Nurse Extern Program](https://nursingjobs.now/jobs/scottish-rite-for-children/2027-summer-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | Dallas, TX |  |  | Dec 23 |
 | WVU Medicine | [Nurse Extern-Summer 2027](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Camden Clark Medical Center (CCMC) and 2 more places |  |  | Dec 22 |
 | WVU Medicine | [UHC-Nurse Externship Summer of 2027](https://nursingjobs.now/jobs/wvu-medicine/uhc-nurse-externship-summer-of-2027?utm_source=github&utm_medium=nurse-externship-list) | United Hospital Center (UHC) |  |  | Dec 21 |

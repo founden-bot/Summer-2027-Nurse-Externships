@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs: ER (2027)"
-description: "18 open nurse extern, nurse intern and student nurse jobs whose title names ER, at GBMC HealthCare, Baptist Health Montgomery, Baptist Health South Florida and others. Updated every day."
+description: "17 open nurse extern, nurse intern and student nurse jobs whose title names ER, at GBMC HealthCare, Baptist Health Montgomery, Baptist Health South Florida and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: ER (2027)
 
-**18 open at 14 employers in 9 states, newest first. Updated Dec 29, 2026.**
+**17 open at 14 employers in 9 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
@@ -22,7 +22,6 @@ Where you could work next: **[New grad ER nurse jobs and residencies](https://nu
 | Mass General Brigham | [ED Unit Service Tech Nursing Student](https://nursingjobs.now/jobs/mass-general-brigham/ed-unit-service-tech-nursing-student?utm_source=github&utm_medium=nurse-externship-list) | Jamaica Plain, MA | $22.44 to $33.34/hr |  | Dec 22 |
 | GBMC HealthCare | [Emergency Department Nursing Student PRN 7a-7p](https://nursingjobs.now/jobs/gbmc-healthcare/emergency-department-nursing-student-prn-7a-7p?utm_source=github&utm_medium=nurse-externship-list) | GBMC Hospital | $16.57 to $23.67/hr |  | Dec 18 |
 | Mercyhealth | [Student Nurse Intern, Emergency Department - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-emergency-department-prn?utm_source=github&utm_medium=nurse-externship-list) | Mercyhealth Freeport Hospital - Freeport, IL | $17.34/hr |  | Dec 14 |
-| GBMC HealthCare | [Nursing Student- Pediatric Emergency/ Inpatient Department (As Needed)](https://nursingjobs.now/jobs/gbmc-healthcare/nursing-student-pediatric-emergency-inpatient-department-as-needed?utm_source=github&utm_medium=nurse-externship-list) | GBMC Hospital | $16.57 to $23.67/hr |  | Dec 4 |
 | GBMC HealthCare | [Nursing Student Pediatric Emergency and Inpatient Department (PRN)](https://nursingjobs.now/jobs/gbmc-healthcare/nursing-student-pediatric-emergency-and-inpatient-department-prn?utm_source=github&utm_medium=nurse-externship-list) | GBMC Hospital | $16.57 to $23.67/hr |  | Dec 4 |
 | UChicago Medicine | [Specialty Nurse Intern, Registry , Adult Emergency Department](https://nursingjobs.now/jobs/uchicago-medicine/specialty-nurse-intern-registry-adult-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $20/hr |  | Dec 1 |
 | UF Health | [Nurse Intern II / ED / PRN](https://nursingjobs.now/jobs/uf-health/nurse-intern-ii-ed-prn?utm_source=github&utm_medium=nurse-externship-list) | Jacksonville, FL |  |  | Nov 25 |

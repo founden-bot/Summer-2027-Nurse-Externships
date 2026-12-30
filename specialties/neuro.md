@@ -9,7 +9,7 @@ description: "22 open nurse extern, nurse intern and student nurse jobs whose ti
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 32 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
@@ -17,10 +17,10 @@ Where you could work next: **[New grad Neuro nurse jobs and residencies](https:/
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Penn State Health | [Nurse Externship Neuro/Trauma - Med Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-neuro-trauma-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 28 |
 | Trinity Health | [Nurse Apprentice Neuro Surgical Trauma (Days)](https://nursingjobs.now/jobs/trinity-health/nurse-apprentice-neuro-surgical-trauma-days?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Dec 23 |
 | Erlanger Health | [Nurse Tech 2 NW7 Neuro/Stroke PRN \* Nursing Student in the last year of Nursing School\*](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-2-nw7-neuro-stroke-prn-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list) | Erlanger Baroness Hospital Chattanooga, TN |  |  | Dec 23 |
 | Erlanger Health | [Nurse Tech 1 NW6 Ortho/Trauma Neurosurgical PRN Nights Nursing Student in the last year of Nursing School](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-nw6-ortho-trauma-neurosurgical-prn-nights-nursing-student-in-the-last-year?utm_source=github&utm_medium=nurse-externship-list) | Erlanger Baroness Hospital Chattanooga, TN |  |  | Dec 23 |
-| University Hospitals | [Student Nurse - Neuro, Surgical, Trauma](https://nursingjobs.now/jobs/university-hospitals/student-nurse-neuro-surgical-trauma?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Dec 22 |
 | CHS (Community Health Systems) | [Nurse Intern Neuro Med/Surg Nights](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-nights?utm_source=github&utm_medium=nurse-externship-list) | Naples, FL |  |  | Dec 18 |
 | CHS (Community Health Systems) | [Nurse Intern Neuro Med/Surg Days](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-days?utm_source=github&utm_medium=nurse-externship-list) | Naples, FL |  |  | Dec 18 |
 | Marshall Health Network | [Nurse Extern - 4 North Neuro](https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-4-north-neuro?utm_source=github&utm_medium=nurse-externship-list) | Huntington, WV |  |  | Dec 17 |

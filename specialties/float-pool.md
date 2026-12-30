@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs: Float Pool (2027)"
-description: "21 open nurse extern, nurse intern and student nurse jobs whose title names Float Pool, at Mercy Health (Ohio and Kentucky), Baptist Health (Arkansas), Reid Health and others. Updated every day."
+description: "21 open nurse extern, nurse intern and student nurse jobs whose title names Float Pool, at Baptist Health (Arkansas), Mercy Health (Ohio and Kentucky), Reid Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Float Pool (2027)
 
-**21 open at 15 employers in 14 states, newest first. Updated Dec 29, 2026.**
+**21 open at 14 employers in 13 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
@@ -17,6 +17,7 @@ Where you could work next: **[New grad Float Pool nurse jobs and residencies](ht
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Baptist Health (Arkansas) | [PCT RN Student IHA - LRPCT Resource Team](https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student-iha-lrpct-resource-team?utm_source=github&utm_medium=nurse-externship-list) | Little Rock, AR |  |  | Dec 28 |
 | Trinity Health | [Temporary Nurse Apprentice Float Pool (Nights)](https://nursingjobs.now/jobs/trinity-health/temporary-nurse-apprentice-float-pool-nights?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Dec 23 |
 | PIH Health | [Student Nurse, Float Pool, Nursing Administration, Per Diem, Days](https://nursingjobs.now/jobs/pih-health/student-nurse-float-pool-nursing-administration-per-diem-days?utm_source=github&utm_medium=nurse-externship-list) | Downey, CA |  |  | Dec 23 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Site Float Pool - The Jewish Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-site-float-pool-the-jewish-hospital?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Dec 22 |
@@ -25,7 +26,6 @@ Where you could work next: **[New grad Float Pool nurse jobs and residencies](ht
 | Williamson Health | [Nurse Extern - Float Pool - Part Time](https://nursingjobs.now/jobs/williamson-health/nurse-extern-float-pool-part-time?utm_source=github&utm_medium=nurse-externship-list) | Franklin, TN |  |  | Dec 20 |
 | Williamson Health | [Nurse Extern - Float Pool - PRN](https://nursingjobs.now/jobs/williamson-health/nurse-extern-float-pool-prn?utm_source=github&utm_medium=nurse-externship-list) | Franklin, TN |  |  | Dec 17 |
 | Rochester Regional Health | [Patient Care Tech - Registered Nursing Student: RGH PCT Float Pool - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/patient-care-tech-registered-nursing-student-rgh-pct-float-pool-rochester-ny?utm_source=github&utm_medium=nurse-externship-list) | Rochester, NY | $20/hr |  | Dec 14 |
-| Ascension | [Student Nurse Intern Float](https://nursingjobs.now/jobs/ascension/student-nurse-intern-float?utm_source=github&utm_medium=nurse-externship-list) | Baltimore, MD | $19.62 to $23.42/hr |  | Dec 14 |
 | CHS (Community Health Systems) | [Nurse Intern Float Pool](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-float-pool?utm_source=github&utm_medium=nurse-externship-list) | Gadsden, AL |  |  | Dec 9 |
 | Duke Health | [DUSON Duke Health Nurse Extern (DNE) - Float Pool](https://nursingjobs.now/jobs/duke-health/duson-duke-health-nurse-extern-dne-float-pool?utm_source=github&utm_medium=nurse-externship-list) | Durham, NC |  |  | Dec 7 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Nursing Float Pool - Lorain Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-nursing-float-pool-lorain-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Lorain, OH |  |  | Dec 6 |

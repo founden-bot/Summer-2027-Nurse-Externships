@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Tennessee (2027)"
-description: "14 open nurse extern, nurse intern and student nurse jobs in Tennessee, at Erlanger Health, Williamson Health, Ballad Health. Updated every day."
+description: "15 open nurse extern, nurse intern and student nurse jobs in Tennessee, at Erlanger Health, Williamson Health, Ballad Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Tennessee (2027)
 
-**14 open at 3 employers, newest first. Updated Dec 29, 2026.**
+**15 open at 4 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Tennessee on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/tennessee?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -17,6 +17,8 @@ Before you sign: [what Tennessee law lets an employer ask back from a nurse who 
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| LifePoint Health | [Nurse Extern (RN) PRN](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern-rn-prn?utm_source=github&utm_medium=nurse-externship-list) | Lawrenceburg, TN |  |  | Dec 28 |
+| Ballad Health | [CNA/Nursing Assistant/Nurse Intern](https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Abingdon, VA and 7 more places |  |  | Dec 28 |
 | Erlanger Health | [Nurse Tech East Wing 3 PRN \* Nursing Student in the last year of Nursing School\*](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-east-wing-3-prn-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list) | Erlanger East Chattanooga, TN |  |  | Dec 24 |
 | Erlanger Health | [Nurse Tech 1 Estar/Surgical Admit Unit \* Nursing Student in last year of Nursing School\* PRN](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-estar-surgical-admit-unit-nursing-student-in-last-year-of-nursing-school-prn?utm_source=github&utm_medium=nurse-externship-list) | Erlanger Baroness Hospital Chattanooga, TN |  |  | Dec 24 |
 | Erlanger Health | [Nurse Tech 1 East Wing 2 Nursing Student in the last year of Nursing School](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-east-wing-2-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list) | Erlanger East Chattanooga, TN |  |  | Dec 24 |
@@ -27,7 +29,6 @@ Before you sign: [what Tennessee law lets an employer ask back from a nurse who 
 | Erlanger Health | [Nurse Tech 1 NW6 Ortho/Trauma Neurosurgical PRN Nights Nursing Student in the last year of Nursing School](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-nw6-ortho-trauma-neurosurgical-prn-nights-nursing-student-in-the-last-year?utm_source=github&utm_medium=nurse-externship-list) | Erlanger Baroness Hospital Chattanooga, TN |  |  | Dec 23 |
 | Erlanger Health | [Nurse Tech 1 Cardiac Stepdown Unit RN Student in the last year of Nursing School](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-cardiac-stepdown-unit-rn-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list) | Erlanger Baroness Hospital Chattanooga, TN |  |  | Dec 23 |
 | Williamson Health | [Nurse Extern - Float Pool - Part Time](https://nursingjobs.now/jobs/williamson-health/nurse-extern-float-pool-part-time?utm_source=github&utm_medium=nurse-externship-list) | Franklin, TN |  |  | Dec 20 |
-| Ballad Health | [CNA/Nursing Assistant/Nurse Intern](https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Kingsport, TN and 7 more places |  |  | Dec 18 |
 | Williamson Health | [Nurse Extern - Various Nursing Departments](https://nursingjobs.now/jobs/williamson-health/nurse-extern-various-nursing-departments?utm_source=github&utm_medium=nurse-externship-list) | Franklin, TN |  |  | Dec 17 |
 | Williamson Health | [Nurse Extern - Float Pool - PRN](https://nursingjobs.now/jobs/williamson-health/nurse-extern-float-pool-prn?utm_source=github&utm_medium=nurse-externship-list) | Franklin, TN |  |  | Dec 17 |
 | Ballad Health | [Nurse Intern](https://nursingjobs.now/jobs/ballad-health/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Norton, VA and 1 more place |  |  | Nov 12 |

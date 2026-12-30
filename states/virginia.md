@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Virginia (2027)"
-description: "24 open nurse extern, nurse intern and student nurse jobs in Virginia, at UVA Health, Riverside Health, Ballad Health and others. Updated every day."
+description: "23 open nurse extern, nurse intern and student nurse jobs in Virginia, at UVA Health, Riverside Health, Ballad Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Virginia (2027)
 
-**24 open at 10 employers, newest first. Updated Dec 29, 2026.**
+**23 open at 10 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -17,8 +17,7 @@ Before you sign: [what Virginia law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| LifePoint Health | [Nurse Extern](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Richlands, VA and 2 more places | $17.16 to $20.38/hr |  | Dec 23 |
-| Ballad Health | [CNA/Nursing Assistant/Nurse Intern](https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Kingsport, TN and 7 more places |  |  | Dec 18 |
+| Ballad Health | [CNA/Nursing Assistant/Nurse Intern](https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Abingdon, VA and 7 more places |  |  | Dec 28 |
 | Centra Health | [2027 Nurse Extern Program](https://nursingjobs.now/jobs/centra-health/2027-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | Lynchburg, VA | $16.50/hr | **Feb 1** | Dec 14 |
 | Sentara Health | [EVENTS: Registered Nursing Student Spring 2027 Virtual Learning](https://nursingjobs.now/jobs/sentara-health/events-registered-nursing-student-spring-2027-virtual-learning?utm_source=github&utm_medium=nurse-externship-list) | Virginia Beach, VA | $41.93 to $61.01/hr |  | Dec 10 |
 | Bon Secours | [2027 Summer Student Nursing Program - Hampton Roads](https://nursingjobs.now/jobs/bon-secours/2027-summer-student-nursing-program-hampton-roads?utm_source=github&utm_medium=nurse-externship-list) | Portsmouth, VA | $17.25 to $25.87/hr |  | Dec 2 |

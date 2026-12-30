@@ -80,7 +80,6 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/tenet-heal
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/the-metrohealth-system.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/trinity-health.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/universal-health-services.html
-https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/university-hospitals.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/upmc.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/uva-health.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/wellspan-health.html
@@ -95,7 +94,6 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/nicu.htm
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/observation.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/oncology.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/orthopedics.html
-https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/pediatrics.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/step-down.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/telemetry.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/starts/may-2027.html

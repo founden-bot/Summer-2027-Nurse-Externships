@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Cincinnati, OH (2027)"
-description: "6 open nurse extern, nurse intern and student nurse jobs in Cincinnati, Ohio, at Mercy Health (Ohio and Kentucky), TriHealth. Updated every day."
+description: "6 open nurse extern, nurse intern and student nurse jobs in Cincinnati, Ohio, at Mercy Health (Ohio and Kentucky). Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Cincinnati, OH (2027)
 
-**6 open at 2 employers, newest first. Updated Dec 29, 2026.**
+**6 open at 1 employer, newest first. Updated Dec 29, 2026.**
 
 **[Nurse externships and student nurse jobs in the Cincinnati, OH area](https://nursingjobs.now/nurse-externship-programs/in/cincinnati-oh?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
 
@@ -15,7 +15,7 @@ description: "6 open nurse extern, nurse intern and student nurse jobs in Cincin
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| TriHealth | [Student Nurse Acute Care Technician](https://nursingjobs.now/jobs/trihealth/student-nurse-acute-care-technician?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Dec 24 |
+| Mercy Health (Ohio and Kentucky) | [Patient Care Assistant (PCA) - Clinical Nursing Student - Progressive Care Unit (PCU) - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-pca-clinical-nursing-student-progressive-care-unit-pcu-west?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH and 1 more place |  |  | Dec 28 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Site Float Pool - The Jewish Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-site-float-pool-the-jewish-hospital?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Dec 22 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Telemetry Unit - Anderson Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-telemetry-unit-anderson-hospital?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Dec 9 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Progressive Care Unit (PCU) - Anderson Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-progressive-care-unit-pcu-anderson?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Dec 3 |

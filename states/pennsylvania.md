@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Pennsylvania (2027)"
-description: "28 open nurse extern, nurse intern and student nurse jobs in Pennsylvania, at UPMC, WellSpan Health, Geisinger and others. Updated every day."
+description: "30 open nurse extern, nurse intern and student nurse jobs in Pennsylvania, at UPMC, WellSpan Health, Geisinger and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Pennsylvania (2027)
 
-**28 open at 8 employers, newest first. Updated Dec 29, 2026.**
+**30 open at 9 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -19,6 +19,8 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Penn State Health | [Nurse Externship Surgical Telemetry - Med/Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-surgical-telemetry-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 28 |
+| Penn State Health | [Nurse Externship Neuro/Trauma - Med Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-neuro-trauma-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 28 |
 | Jefferson Health | [Nurse Extern - Telemetry - FT - Day - Jefferson Einstein Philly](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-telemetry-ft-day-jefferson-einstein-philly?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA |  |  | Dec 17 |
 | Guthrie | [Student Nurse Care Partner - 6SW - Per Diem](https://nursingjobs.now/jobs/guthrie/student-nurse-care-partner-6sw-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Sayre, PA |  |  | Dec 16 |
 | Jefferson Health | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA; Camden County, NJ; Montgomery County, PA; Northeast Philadelphia, PA; Bucks County, PA |  |  | Dec 15 |

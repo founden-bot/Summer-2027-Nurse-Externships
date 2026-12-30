@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in West Virginia (2027)"
-description: "16 open nurse extern, nurse intern and student nurse jobs in West Virginia, at Marshall Health Network, WVU Medicine. Updated every day."
+description: "17 open nurse extern, nurse intern and student nurse jobs in West Virginia, at Marshall Health Network, WVU Medicine, LifePoint Health. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in West Virginia (2027)
 
-**16 open at 2 employers, newest first. Updated Dec 29, 2026.**
+**17 open at 3 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/west-virginia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -15,6 +15,7 @@ Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| LifePoint Health | [Nurse Extern (RN)](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern-rn?utm_source=github&utm_medium=nurse-externship-list) | Beckley, WV |  |  | Dec 28 |
 | WVU Medicine | [Nurse Extern-Summer 2027](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Camden Clark Medical Center (CCMC) and 2 more places |  |  | Dec 22 |
 | WVU Medicine | [UHC-Nurse Externship Summer of 2027](https://nursingjobs.now/jobs/wvu-medicine/uhc-nurse-externship-summer-of-2027?utm_source=github&utm_medium=nurse-externship-list) | United Hospital Center (UHC) |  |  | Dec 21 |
 | Marshall Health Network | [RN Nurse Extern-South 1](https://nursingjobs.now/jobs/marshall-health-network/rn-nurse-extern-south-1?utm_source=github&utm_medium=nurse-externship-list) | Point Pleasant, WV |  |  | Dec 17 |

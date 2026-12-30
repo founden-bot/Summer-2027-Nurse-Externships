@@ -29,6 +29,7 @@ README_CHARS = 90_000   # an AI assistant reads a page's first 100,000 character
 README_PER_EMPLOYER = 5  # and the front page's newest jobs are not one hospital's
 GROUP_MIN = 5       # an employer or a start has its own page from this many jobs
 CITY_MIN = 3        # and a city, which people ask for by name
+YEAR_MIN = 3        # and a class year, which a student asks for first
 
 LISTS = {
     "externships": {
@@ -243,7 +244,12 @@ def main():
 
     # A posting's last day to apply, where it gives one. It stands apart from the day the job went up, which an assistant took
     # for a deadline when it was the only date in the row.
-    apply_by = {j["url"]: w["closes"] for w in doc["application_dates"]["windows"] if w.get("closes") for j in w.get("jobs") or []}
+    apply_by = {j["url"]: j["student"]["apply_by"] for j in jobs if (j.get("student") or {}).get("apply_by")}
+    apply_by.update({j["url"]: w["closes"] for w in doc["application_dates"]["windows"] if w.get("closes") for j in w.get("jobs") or []})
+    # The class years a student job is open to this season, as we read its posting (the site's lib/student-openings.ts).
+    by_year = [(one, many, [j for j in jobs if one in ((j.get("student") or {}).get("class_years") or [])])
+               for one, many in (("freshman", "Freshmen"), ("sophomore", "Sophomores"), ("junior", "Juniors"), ("senior", "Seniors"))]
+    by_year = [(one, many, some) for one, many, some in by_year if len(some) >= YEAR_MIN]
     note = f"\"Posted on\" is the day a job went up, not a last day to apply. \"Apply by\" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on {updated}."
 
     def rows(some):
@@ -339,6 +345,30 @@ def main():
              [f"**{len(some)} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
               *whole, "Only jobs whose title names this start are here. Many postings leave the date out of the title.", "", note, "", f"{back} · [Other start dates](../README.md#by-start-date)", ""] + rows(some))
 
+    def said(j):
+        """One job for a student deciding whether to open it: who it takes, when it runs, by when, as its posting says."""
+        s, last = j["student"], apply_by.get(j["url"])
+        facts = [s["who_can_apply"], s["runs"] and (s["runs"] if s["runs"].startswith(("Starts", "Until")) else f"Runs {s['runs']}"), pay(j)]
+        due = f" **Apply by {day(last, year=True)}.**" if last else ""
+        return f"- **[{text(j['title'])}]({link(j['url'])})**, {text(j['employer'])}, {where(j)}.{due} " + " ".join(f"{text(f).rstrip('.')}." for f in facts if f)
+
+    for one, many, some in by_year:
+        # A last day comes first, then one job of each hospital before anyone's second, so forty openings of one hospital hide nobody.
+        some = sorted(some, key=lambda j: apply_by.get(j["url"]) or "9999")
+        nth, seen_at = {}, {}
+        for j in some:
+            nth[j["url"]] = seen_at[j["employer_slug"]] = seen_at.get(j["employer_slug"], 0) + 1
+        some.sort(key=lambda j: (not apply_by.get(j["url"]), nth[j["url"]] if not apply_by.get(j["url"]) else 0))
+        who = employers_of(some)
+        dated = sum(1 for j in some if apply_by.get(j["url"]))
+        page(f"class-year/{many.lower()}.md", f"Nurse externships and student nurse jobs for {many.lower()} (2027)",
+             f"{len(some)} open nurse externships and student nurse jobs that take nursing {many.lower()}, at {names(who, 3)}: who can apply, dates and pay.",
+             [f"**{len(some)} open at {len(who)} employer{'s' if len(who) != 1 else ''}. Updated {updated}.**", "",
+              f"Your class year now, in the 2026-27 school year. Hospitals say it in many ways (\"completed two clinical semesters\", \"graduating in May 2028\"), so we read each posting whole and put it under the years it leaves open. "
+              f"{'The ones with a last day to apply come first. ' if dated else ''}Read the posting before you count on it.", "",
+              f"[The same jobs by class year on NursingJobs.Now]({link('/nurse-externship-programs#your-year')})", "",
+              f"{back} · [Other class years](../README.md#by-class-year)", ""] + [said(j) for j in some])
+
     # Every window still ahead for these readers: from the hospitals' program pages, and the last day their postings state.
     dates = [w for w in doc["application_dates"]["windows"] if w.get("for", "new_graduates") == me["rows"]]
     url_of = {e["name"]: e["url"] for e in doc["employers"]}
@@ -394,6 +424,9 @@ def main():
     if specialties:
         readme += ["## By specialty", "", ", ".join(f"[{name[0].upper() + name[1:]}](specialties/{key}.md) ({len(some)})" for (key, name), some in specialties), "",
                    "Only the jobs whose title names a unit or a license are counted here.", ""]
+    if by_year:
+        readme += ["## By class year", "", ", ".join(f"[{many}](class-year/{many.lower()}.md) ({len(some)})" for _, many, some in by_year), "",
+                   "What each posting asks of a student, the dates it runs and its last day to apply. A job can take more than one year, and one that names none is only in the lists below.", ""]
     if starts:
         readme += ["## By start date", "", ", ".join(f"[{label}](starts/{slug(label)}.md) ({len(some)})" for label, some in starts), "",
                    "Only the jobs whose title names a start are counted here.", ""]
@@ -430,7 +463,8 @@ def main():
     written["data/jobs.json"] = json.dumps({
         "source": "NursingJobs.Now (https://nursingjobs.now)", "license": "CC BY 4.0", "updated": read, "note": note,
         "jobs": [{"hospital": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "pay_per_hour": j["pay"], "specialty": (j.get("specialty") or {}).get("name"), "units": [units[u]["name"] for u in j.get("units") or [] if u in units],
-                  "start": j["start"]["label"] if j.get("start") else None, "apply_by": apply_by.get(j["url"]), "posted_on": j["posted"], "url": link(j["url"])} for j in jobs],
+                  "start": j["start"]["label"] if j.get("start") else None, "apply_by": apply_by.get(j["url"]),
+                  **({k: j["student"][k] for k in ("who_can_apply", "class_years", "runs")} if j.get("student") else {}), "posted_on": j["posted"], "url": link(j["url"])} for j in jobs],
     }, indent=1, ensure_ascii=False) + "\n"
     pages = f"https://{OWNER}.github.io/{me['repo']}/"
     written["data/pages.txt"] = "\n".join([pages] + sorted(pages + p[:-3] + ".html" for p in written if p.endswith(".md") and p != "README.md")) + "\n"
@@ -441,7 +475,7 @@ def main():
         with open(full, "w") as f:
             f.write(body)
     # An employer or a start that no longer has enough jobs has no page: an old one would show closed jobs as open.
-    for folder in ("states", "employers", "starts", "specialties", "cities"):
+    for folder in ("states", "employers", "starts", "specialties", "cities", "class-year"):
         full = os.path.join(ROOT, folder)
         for name in os.listdir(full) if os.path.isdir(full) else []:
             if name.endswith(".md") and f"{folder}/{name}" not in written:

@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Ohio (2027)"
-description: "43 open nurse extern, nurse intern and student nurse jobs in Ohio, at Mercy Health (Ohio and Kentucky), The MetroHealth System, University Hospitals and others. Updated every day."
+description: "40 open nurse extern, nurse intern and student nurse jobs in Ohio, at Mercy Health (Ohio and Kentucky), The MetroHealth System, Cleveland Clinic and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Ohio (2027)
 
-**43 open at 12 employers, newest first. Updated Dec 29, 2026.**
+**40 open at 12 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/ohio?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -17,16 +17,13 @@ Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| University Hospitals | [Student Nurse - Pediatric Pulmonary](https://nursingjobs.now/jobs/university-hospitals/student-nurse-pediatric-pulmonary?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Dec 24 |
-| TriHealth | [Student Nurse Acute Care Technician](https://nursingjobs.now/jobs/trihealth/student-nurse-acute-care-technician?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Dec 24 |
-| University Hospitals | [Student Nurse - Neuro, Surgical, Trauma](https://nursingjobs.now/jobs/university-hospitals/student-nurse-neuro-surgical-trauma?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Dec 22 |
+| Mercy Health (Ohio and Kentucky) | [Patient Care Assistant (PCA) - Clinical Nursing Student - Progressive Care Unit (PCU) - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-pca-clinical-nursing-student-progressive-care-unit-pcu-west?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH and 1 more place |  |  | Dec 28 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Site Float Pool - The Jewish Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-site-float-pool-the-jewish-hospital?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Dec 22 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Nursing Float Pool - St. Elizabeth Boardman Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-nursing-float-pool-st-elizabeth-boardman-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Boardman, OH |  |  | Dec 21 |
 | TriHealth | [Student Nurse Acute Care Tech - Inpatient Care Unit](https://nursingjobs.now/jobs/trihealth/student-nurse-acute-care-tech-inpatient-care-unit?utm_source=github&utm_medium=nurse-externship-list) | Oxford, OH |  |  | Dec 18 |
 | The MetroHealth System | [Nurse Intern LPN- Inpatient Post-Surgical 6E - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-lpn-inpatient-post-surgical-6e-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Dec 16 |
 | The MetroHealth System | [Nurse Intern - Neuroscience Center 6W - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-neuroscience-center-6w-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Dec 15 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Assistant - Clinical Nursing Student - Progressive Care Unit (PCU) - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-clinical-nursing-student-progressive-care-unit-pcu-west-hospital?utm_source=github&utm_medium=nurse-externship-list) | GreenTwp, OH |  |  | Dec 11 |
-| Mercy Health (Ohio and Kentucky) | [Patient Care Assistant (PCA) - Clinical Nursing Student - Progressive Care Unit (PCU) - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-pca-clinical-nursing-student-progressive-care-unit-pcu-west?utm_source=github&utm_medium=nurse-externship-list) | GreenTwp, OH |  |  | Dec 11 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Patient Care Assistant - Progressive Care Unit (PCU) - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-patient-care-assistant-progressive-care-unit-pcu-west-hospital?utm_source=github&utm_medium=nurse-externship-list) | GreenTwp, OH |  |  | Dec 11 |
 | ProMedica | [Nurse Apprentice Program - Fremont Memorial Hospital](https://nursingjobs.now/jobs/promedica/nurse-apprentice-program-fremont-memorial-hospital?utm_source=github&utm_medium=nurse-externship-list) | Fremont |  |  | Dec 9 |
 | ProMedica | [Nurse Apprentice Program - Fostoria Community Hospital](https://nursingjobs.now/jobs/promedica/nurse-apprentice-program-fostoria-community-hospital?utm_source=github&utm_medium=nurse-externship-list) | Fostoria |  |  | Dec 9 |

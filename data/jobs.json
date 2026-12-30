@@ -5,10 +5,85 @@
  "note": "\"Posted on\" is the day a job went up, not a last day to apply. \"Apply by\" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.",
  "jobs": [
   {
-   "hospital": "University Hospitals",
-   "title": "Student Nurse - Pediatric Pulmonary",
+   "hospital": "University of Mississippi Medical Center",
+   "title": "Student Nurse Tech I - General Surgery/Trauma, ENT & Plastic Surgery – 3 North - PT",
    "places": [
-    "Cleveland, OH"
+    "Jackson, MS"
+   ],
+   "states": [
+    "MS"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/university-of-mississippi-medical-center/student-nurse-tech-i-general-surgery-trauma-ent-plastic-surgery-3-north-pt?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Penn State Health",
+   "title": "Nurse Externship Surgical Telemetry - Med/Surg",
+   "places": [
+    "Camp HIll, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Med-Surg",
+    "Telemetry"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/penn-state-health/nurse-externship-surgical-telemetry-med-surg?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Penn State Health",
+   "title": "Nurse Externship Neuro/Trauma - Med Surg",
+   "places": [
+    "Camp HIll, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Med-Surg",
+    "Neuro"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/penn-state-health/nurse-externship-neuro-trauma-med-surg?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Mount Sinai Health System",
+   "title": "2027 Summer Student Nurse Intern - Mount Sinai Health System",
+   "places": [
+    "NY"
+   ],
+   "states": [
+    "NY"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": "Summer 2027",
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/mount-sinai-health-system/2027-summer-student-nurse-intern-mount-sinai-health-system?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Mercy Health (Ohio and Kentucky)",
+   "title": "Patient Care Assistant (PCA) - Clinical Nursing Student - Progressive Care Unit (PCU) - West Hospital",
+   "places": [
+    "Cincinnati, OH",
+    "GreenTwp, OH"
    ],
    "states": [
     "OH"
@@ -16,29 +91,148 @@
    "pay_per_hour": null,
    "specialty": null,
    "units": [
-    "Pediatric"
+    "Step-Down and PCU"
    ],
    "start": null,
    "apply_by": null,
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/university-hospitals/student-nurse-pediatric-pulmonary?utm_source=github&utm_medium=nurse-externship-list"
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-pca-clinical-nursing-student-progressive-care-unit-pcu-west?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "TriHealth",
-   "title": "Student Nurse Acute Care Technician",
+   "hospital": "LifePoint Health",
+   "title": "Nurse Extern (RN) PRN",
    "places": [
-    "Cincinnati, OH"
+    "Lawrenceburg, TN"
    ],
    "states": [
-    "OH"
+    "TN"
    ],
    "pay_per_hour": null,
    "specialty": null,
    "units": [],
    "start": null,
    "apply_by": null,
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/trihealth/student-nurse-acute-care-technician?utm_source=github&utm_medium=nurse-externship-list"
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/lifepoint-health/nurse-extern-rn-prn?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "LifePoint Health",
+   "title": "Nurse Extern (RN)",
+   "places": [
+    "Beckley, WV"
+   ],
+   "states": [
+    "WV"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/lifepoint-health/nurse-extern-rn?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Intermountain Health",
+   "title": "Student Nurse Extern",
+   "places": [
+    "Good Samaritan Hospital"
+   ],
+   "states": [
+    "CO"
+   ],
+   "pay_per_hour": {
+    "low": 25,
+    "high": 25
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/intermountain-health/student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Hartford HealthCare",
+   "title": "Student Nursing Technician",
+   "places": [
+    "Connecticut, CT",
+    "Bridgeport, CT"
+   ],
+   "states": [
+    "CT"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Baptist Health (Arkansas)",
+   "title": "PCT RN Student IHA - LRPCT Resource Team",
+   "places": [
+    "Little Rock, AR"
+   ],
+   "states": [
+    "AR"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Float Pool"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student-iha-lrpct-resource-team?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Ballad Health",
+   "title": "CNA/Nursing Assistant/Nurse Intern",
+   "places": [
+    "Abingdon, VA",
+    "Kingsport, TN",
+    "Johnson City, TN",
+    "Bristol, TN",
+    "Rogersville, TN",
+    "Greeneville, TN",
+    "Elizabethton, TN",
+    "Pennington Gap, VA"
+   ],
+   "states": [
+    "VA",
+    "TN"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Ascension",
+   "title": "Student Registered Nurse Intern",
+   "places": [
+    "Hoffman Estates, IL"
+   ],
+   "states": [
+    "IL"
+   ],
+   "pay_per_hour": {
+    "low": 18.73,
+    "high": 22.35
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/ascension/student-registered-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "PIH Health",
@@ -218,28 +412,6 @@
    "apply_by": null,
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-emergency-department-pt-7p-4-30a?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Ascension",
-   "title": "Nurse Intern Oncology",
-   "places": [
-    "Wichita, KS"
-   ],
-   "states": [
-    "KS"
-   ],
-   "pay_per_hour": {
-    "low": 16.95,
-    "high": 20.23
-   },
-   "specialty": null,
-   "units": [
-    "Oncology"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-24",
-   "url": "https://nursingjobs.now/jobs/ascension/nurse-intern-oncology?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Western Missouri Medical Center",
@@ -466,30 +638,6 @@
    "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-intermediate-intensive-care-unit-incu-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "LifePoint Health",
-   "title": "Nurse Extern",
-   "places": [
-    "Richlands, VA",
-    "Rutherfordton, NC",
-    "Lebanon, KY"
-   ],
-   "states": [
-    "VA",
-    "NC",
-    "KY"
-   ],
-   "pay_per_hour": {
-    "low": 17.16,
-    "high": 20.38
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/lifepoint-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Erlanger Health",
    "title": "Nurse Tech 2 PRN Cardiac Short Stay RN student in the last semester of nursing school",
    "places": [
@@ -713,25 +861,6 @@
    "apply_by": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "University Hospitals",
-   "title": "Student Nurse - Neuro, Surgical, Trauma",
-   "places": [
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "Neuro"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/university-hospitals/student-nurse-neuro-surgical-trauma?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Trinity Health",
@@ -1109,6 +1238,26 @@
    "url": "https://nursingjobs.now/jobs/ascension/nurse-intern-medical-icu?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
+   "hospital": "Advocate Health",
+   "title": "2027 Nurse Residency Program I Early Application For 2026 Nurse Externs ONLY",
+   "places": [
+    "Charlotte, NC"
+   ],
+   "states": [
+    "NC"
+   ],
+   "pay_per_hour": {
+    "low": 38.2,
+    "high": 57.3
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-21",
+   "url": "https://nursingjobs.now/jobs/advocate-health/2027-nurse-residency-program-i-early-application-for-2026-nurse-externs-only?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
    "hospital": "Williamson Health",
    "title": "Nurse Extern - Float Pool - Part Time",
    "places": [
@@ -1396,31 +1545,6 @@
    "apply_by": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-days?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Ballad Health",
-   "title": "CNA/Nursing Assistant/Nurse Intern",
-   "places": [
-    "Kingsport, TN",
-    "Johnson City, TN",
-    "Bristol, TN",
-    "Rogersville, TN",
-    "Greeneville, TN",
-    "Abingdon, VA",
-    "Elizabethton, TN",
-    "Pennington Gap, VA"
-   ],
-   "states": [
-    "TN",
-    "VA"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-18",
-   "url": "https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Ascension",
@@ -1805,25 +1929,6 @@
    "apply_by": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/deaconess-health-system/lpn-opportunity-for-rn-students-prn?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "University of Mississippi Medical Center",
-   "title": "Student Nurse Tech- Adult Acute Care- Progressive Care Unit- 4 North",
-   "places": [
-    "Jackson, MS - Main Campus"
-   ],
-   "states": [
-    "MS"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "Step-Down and PCU"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-16",
-   "url": "https://nursingjobs.now/jobs/university-of-mississippi-medical-center/student-nurse-tech-adult-acute-care-progressive-care-unit-4-north?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "The MetroHealth System",
@@ -2328,26 +2433,6 @@
    "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/nurse-extern-i?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "ECU Health",
-   "title": "Nursing Assistant (NA) - Central Staffing Office - PRN for Nursing Students",
-   "places": [
-    "Greenville, NC"
-   ],
-   "states": [
-    "NC"
-   ],
-   "pay_per_hour": {
-    "low": 18,
-    "high": 21.97
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/ecu-health/nursing-assistant-na-central-staffing-office-prn-for-nursing-students?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Centra Health",
    "title": "2027 Nurse Extern Program",
    "places": [
@@ -2366,28 +2451,6 @@
    "apply_by": "2027-02-01",
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/centra-health/2027-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Ascension",
-   "title": "Student Nurse Intern Float",
-   "places": [
-    "Baltimore, MD"
-   ],
-   "states": [
-    "MD"
-   ],
-   "pay_per_hour": {
-    "low": 19.62,
-    "high": 23.42
-   },
-   "specialty": null,
-   "units": [
-    "Float Pool"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-14",
-   "url": "https://nursingjobs.now/jobs/ascension/student-nurse-intern-float?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "NewYork-Presbyterian",
@@ -2541,25 +2604,6 @@
    "apply_by": null,
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-clinical-nursing-student-progressive-care-unit-pcu-west-hospital?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Mercy Health (Ohio and Kentucky)",
-   "title": "Patient Care Assistant (PCA) - Clinical Nursing Student - Progressive Care Unit (PCU) - West Hospital",
-   "places": [
-    "GreenTwp, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "Step-Down and PCU"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-pca-clinical-nursing-student-progressive-care-unit-pcu-west?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
@@ -3617,29 +3661,6 @@
   },
   {
    "hospital": "GBMC HealthCare",
-   "title": "Nursing Student- Pediatric Emergency/ Inpatient Department (As Needed)",
-   "places": [
-    "GBMC Hospital"
-   ],
-   "states": [
-    "MD"
-   ],
-   "pay_per_hour": {
-    "low": 16.57,
-    "high": 23.67
-   },
-   "specialty": null,
-   "units": [
-    "ER",
-    "Pediatric"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/gbmc-healthcare/nursing-student-pediatric-emergency-inpatient-department-as-needed?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "GBMC HealthCare",
    "title": "Nursing Student Pediatric Emergency and Inpatient Department (PRN)",
    "places": [
     "GBMC Hospital"
@@ -3695,26 +3716,6 @@
    "apply_by": null,
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/broward-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Ascension",
-   "title": "Student Registered Nurse Intern",
-   "places": [
-    "Hoffman Estates, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay_per_hour": {
-    "low": 18.73,
-    "high": 22.35
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/ascension/student-registered-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Ascension",
@@ -4273,30 +4274,13 @@
    "url": "https://nursingjobs.now/jobs/trinity-health/grand-rapids-nurse-extern-nursing-students-externship?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Hartford HealthCare",
-   "title": "Student Nursing Technician",
-   "places": [
-    "Bridgeport, CT"
-   ],
-   "states": [
-    "CT"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-11-27",
-   "url": "https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Right at Home Peachtree City",
    "title": "Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg",
    "places": [
     "Fayetteville, GA",
     "Peachtree City, GA",
-    "Newnan, GA",
     "Columbus, GA",
+    "Newnan, GA",
     "Lagrange, GA",
     "Griffin, GA"
    ],
@@ -5482,6 +5466,25 @@
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/2027-summer-student-nursing-program-cincinnati-market?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
+   "hospital": "LifePoint Health",
+   "title": "Nurse Extern",
+   "places": [
+    "Rutherfordton, NC",
+    "Lebanon, KY"
+   ],
+   "states": [
+    "NC",
+    "KY"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-11-17",
+   "url": "https://nursingjobs.now/jobs/lifepoint-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
    "hospital": "Beacon Health System",
    "title": "Nursing Intern 3N",
    "places": [
@@ -5739,26 +5742,6 @@
    "apply_by": null,
    "posted_on": "2026-11-13",
    "url": "https://nursingjobs.now/jobs/mu-health-care/student-nurse-externship-2027?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "GBMC HealthCare",
-   "title": "Nursing Extern",
-   "places": [
-    "GBMC Hospital"
-   ],
-   "states": [
-    "MD"
-   ],
-   "pay_per_hour": {
-    "low": 16.57,
-    "high": 23.67
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-11-13",
-   "url": "https://nursingjobs.now/jobs/gbmc-healthcare/nursing-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Beacon Health System",

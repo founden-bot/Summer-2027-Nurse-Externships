@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Colorado (2027)"
-description: "7 open nurse extern, nurse intern and student nurse jobs in Colorado, at Denver Health, AdventHealth, CommonSpirit Health and others. Updated every day."
+description: "8 open nurse extern, nurse intern and student nurse jobs in Colorado, at Denver Health, Intermountain Health, AdventHealth and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Colorado (2027)
 
-**7 open at 5 employers, newest first. Updated Dec 29, 2026.**
+**8 open at 5 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Colorado on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/colorado?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -19,6 +19,7 @@ Before you sign: [what Colorado law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Intermountain Health | [Student Nurse Extern](https://nursingjobs.now/jobs/intermountain-health/student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Good Samaritan Hospital | $25/hr |  | Dec 28 |
 | Denver Health | [Nursing Extern 1 (NE1) - Surgical ICU (SICU)](https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-surgical-icu-sicu?utm_source=github&utm_medium=nurse-externship-list) | Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204 | $26/hr |  | Dec 24 |
 | Denver Health | [Nursing Extern 1 (NE1) - Acute Care - Medical/Oncology](https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-acute-care-medical-oncology?utm_source=github&utm_medium=nurse-externship-list) | Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204 | $26/hr |  | Dec 24 |
 | Denver Health | [Nursing Extern 1 (NE1) - Acute Care - Med/Surg/Tele](https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-acute-care-med-surg-tele?utm_source=github&utm_medium=nurse-externship-list) | Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204 | $26/hr |  | Dec 24 |
