@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Scottish Rite for Children | [2027 Summer Nurse Extern Program](https://nursingjobs.now/jobs/scottish-rite-for-children/2027-summer-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | Dallas, TX |  |  | Dec 23 |
+| Scottish Rite for Children | [2027 Summer Nurse Extern Program](https://nursingjobs.now/jobs/scottish-rite-for-children/2027-summer-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | Dallas, TX |  | **Feb 10** | Dec 23 |
 | Creative Solutions in Healthcare | [Student Nurse Aide](https://nursingjobs.now/jobs/creative-solutions-in-healthcare/student-nurse-aide?utm_source=github&utm_medium=nurse-externship-list) | Yorktown, TX and 15 more places |  |  | Dec 21 |
 | Creative Solutions in Healthcare | [Student Nurse Aide $1000 Sign on Bonus](https://nursingjobs.now/jobs/creative-solutions-in-healthcare/student-nurse-aide-1000-sign-on-bonus?utm_source=github&utm_medium=nurse-externship-list) | McLean, TX |  |  | Dec 9 |
 | Universal Health Services | [Nursing Student/Apprentice Austin Community College](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-austin-community-college?utm_source=github&utm_medium=nurse-externship-list) | AUSTIN, TX |  |  | Nov 22 |

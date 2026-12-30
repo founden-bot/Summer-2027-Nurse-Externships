@@ -15,7 +15,7 @@ description: "4 open nurse extern, nurse intern and student nurse jobs in Louisv
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| UofL Health | [Nursing Scholar Program for Admitted Nursing Students - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/nursing-scholar-program-for-admitted-nursing-students-louisville-ky?utm_source=github&utm_medium=nurse-externship-list) | Louisville, KY |  |  | Oct 30 |
-| UofL Health | [2027 Summer Nurse Extern Program - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/2027-summer-nurse-extern-program-louisville-ky?utm_source=github&utm_medium=nurse-externship-list) | Louisville, KY |  |  | Oct 30 |
+| UofL Health | [Nursing Scholar Program for Admitted Nursing Students - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/nursing-scholar-program-for-admitted-nursing-students-louisville-ky?utm_source=github&utm_medium=nurse-externship-list) | Louisville, KY |  | **Jan 31** | Oct 30 |
+| UofL Health | [2027 Summer Nurse Extern Program - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/2027-summer-nurse-extern-program-louisville-ky?utm_source=github&utm_medium=nurse-externship-list) | Louisville, KY |  | **Mar 1** | Oct 30 |
 | Baptist Health (Kentucky) | [Nursing Student Knowledge Program (June 15th and November 15th Application Deadlines)](https://nursingjobs.now/jobs/baptist-health-kentucky/nursing-student-knowledge-program-june-15th-and-november-15th-application-deadlines?utm_source=github&utm_medium=nurse-externship-list) | Louisville, KY |  |  | Aug 26 |
 | Baptist Health (Kentucky) | [Nursing Student PACE Program](https://nursingjobs.now/jobs/baptist-health-kentucky/nursing-student-pace-program?utm_source=github&utm_medium=nurse-externship-list) | Louisville, KY |  |  | Aug 20 |

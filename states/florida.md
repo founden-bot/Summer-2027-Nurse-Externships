@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Florida (2027)"
-description: "36 open nurse extern, nurse intern and student nurse jobs in Florida, at Universal Health Services, Tenet Healthcare, Baptist Health South Florida and others. Updated every day."
+description: "35 open nurse extern, nurse intern and student nurse jobs in Florida, at Universal Health Services, Tenet Healthcare, Baptist Health South Florida and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Florida (2027)
 
-**36 open at 14 employers, newest first. Updated Dec 29, 2026.**
+**35 open at 14 employers, newest first. Updated Dec 29, 2026.**
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -43,7 +43,6 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | Tenet Healthcare | [West Boca Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/west-boca-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | Boca Raton, FL |  |  | Oct 27 |
 | Tenet Healthcare | [St. Mary's Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/st-mary-s-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | West Palm Beach, FL |  |  | Oct 27 |
 | Tenet Healthcare | [Palm Beach Health Network - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-health-network-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | West Palm Beach, FL; Palm Beach Gardens, FL; Delray Beach, FL; Boca Raton, FL |  |  | Oct 27 |
-| Tenet Healthcare | [Good Samaritan Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/good-samaritan-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | West Palm Beach, FL |  |  | Oct 27 |
 | Tenet Healthcare | [Delray Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/delray-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | Delray Beach, FL |  |  | Oct 27 |
 | AdventHealth | [Student Nurse Tech East Florida Division](https://nursingjobs.now/jobs/adventhealth/student-nurse-tech-east-florida-division?utm_source=github&utm_medium=nurse-externship-list) | Deland, FL and 4 more places | $16.02 to $25.63/hr |  | Oct 19 |
 | Tenet Healthcare | [Palm Beach Gardens Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-gardens-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | Palm Beach Gardens, FL |  |  | Oct 7 |

@@ -5,23 +5,6 @@
  "note": "\"Posted on\" is the day a job went up, not a last day to apply. \"Apply by\" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.",
  "jobs": [
   {
-   "hospital": "University of Mississippi Medical Center",
-   "title": "Student Nurse Tech I - General Surgery/Trauma, ENT & Plastic Surgery – 3 North - PT",
-   "places": [
-    "Jackson, MS"
-   ],
-   "states": [
-    "MS"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-28",
-   "url": "https://nursingjobs.now/jobs/university-of-mississippi-medical-center/student-nurse-tech-i-general-surgery-trauma-ent-plastic-surgery-3-north-pt?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Penn State Health",
    "title": "Nurse Externship Surgical Telemetry - Med/Surg",
    "places": [
@@ -38,6 +21,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students of an accredited program with one clinical rotation, or graduate nurses without boards",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/penn-state-health/nurse-externship-surgical-telemetry-med-surg?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -58,6 +44,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students of an accredited program with one clinical rotation, or graduate nurses without boards",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/penn-state-health/nurse-externship-neuro-trauma-med-surg?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -75,6 +64,9 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "BSN in progress with a high school diploma, a 3.5 GPA or above, and the first clinical year completed",
+   "class_years": [],
+   "runs": "June to August 2027",
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/mount-sinai-health-system/2027-summer-student-nurse-intern-mount-sinai-health-system?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -95,6 +87,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-pca-clinical-nursing-student-progressive-care-unit-pcu-west?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -112,6 +107,12 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Third-year nursing students or higher, enrolled in an accredited School of Nursing",
+   "class_years": [
+    "junior",
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/lifepoint-health/nurse-extern-rn-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -129,6 +130,12 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Current student in a first-year ADN program, or a BSN student who has completed two years",
+   "class_years": [
+    "junior",
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/lifepoint-health/nurse-extern-rn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -149,6 +156,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students in good standing who have completed at least one medical/surgical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/intermountain-health/student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -167,6 +177,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited ASN or BSN program in good standing, for a nursing technician role",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -186,6 +199,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "PCT RN students with 12 college credit hours, English Composition at a C or higher, and a 2.0 GPA",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student-iha-lrpct-resource-team?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -211,6 +227,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students in an ADN, BSN or LPN program who finished fundamentals in nursing and stay enrolled",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -231,6 +250,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "High school graduates accepted or enrolled in a nursing program, starting classes within 90 days of hire",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-28",
    "url": "https://nursingjobs.now/jobs/ascension/student-registered-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -265,6 +287,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students (RN or LPN) within 6 months of graduating from an accredited nursing program",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/erlanger-health/nurse-tech-east-wing-3-prn-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -282,6 +309,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students (RN or LPN) within one year of graduating may take this PRN nurse tech role on a surgical admit unit",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-estar-surgical-admit-unit-nursing-student-in-last-year-of-nursing-school-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -299,6 +331,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students (RN or LPN) within one year of graduating may take this nurse tech role on a medical and surgical unit",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-east-wing-2-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -321,6 +358,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students still enrolled in an ADN or BSN program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-surgical-icu-sicu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -343,6 +383,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students still enrolled in an ADN or BSN program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-acute-care-medical-oncology?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -366,6 +409,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students still enrolled in an ADN or BSN program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-acute-care-med-surg-tele?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -388,6 +434,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an ADN or BSN program in good standing, one medical-surgical clinical done, within 15 months of completing the degree",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-observation-per-diem-07a-7-30p?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -410,6 +459,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an ADN or BSN program, within 15 months of completing the degree, with one medical-surgical clinical done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-24",
    "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-emergency-department-pt-7p-4-30a?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -427,6 +479,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Student in good standing in an accredited RN program, having finished nursing fundamentals",
+   "class_years": [],
+   "runs": "June 7 to July 31, 2027",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/western-missouri-medical-center/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -481,7 +536,12 @@
    "specialty": null,
    "units": [],
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-02-10",
+   "who_can_apply": "Full-time BSN or ADN students returning as seniors in fall 2027, graduating December 2027 or May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 17 to August 6, 2027 (12 weeks)",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/scottish-rite-for-children/2027-summer-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -505,6 +565,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students with a first clinical rotation done, or no more than 90 days past degree conferral",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/ssm-health/nurse-extern-cardiac-stepdown-unit?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -543,6 +606,11 @@
    ],
    "start": null,
    "apply_by": "2026-12-30",
+   "who_can_apply": "Nursing students enrolled in an accredited program, entering their final year in fall 2027",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "Starts June 2027",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/nemours/student-nurse-extern-nicu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -560,6 +628,11 @@
    "units": [],
    "start": null,
    "apply_by": "2026-12-30",
+   "who_can_apply": "Nursing students enrolled in an accredited nursing program, entering their final year in fall 2027",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "Starts June 2027",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/nemours/student-nurse-extern-cicu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -577,6 +650,9 @@
    "units": [],
    "start": null,
    "apply_by": "2026-12-30",
+   "who_can_apply": "Nursing students enrolled in an accredited nursing program, with an HS diploma or equivalent",
+   "class_years": [],
+   "runs": "Starts June 2027",
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/nemours/student-nurse-extern-acute-care?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -596,6 +672,11 @@
    ],
    "start": null,
    "apply_by": "2026-12-30",
+   "who_can_apply": "Nursing students enrolled in an accredited school of nursing, entering their final year in fall 2027",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/nemours/picu-nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -615,6 +696,11 @@
    ],
    "start": null,
    "apply_by": "2026-12-30",
+   "who_can_apply": "Nursing students entering their last year of nursing school in fall 2027",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/nemours/nurse-extern-operating-room?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -634,6 +720,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students who have completed one semester of a nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-intermediate-intensive-care-unit-incu-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -654,6 +743,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students (RN or LPN) within 6 months of graduating may take this PRN nurse tech 2 role on a cardiac short stay unit",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/erlanger-health/nurse-tech-2-prn-cardiac-short-stay-rn-student-in-the-last-semester-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -671,6 +765,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students (RN or LPN) within one year of graduating may take this PRN nurse tech 2 role on a trauma and surgical unit",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/erlanger-health/nurse-tech-2-nw9s-trauma-surgical-prn-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -690,6 +789,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students (RN or LPN) within 6 months of graduating may take this PRN nurse tech 2 role on a neuro and stroke unit",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/erlanger-health/nurse-tech-2-nw7-neuro-stroke-prn-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -709,6 +813,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students (RN or LPN) within one year of graduating may take this PRN night nurse tech role on a renal unit",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-ww3-renal-prn-nights-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -729,6 +838,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students (RN or LPN) within one year of graduating, with a medical background required",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-nw6-ortho-trauma-neurosurgical-prn-nights-nursing-student-in-the-last-year?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -749,6 +863,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students (RN or LPN) within one year of graduating may take this nurse tech 1 role on a cardiac stepdown unit",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-cardiac-stepdown-unit-rn-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -768,6 +887,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing program, fundamentals clinicals completed, with 0 to 1 years of healthcare experience",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -788,6 +910,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Student nursing assistants with patient care experience, a CNA program done, or a sophomore year of nursing completed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/blessing-hospital/certified-nursing-assistant-cna-student-nursing-assistant-sna?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -805,6 +930,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Accepted into or enrolled in a nursing program, starting classes within 90 days of hire, with BLS within 30 days of hire",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/beacon-health-system/nursing-intern-2-kal?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -822,6 +950,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Associate-level nursing students in a degree program that gives credit for the internship",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-23",
    "url": "https://nursingjobs.now/jobs/access-supports-for-living/i-dd-nursing-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -839,6 +970,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Student in good standing in an accredited nursing program who has finished nursing fundamentals",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/western-missouri-medical-center/student-nurse-tech-w-stipend-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -859,6 +993,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Students entering their final semester or year of a diploma, associate or baccalaureate RN program",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -878,6 +1017,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in good standing at an accredited school of nursing, with two semesters done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/trinity-health/nurse-extern-emergency-department?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -948,6 +1090,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students who have had classroom instruction up to medication administration and IV therapy",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/onvida-health/nurse-extern-ii-tower-2-night-shift-yuma-az?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -967,6 +1112,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-site-float-pool-the-jewish-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -986,6 +1134,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students who have completed a Nursing Fundamentals course",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1003,30 +1154,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students who have completed a Nursing Fundamentals course",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Mass General Brigham",
-   "title": "ED Unit Service Tech Nursing Student",
-   "places": [
-    "Jamaica Plain, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "pay_per_hour": {
-    "low": 22.44,
-    "high": 33.34
-   },
-   "specialty": null,
-   "units": [
-    "ER"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/mass-general-brigham/ed-unit-service-tech-nursing-student?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "WVU Medicine",
@@ -1042,6 +1174,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Students entering their final semester or year of a diploma, associate or baccalaureate RN program",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/wvu-medicine/uhc-nurse-externship-summer-of-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1059,6 +1196,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited LPN program, at least in the first semester of the nursing coursework",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/unity-health/nurse-intern-l-6p-6a-prn-float-pool?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1079,6 +1219,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students currently enrolled in a Registered Nurse program and in good standing, with two clinical rotations done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/silver-cross-hospital/student-nurse-assistant?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1115,6 +1258,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have completed one clinical course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-nursing-float-pool-st-elizabeth-boardman-hospital-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1143,6 +1289,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an RN or LPN program who have finished the first term of nursing courses",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/encompass-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1195,6 +1344,11 @@
    "units": [],
    "start": null,
    "apply_by": "2027-02-14",
+   "who_can_apply": "Current nursing students in an accredited RN program preparing for the NCLEX-RN",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "Starts May 24, 2027, for 11 weeks",
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/christianacare/summer-only-or-year-round-nurse-extern-cecil-newark-and-wilmington-available?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1234,6 +1388,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Accepted into or enrolled in a nursing program, starting classes within 90 days of hire; high school diploma or GED",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/ascension/nurse-intern-medical-icu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1273,6 +1430,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students in an accredited ADN or BSN program in middle Tennessee",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-20",
    "url": "https://nursingjobs.now/jobs/williamson-health/nurse-extern-float-pool-part-time?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1290,6 +1450,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Actively enrolled in a professional nursing program and has completed a fundamentals of nursing course",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-20",
    "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/student-nurse-tech-sf?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1307,6 +1470,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in a BSN program (Missouri Western, William Jewell or Park), with fundamentals of nursing completed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-20",
    "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/student-nurse-tech-snt?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1324,6 +1490,9 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Students currently enrolled in an accredited nursing school for an associate or bachelor degree",
+   "class_years": [],
+   "runs": "May 24 to July 30, 2027",
    "posted_on": "2026-12-20",
    "url": "https://nursingjobs.now/jobs/the-university-of-kansas-health-system/nursing-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1343,6 +1512,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students currently attending and in good standing at an accredited school of nursing, with two clinical rotations done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/trinity-health/nurse-extern-5s-oncology-unit?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1360,6 +1532,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Student nurses in an LPN or RN program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/trihealth/student-nurse-acute-care-tech-inpatient-care-unit?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1377,6 +1552,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students currently enrolled in an accredited nursing program who have completed Fundamentals or Med Surg",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-medical-specialty?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1394,6 +1572,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students who have completed a Nursing Fundamentals course",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-prn-4th-nursing-routine?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1411,6 +1592,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Current MUSC College of Nursing students who have finished the required hours of Medical-Surgical 2",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-10w-trauma-spine?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1430,6 +1614,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Current MUSC College of Nursing students who have finished the required hours of Medical-Surgical 2",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-10e-orthopedics?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1467,6 +1654,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students currently enrolled in good academic standing in an accredited school of nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/gbmc-healthcare/emergency-department-nursing-student-prn-7a-7p?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1484,6 +1674,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing program, fundamentals clinicals completed, with 0 to 1 years of healthcare experience",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/chs-community-health-systems/pt-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1503,6 +1696,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an RN or LPN program past the first semester, with fundamentals clinicals completed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-ortho?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1523,6 +1719,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing program, fundamentals clinicals completed, with 0 to 1 years of healthcare experience",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-nights?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1543,6 +1742,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing program, fundamentals clinicals completed, with 0 to 1 years of healthcare experience",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-days?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1565,6 +1767,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Accepted into or enrolled in a nursing program, starting classes within 90 days of hire; high school diploma or GED",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-18",
    "url": "https://nursingjobs.now/jobs/ascension/nursing-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1582,6 +1787,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students in an accredited ADN or BSN program in middle Tennessee",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/williamson-health/nurse-extern-various-nursing-departments?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1601,6 +1809,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students in an accredited ADN or BSN program in middle Tennessee",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/williamson-health/nurse-extern-float-pool-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1616,6 +1827,9 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing school: 2 med-surg rotations if 4-year, 1 med-surg plus work experience if 2-year",
+   "class_years": [],
+   "runs": "May 24 to August 31, 2027",
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/thedacare/summer-2027-nurse-externship?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1633,6 +1847,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited RN program, associate or bachelor degree, after an academic clinical experience",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/sanford-health/sanford-student-nurse-internship-program-marshfield-medical-center?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1704,6 +1921,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an approved school of nursing who have finished the first semester",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/marshall-health-network/rn-nurse-extern-south-1?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1723,6 +1943,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an approved school of nursing, or graduates awaiting a temporary permit",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/marshall-health-network/nurse-intern-telemetry-i-part-time-6162?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1740,6 +1963,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an approved school of nursing, or graduates awaiting a temporary permit, for a part-time IMCU role",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/marshall-health-network/nurse-intern-imcu-part-time-6027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1760,6 +1986,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an approved school of nursing, or graduates awaiting a temporary permit",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/marshall-health-network/nurse-intern-cardiac-stepdown-part-time-6028?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1779,6 +2008,12 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Juniors or seniors in an accredited professional nursing program, with two letters from instructors",
+   "class_years": [
+    "junior",
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-sicu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1796,6 +2031,12 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Juniors or seniors in an accredited professional nursing program, with two letters from instructors",
+   "class_years": [
+    "junior",
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-ntu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1815,6 +2056,13 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Sophomores or higher in a professional nursing program, currently enrolled in an accredited nursing program",
+   "class_years": [
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-icu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1834,6 +2082,13 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Sophomores or higher in a professional nursing program, currently enrolled in an accredited nursing program",
+   "class_years": [
+    "sophomore",
+    "junior",
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-4-north-neuro?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1851,6 +2106,12 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Juniors or seniors in an accredited professional nursing program, with two letters from instructors",
+   "class_years": [
+    "junior",
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-2-east?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1868,6 +2129,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an approved school of nursing, or graduates awaiting a temporary permit",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-casual-6015?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1887,6 +2151,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Current MUSC College of Nursing students who have finished the required hours of Medical-Surgical 2",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-8w-neuro-acute-care?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1906,6 +2173,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in an accredited college of nursing, with fundamentals and a medical surgical clinical rotation done",
+   "class_years": [],
+   "runs": "8 weeks",
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/jefferson-health/nurse-extern-telemetry-ft-day-jefferson-einstein-philly?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1927,6 +2197,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "LPN licensees still in RN school; one year of clinical unit experience preferred, not required",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-17",
    "url": "https://nursingjobs.now/jobs/deaconess-health-system/lpn-opportunity-for-rn-students-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1944,6 +2217,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited LPN program, with fundamentals completed and currently in clinical",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-lpn-inpatient-post-surgical-6e-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1961,6 +2237,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in a formal nursing school, plus a CNA certificate, SLHS NA training or fundamentals of care",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-pulmonary?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -1980,6 +2259,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-progressive-care-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2016,6 +2298,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled nursing students (licensed program) with a high school diploma or GED, for a per diem care partner role on 6SW",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/guthrie/student-nurse-care-partner-6sw-per-diem?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2033,6 +2318,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Pre-licensure RN students in a bachelor's or associate program, graduating Dec 2027, Spring 2028 or Summer 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 14 to August 9, 2027 (8 weeks)",
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/good-samaritan-hospital-vincennes/summer-student-nurse-intern-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2050,6 +2340,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Actively enrolled in an accredited RN program with one semester done, and a 2.0 GPA",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-16",
    "url": "https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2067,6 +2360,11 @@
    "units": [],
    "start": "June 2027",
    "apply_by": null,
+   "who_can_apply": "Students entering their final semester or year of a diploma, associate or baccalaureate RN program",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/wvu-medicine/nurse-externship-wheeling-hospital-june-2027-to-june-2028?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2084,6 +2382,11 @@
    "units": [],
    "start": "June 2027",
    "apply_by": null,
+   "who_can_apply": "Students entering their final semester or year of a diploma, associate or baccalaureate RN program",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/wvu-medicine/nurse-externship-reynolds-memorial-hospital-june-2027-to-june-2028?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2166,6 +2469,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited nursing program, with fundamentals done and currently in clinical",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-neuroscience-center-6w-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2224,6 +2530,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students in the senior year of a conventional nursing degree, or the final year of a direct degree",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/beloit-health-system/student-nurse-cardiac-icu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2241,6 +2552,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Senior-level nursing students from any accredited nursing school",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "Starts May 17, 2027, for 10 weeks",
    "posted_on": "2026-12-15",
    "url": "https://nursingjobs.now/jobs/baptist-health-kentucky/summer-2027-spicee-nurse-extern-i-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2261,6 +2577,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in an accredited pre-licensure MSN, BSN or ADN program, in good standing",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/student-nurse-neurotrauma-imc?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2283,6 +2602,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled and matriculated in an accredited registered nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/rochester-regional-health/patient-care-tech-registered-nursing-student-rgh-pct-float-pool-rochester-ny?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2305,6 +2627,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited RN program, in good standing, with no more than 2 semesters left",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2327,6 +2652,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited RN program, in good standing, with no more than 2 semesters left",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-emergency-department-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2343,7 +2671,10 @@
    "specialty": null,
    "units": [],
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-02-15",
+   "who_can_apply": "Students in an approved registered nurse or practical nurse school of nursing",
+   "class_years": [],
+   "runs": "June to July 2027 (8 weeks)",
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/mercy/mercy-hospital-springfield-nurse-externship-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2372,6 +2703,9 @@
    "units": [],
    "start": "Winter 2026",
    "apply_by": null,
+   "who_can_apply": "Nursing students in their final semester, moving into an RN position once license pending",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/rn-residency-and-nurse-extern-ii-winter-2026-grads?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2400,6 +2734,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Nursing students in their final semester, moving into an RN position once license pending",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/rn-residency-and-nurse-extern-ii-summer-2027-grads?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2449,6 +2788,11 @@
    "units": [],
    "start": null,
    "apply_by": "2027-02-01",
+   "who_can_apply": "Rising senior BSN students or rising junior ADN students at the start of the program, with a Fundamentals class done",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "Starts June 14, 2027",
    "posted_on": "2026-12-14",
    "url": "https://nursingjobs.now/jobs/centra-health/2027-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2469,6 +2813,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students within two semesters of finishing a BSN, with BLS",
+   "class_years": [],
+   "runs": "Starts June 7, 2027, for 9 weeks",
    "posted_on": "2026-12-13",
    "url": "https://nursingjobs.now/jobs/newyork-presbyterian/summer-nurse-extern-full-time-summer-program-rotating-shifts?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2486,6 +2833,9 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled BSN students with two clinical semesters done and a medical-surgical rotation completed",
+   "class_years": [],
+   "runs": "May 17 to July 10, 2027 (8 weeks)",
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-york-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2565,7 +2915,12 @@
    "specialty": null,
    "units": [],
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-01-15",
+   "who_can_apply": "Nursing students graduating August 2027, December 2027 or Spring 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 26 to July 20, 2027 (8 weeks)",
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/northwestern-medicine/student-nurse-intern-program-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2582,7 +2937,12 @@
    "specialty": null,
    "units": [],
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-01-15",
+   "who_can_apply": "Nursing students graduating August 2028, December 2028 or Spring 2029",
+   "class_years": [
+    "sophomore"
+   ],
+   "runs": "May 26 to July 20, 2027 (8 weeks)",
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/northwestern-medicine/student-nurse-extern-program-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2602,6 +2962,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-clinical-nursing-student-progressive-care-unit-pcu-west-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2621,6 +2984,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-patient-care-assistant-progressive-care-unit-pcu-west-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2663,25 +3029,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an ADN or BSN program in good standing, one medical-surgical clinical done, within 15 months of completing the degree",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-2-hope-multispecialty-stepdown-pt-7a-7p?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Baptist Health (Kentucky)",
-   "title": "Student Nursing Assistant",
-   "places": [
-    "Lexington, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/baptist-health-kentucky/student-nursing-assistant?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Ascension",
@@ -2703,6 +3055,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "High school graduates accepted or enrolled in a nursing program, starting classes within 90 days of hire",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/ascension/nurse-intern-ortho-neuro?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2726,6 +3081,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "High school graduates accepted or enrolled in a nursing program, starting classes within 90 days of hire",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/ascension/nurse-intern-observation-telemetry?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2765,6 +3123,12 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Rising or current senior nursing students with a 3.0 GPA, priority to Central Georgia residents",
+   "class_years": [
+    "junior",
+    "senior"
+   ],
+   "runs": "May 17 to July 23, 2027 (10 weeks)",
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/advocate-health/summer-nurse-extern-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2799,6 +3163,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in nursing school past the first semester of Nursing Fundamentals, or graduated within a year and unlicensed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/adventhealth/student-nurse-tech?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2916,6 +3283,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited RN program, in good standing, with no more than 2 semesters left",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-medical-unit-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2940,6 +3310,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an ADN or BSN program in good standing, one medical-surgical clinical done, within 15 months of completing the degree",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-4-hope-neuro-cardiac-progressive-care-per-diem-7p-7a?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2970,6 +3343,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "BSN students with 3 years done, or ADN students with 2 semesters done, plus clinical and pharmacology work",
+   "class_years": [
+    "senior"
+   ],
+   "runs": "10 weeks",
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/aspirus/nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -2989,6 +3367,9 @@
    ],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled BSN students with two clinical semesters done and a medical-surgical rotation completed",
+   "class_years": [],
+   "runs": "May 17 to July 10, 2027 (8 weeks)",
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/wellspan-health/summer-2027-nurse-extern-adult-psychiatric-inpatient?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3011,6 +3392,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in a nursing program, with a clinical rotation done or a year of healthcare experience",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/upmc/patient-care-technician-nursing-student-t14-surgical-trauma-oncology?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3028,6 +3412,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited RN program, associate or bachelor degree, after an academic clinical experience",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-program-sanford-watertown?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3062,6 +3449,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing program and finished the first clinical semester",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/promedica/nurse-apprentice-program-hickman-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3079,6 +3469,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing program and finished the first clinical semester",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/promedica/nurse-apprentice-program-fremont-memorial-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3096,6 +3489,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing program and finished the first clinical semester",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/promedica/nurse-apprentice-program-fostoria-community-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3137,6 +3533,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-telemetry-unit-anderson-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3154,6 +3553,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-springfield-regional-medical-center-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3210,6 +3612,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students currently enrolled in an RN or LPN program, past the first semester",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-float-pool?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3230,6 +3635,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students in the senior year of a conventional nursing degree, or the final year of a direct degree",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/beloit-health-system/student-nurse-acute-care?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3247,6 +3657,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students in good standing actively enrolled in an accredited nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-08",
    "url": "https://nursingjobs.now/jobs/welia-health/student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3286,6 +3699,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students currently enrolled in an accredited nursing program, or CNA-certified",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-08",
    "url": "https://nursingjobs.now/jobs/shirley-ryan-abilitylab/nursing-student-pct-nursing-flex-staff-registry?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3305,6 +3721,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have completed its requirements for the immersion level",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-08",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-oncology-services-springfield-regional-medical-center?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3324,7 +3743,12 @@
    "specialty": null,
    "units": [],
    "start": "December 2027",
-   "apply_by": null,
+   "apply_by": "2027-01-29",
+   "who_can_apply": "Unlicensed RN students with two semesters of RN clinicals done, graduating December 2027 or May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 1 to July 10, 2027 (6 weeks)",
    "posted_on": "2026-12-08",
    "url": "https://nursingjobs.now/jobs/mercy/mercy-okc-summer-externship-program-open-to-december-2027-may-2028-rn-graduates?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3344,6 +3768,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students who have completed a Nursing Fundamentals course",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-08",
    "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-ft-medical-intensive-care-unit-micu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3363,6 +3790,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students currently enrolled in an accredited nursing program, with Fundamentals, Pharmacology and Medication Administration completed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-08",
    "url": "https://nursingjobs.now/jobs/baptist-health-montgomery/advanced-nursing-extern-prn-neuroscience?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3383,6 +3813,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in an accredited pre-licensure MSN, BSN or ADN program, in good standing",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-07",
    "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/student-nurse-cardiac-surgery-icu-2028-graduate?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3442,6 +3877,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in nursing school, having completed the first clinical semester course (Nursing Fundamentals)",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-07",
    "url": "https://nursingjobs.now/jobs/hunterdon-health-care-system/nursing-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3462,6 +3900,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in nursing school as a senior-level student who has completed core clinical rotations",
+   "class_years": [
+    "senior"
+   ],
+   "runs": "8 weeks",
    "posted_on": "2026-12-07",
    "url": "https://nursingjobs.now/jobs/hunterdon-health-care-system/nursing-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3480,6 +3923,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited ASN or BSN program in good standing, for a per diem nursing technician role",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-07",
    "url": "https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician-per-diem?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3498,7 +3944,10 @@
     "Float Pool"
    ],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-25",
+   "who_can_apply": "Current Duke University nursing students only, in an accredited nursing program",
+   "class_years": [],
+   "runs": "Starts March 8, 2027",
    "posted_on": "2026-12-07",
    "url": "https://nursingjobs.now/jobs/duke-health/duson-duke-health-nurse-extern-dne-float-pool?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3557,6 +4006,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-06",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-nursing-float-pool-lorain-hospital-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3577,6 +4029,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently in a two- or four-year nursing program leading to an RN license, with first-year clinical coursework completed",
+   "class_years": [],
+   "runs": "10 weeks",
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/united-health-services-new-york/summer-nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3599,6 +4054,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students in their first or second semester at an accredited nursing program in Anchorage, enrolled in an NLN-approved program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/providence/nurse-extern-nicu-providence-anchorage?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3616,6 +4074,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students who have finished the first semester of a nursing program and stay enrolled",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/owensboro-health/nurse-extern-integrated-care?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3636,6 +4097,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students who finished nursing fundamentals and are actively enrolled in a BSN program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/moffitt-cancer-center/nurse-extern-ii-prn-nights-shift?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3656,6 +4120,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students who have finished one medical/surgical rotation and are pending nursing licensure",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/intermountain-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3679,6 +4146,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students currently enrolled in good academic standing in an accredited school of nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/gbmc-healthcare/nursing-student-pediatric-emergency-and-inpatient-department-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3696,6 +4166,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Current nursing students in Citizens Memorial's Nurse Apprenticeship, paid for clinical time",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/citizens-memorial/student-nurse-apprentice?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3756,6 +4229,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students only, with a high school diploma or GED",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/trinity-health/patient-care-tech-nursing-students-only-albany-schenectady-troy?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3773,6 +4249,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Nursing students in an accredited RN program, graduating Fall or Winter 2027 or Spring or Summer 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-summer-2027-minocqua-wi?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3814,6 +4295,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-progressive-care-unit-pcu-anderson?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3833,6 +4317,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-rn-med-surg-unit-springfield-regional-medical-center-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3850,6 +4337,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Student nurse entering the last semester of an accredited RN program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-03",
    "url": "https://nursingjobs.now/jobs/avita-health-system/pca-student-nurse-resident?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3909,6 +4399,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in an accredited Registered Nursing Program, available for shifts during the school year",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-02",
    "url": "https://nursingjobs.now/jobs/rochester-regional-health/patient-care-tech-rn-nursing-student-rochester-ny?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -3929,6 +4422,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled in an RN program, graduating within 12 months of the summer start, with a high school diploma or GED",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-02",
    "url": "https://nursingjobs.now/jobs/bon-secours/2027-summer-student-nursing-program-hampton-roads?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4029,6 +4527,12 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in and attending a professional baccalaureate nursing program",
+   "class_years": [
+    "junior",
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/uchicago-medicine/specialty-nurse-intern-registry-adult-emergency-department?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4047,6 +4551,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Accepted into or currently attending St. Luke's School of Nursing",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/st-lukes-university-health-network/patient-care-all-areas-or-lpn-st-luke-s-school-of-nursing-students?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4132,6 +4639,11 @@
    "units": [],
    "start": "July 2028",
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing school with 1 semester and 1 clinical rotation done; May 2028 or later graduation preferred",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-12-01",
    "url": "https://nursingjobs.now/jobs/childrens-healthcare-of-atlanta/nurse-externship-nursing-students-graduating-in-may-july-2028?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4152,6 +4664,12 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited RN Bachelor's program, graduating within 12 months of the internship start",
+   "class_years": [
+    "junior",
+    "senior"
+   ],
+   "runs": "June 1 to August 6, 2027 (10 weeks)",
    "posted_on": "2026-11-30",
    "url": "https://nursingjobs.now/jobs/unitedhealth-group/clinical-remediation-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4174,6 +4692,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students with a first clinical rotation done, or no more than 90 days past degree conferral",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-30",
    "url": "https://nursingjobs.now/jobs/ssm-health/nurse-extern-telemetry?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4193,6 +4714,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final semester of an accredited RN or LPN nursing program",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-30",
    "url": "https://nursingjobs.now/jobs/mercy/medical-surgical-nursing-student-practicum-earn-as-you-learn-spring-2027-mercy-st-louis?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4233,6 +4759,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled students: two clinical semesters done in a diploma or two-year program, all junior-level courses done in a BSN program",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-30",
    "url": "https://nursingjobs.now/jobs/atlanticare/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4270,6 +4801,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in good standing at an accredited school, with two clinical semesters done where applicable",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-29",
    "url": "https://nursingjobs.now/jobs/trinity-health/grand-rapids-nurse-extern-nursing-students-externship?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4317,6 +4851,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in a senior practicum course in an accredited RN program",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/wooster-community-hospital/nursing-student-intern-women-s-pavilion?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4372,6 +4911,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in and attending an accredited nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/saint-anthony-hospital/student-nurse-extern-i?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4389,6 +4931,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited RN or LPN program, with a high school diploma and clinical lab check-offs done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/reid-health/student-nurse-technician?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4406,6 +4951,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in a state-approved nursing program, eligible to graduate within 9 months of an ADN or BSN",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/presbyterian-healthcare-services/nurse-intern-santa-fe?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4443,6 +4993,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in an accredited registered nursing program, graduating the following calendar year",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/lexington-regional-health-center/full-time-surgery-nursing-externship?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4460,6 +5015,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited ASN or BSN program in good standing, for a nursing technician role in Windham",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician-snt-shea?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4504,6 +5062,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students currently enrolled in good academic standing in an accredited school of nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/gbmc-healthcare/emergency-department-nursing-student-prn-1p-1a?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4521,6 +5082,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in a BSN program, with Nursing Fundamentals completed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-24",
    "url": "https://nursingjobs.now/jobs/wellstar-health-system/summer-nurse-extern-wmcg?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4560,6 +5124,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students in their last year of nursing school, enrolled in an accredited RN or BSN program",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-24",
    "url": "https://nursingjobs.now/jobs/trinity-health/rn-nurse-externship-nursing-student?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4577,6 +5146,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students in the last year of an accredited RN or BSN program, in good standing",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-24",
    "url": "https://nursingjobs.now/jobs/trinity-health/commitment-bonus-7-500-rn-nurse-externship-nursing-student?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4615,6 +5189,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students currently enrolled in a clinical semester, with one semester of formal nursing education done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-24",
    "url": "https://nursingjobs.now/jobs/froedtert-south/student-nurse-intern-icu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4635,6 +5212,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Actively enrolled in an accredited RN program with one semester done, and a 2.0 GPA",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-24",
    "url": "https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student-medsurg-resource-team?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4672,6 +5252,11 @@
    "units": [],
    "start": null,
    "apply_by": "2026-12-31",
+   "who_can_apply": "Rising seniors in a BSN, ADN or accelerated nursing program, graduating Winter 2027 or Spring 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "Starts May 24, 2027, for 8 weeks",
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/trinity-health/student-nurse-internship-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4692,6 +5277,11 @@
    "units": [],
    "start": null,
    "apply_by": "2026-12-31",
+   "who_can_apply": "Students entering the final year of a nationally accredited ADN or BSN program, enrolled full-time",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "Starts May 24, 2027, for 9 weeks",
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/trinity-health/student-nurse-internship?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4709,6 +5299,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students between their junior and senior years of an accredited BSN or MSN program",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "10 weeks",
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/shirley-ryan-abilitylab/summer-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4724,6 +5319,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students currently enrolled in an accredited RN program, with a fundamentals and adult health course done",
+   "class_years": [],
+   "runs": "May 17 to July 11, 2027",
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/northeast-georgia-health-system/2027-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4743,6 +5341,12 @@
    ],
    "start": "December 2027",
    "apply_by": null,
+   "who_can_apply": "Senior-level students in any nursing program",
+   "class_years": [
+    "junior",
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/childrens-wisconsin/nicu-nurse-intern-december-2027-grad-neenah-wi?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4763,6 +5367,11 @@
    "units": [],
    "start": null,
    "apply_by": "2027-02-13",
+   "who_can_apply": "Rising senior nursing students for Fall 2027, in an 8-week paid summer externship with a mentor",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 1 to July 24, 2027 (8 weeks)",
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/carilion-clinic/summer-soar-nurse-externship?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4780,6 +5389,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Student Nurse Apprentices in an Alabama Board of Nursing approved program, with Fundamentals of Nursing completed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-23",
    "url": "https://nursingjobs.now/jobs/baptist-health-montgomery/student-nurse-apprentice-i-prn-cdu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4831,6 +5443,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Junior BSN students, or ADN and diploma students with a first year or two semesters of basic nursing done",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-20",
    "url": "https://nursingjobs.now/jobs/vcu-health/nurse-extern-summer-2027-community-memorial-hospital-cmh?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4851,6 +5468,11 @@
    "units": [],
    "start": null,
    "apply_by": "2027-01-04",
+   "who_can_apply": "Currently enrolled in a baccalaureate nursing program (UW Health employees may be in an associate program)",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 1 to August 6, 2027",
    "posted_on": "2026-11-20",
    "url": "https://nursingjobs.now/jobs/uw-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4868,6 +5490,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in good standing at an accredited program, with first clinical rotation done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-20",
    "url": "https://nursingjobs.now/jobs/st-elizabeth-healthcare/student-nurse-achievement-program-student-nurses-apply-here?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4883,6 +5508,9 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Current nursing students at Georgia Gwinnett College",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-20",
    "url": "https://nursingjobs.now/jobs/northeast-georgia-health-system/patient-care-tech-pct-scholar-summer-2027-nursing-students-at-georgia-gwinnett-college-ggc?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4900,6 +5528,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students entering their senior year, graduating December 2027 or May 2028, for a 10-week summer externship",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 6 to August 14, 2027 (10 weeks)",
    "posted_on": "2026-11-20",
    "url": "https://nursingjobs.now/jobs/geisinger/nursing-student-summer-externship-apply-here-for-interventional-radiology?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4920,6 +5553,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Junior students in a BSN program (preferred) or ADN program, with a 3.0 GPA or better",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 8 to July 30, 2027 (8 weeks)",
    "posted_on": "2026-11-20",
    "url": "https://nursingjobs.now/jobs/atlantic-health/atlantic-health-newton-hackettstown-medical-center-2027-summer-nurse-externship-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4940,6 +5578,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in an accredited registered nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/luminis-health/student-nurse-pct?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4957,6 +5598,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students currently enrolled in an accredited nursing education program, for a per diem care partner role on 5 Main",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/guthrie/pd-student-nurse-care-partner-5-main-per-diem?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -4994,6 +5638,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Active RN nursing students with BLS before hire and a high school diploma or GED",
+   "class_years": [],
+   "runs": "June to August 2027",
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/student-nurse-prn-nursing-support-south-pointe-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5016,6 +5663,9 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students with an anticipated December 2026 graduation who have completed a Medical Surgical course with pharmacology",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-11st-ortho-spine-joint-surgical-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5039,6 +5689,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-stroke-ace-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5062,6 +5717,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-ortho-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5085,6 +5745,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-oncology-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5108,6 +5773,9 @@
    ],
    "start": "Winter 2027",
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited nursing program who have finished a Medical Surgical clinical and a pharmacological concepts course",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg-oncology-winter-2027-grads-aurora-sheboygan?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5131,6 +5799,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited nursing program who have finished a Medical Surgical clinical and a pharmacological concepts course",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg-cardiac-heart-failure-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5153,6 +5826,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited or approved nursing program who have finished Med/Surg 1 and Pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg-spring-2027-grads-south-shore?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5175,6 +5853,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-intermediate-care-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5198,6 +5881,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-telemetry-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5221,6 +5909,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited or approved nursing program who have finished Med/Surg 1 and Pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-medsurg-spring-2027-grads-south-shore?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5244,6 +5937,9 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited nursing program who have finished a Medical Surgical clinical and a pharmacological concepts course",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-medsurg-spring-2027-grads-aurora-sheboygan?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5266,6 +5962,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-9lm-medical-and-telemetry-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5288,6 +5989,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited nursing program who have finished a Medical Surgical clinical and a pharmacological concepts course",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-4cd-geriatric-med-tele-unit-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5310,6 +6016,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students currently enrolled in an accredited or approved nursing program",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-12s-oncology-unit-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5333,6 +6044,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited nursing program who have finished a Medical Surgical clinical and a pharmacological concepts course",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-19",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-11lm-med-surg-tele-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5353,6 +6069,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students currently enrolled in an accredited Diploma, ADN, BSN or entry-level master's nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-18",
    "url": "https://nursingjobs.now/jobs/university-hospitals/student-nurse?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5391,6 +6110,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in the approved curriculum of an RN program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-18",
    "url": "https://nursingjobs.now/jobs/southeast-health/patient-care-student-nurse-intern-ii-0-6-critical-care-unit?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5428,6 +6150,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-18",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-orthopedics-neurology-5th-floor-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5445,6 +6170,9 @@
    "units": [],
    "start": null,
    "apply_by": "2027-02-14",
+   "who_can_apply": "Nursing students who have completed the first year of an RN program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-18",
    "url": "https://nursingjobs.now/jobs/magnolia-regional-health-center/nursing-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5462,6 +6190,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled in an RN program, graduating within 12 months of the summer start, with a high school diploma or GED",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-17",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/2027-summer-student-nursing-program-cincinnati-market?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5481,6 +6214,12 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students in their third year or higher, graduating within 13 months of hire, in good standing",
+   "class_years": [
+    "junior",
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-17",
    "url": "https://nursingjobs.now/jobs/lifepoint-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5498,6 +6237,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Accepted into or enrolled in a nursing program, starting classes within 90 days of hire, with BLS within 30 days of hire",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-17",
    "url": "https://nursingjobs.now/jobs/beacon-health-system/nursing-intern-3n?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5520,6 +6262,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-17",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg4-spring-2027-aurora-baycare?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5543,6 +6290,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-17",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg-ortho-spring-2027-grads-aurora-baycare?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5565,6 +6317,11 @@
    ],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-17",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-icu-spring-2027-grads-st-luke-s-south-shore?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5588,6 +6345,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students in their final year, graduating in May 2027",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-17",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-tele-observation?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5610,6 +6372,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students graduating in May 2027",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-17",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-medical-surgical-9-stone?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5627,6 +6394,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited RN program, at least in the first semester of the nursing coursework",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-16",
    "url": "https://nursingjobs.now/jobs/unity-health/nurse-intern-r-float-pool-prn-6a-6p?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5648,7 +6418,12 @@
     "Psych and Behavioral Health"
    ],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-15",
+   "who_can_apply": "Nursing students entering their last year, graduating December 2027 to May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 14 to August 7, 2027 (8 weeks)",
    "posted_on": "2026-11-16",
    "url": "https://nursingjobs.now/jobs/uva-health/nurse-extern-behavioral-medicine?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5669,6 +6444,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students in a professional nursing school, with a 2.5 GPA or higher and Nursing Fundamentals completed",
+   "class_years": [],
+   "runs": "June 8 to July 29, 2027 (6 weeks)",
    "posted_on": "2026-11-16",
    "url": "https://nursingjobs.now/jobs/riverside-health/n-e-a-t-nurse-extern-advancement-training-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5686,6 +6464,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "BSN students who finished their junior year, with a GPA of at least 3.0",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "Starts May 2027",
    "posted_on": "2026-11-13",
    "url": "https://nursingjobs.now/jobs/munson-healthcare/nurse-externship-nights?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5703,6 +6486,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "BSN students who finished their junior year, with a GPA of at least 3.0",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "Starts May 2027",
    "posted_on": "2026-11-13",
    "url": "https://nursingjobs.now/jobs/munson-healthcare/nurse-externship-days?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5720,6 +6508,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students who have completed a Nursing Fundamentals course",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-13",
    "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-4th-nursing-routine?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5740,6 +6531,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students within one year of graduating from an accredited school of professional nursing",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "Starts May 24, 2027, for 7 weeks",
    "posted_on": "2026-11-13",
    "url": "https://nursingjobs.now/jobs/mu-health-care/student-nurse-externship-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5757,6 +6553,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Accepted into or enrolled in a nursing program, starting classes within 90 days of hire, with BLS within 30 days of hire",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-13",
    "url": "https://nursingjobs.now/jobs/beacon-health-system/nursing-intern-kal?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5778,6 +6577,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Nursing students in their last semester of school, moving into an RN position once licensed",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-12",
    "url": "https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-nurse-extern-ii-spring-summer-2027-new-graduates?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5798,6 +6602,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students entering their senior year who expect to graduate in December 2027 or May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 6 to August 14, 2027 (10 weeks)",
    "posted_on": "2026-11-12",
    "url": "https://nursingjobs.now/jobs/geisinger/nursing-student-summer-externship-rn-cardiac-studies-rehab?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5817,6 +6626,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in an RN degree program or an LPN program, who must stay enrolled to keep the role",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-12",
    "url": "https://nursingjobs.now/jobs/ballad-health/nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5862,6 +6674,11 @@
    ],
    "start": "May 2027",
    "apply_by": null,
+   "who_can_apply": "Nursing students who have completed Med Surg and pharmacology courses and can work 8 hours a week, for the May 2027 grads program",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-12",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-med-surg-ortho-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5884,6 +6701,11 @@
    ],
    "start": "May 2027",
    "apply_by": null,
+   "who_can_apply": "Nursing students who have completed Med Surg and pharmacology courses and can work 8 hours a week, for May 2027 grads",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-12",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-may-2027-grads-ace-stroke-obs?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5906,6 +6728,11 @@
    ],
    "start": "May 2027",
    "apply_by": null,
+   "who_can_apply": "Nursing students who have completed Med Surg and pharmacology and can start in January 2027 for 8 hours a week",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-12",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-surgical-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5929,6 +6756,11 @@
    ],
    "start": "May 2027",
    "apply_by": null,
+   "who_can_apply": "Nursing students graduating May 2027 who have completed Med Surg and pharmacology courses and can work 8 hours a week until graduation",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-12",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-medical-telemetry-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -5951,28 +6783,13 @@
    ],
    "start": "May 2027",
    "apply_by": null,
+   "who_can_apply": "Students graduating May 2027 who have completed Med Surg and pharmacology and can start in January 2027 for 8 hours a week",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-12",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-advanced-heart-failure-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Advocate Health",
-   "title": "Nurse Extern - Multi Unit Externship - Best Fit - May 2027 Grads -Sinai",
-   "places": [
-    "Milwaukee, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "pay_per_hour": {
-    "low": 21.85,
-    "high": 32.8
-   },
-   "specialty": null,
-   "units": [],
-   "start": "May 2027",
-   "apply_by": null,
-   "posted_on": "2026-11-12",
-   "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-multi-unit-externship-best-fit-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Universal Health Services",
@@ -6009,6 +6826,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing program, having completed fundamentals of nursing and currently registered in clinical",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-11",
    "url": "https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-9w-telemetry-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6067,6 +6887,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in a Diploma RN, Associate, Bachelor or entry-level master's nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-10",
    "url": "https://nursingjobs.now/jobs/university-hospitals/student-nurse-tpmc-ed?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6125,6 +6948,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited ASN or BSN program in good standing, for a per diem nursing tech role on med surg",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-10",
    "url": "https://nursingjobs.now/jobs/hartford-healthcare/student-nurse-tech-per-diem-med-surg?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6163,6 +6989,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in a Diploma RN, Associate or bachelor's nursing program from an accredited program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-09",
    "url": "https://nursingjobs.now/jobs/university-hospitals/student-nurse-samaritan-ashland?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6183,6 +7012,11 @@
    "units": [],
    "start": null,
    "apply_by": "2027-01-29",
+   "who_can_apply": "Entering senior year of a nursing program, graduating in 2027 or May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 24 to August 7, 2027 (10 weeks)",
    "posted_on": "2026-11-09",
    "url": "https://nursingjobs.now/jobs/northern-light-health/nursing-student-extern-cna?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6202,6 +7036,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students who have completed one semester of a nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-09",
    "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-cardiology-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6219,6 +7056,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Active RN nursing students with BLS before hire and a high school diploma or GED",
+   "class_years": [],
+   "runs": "June to August 2027",
    "posted_on": "2026-11-09",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/student-nurse-prn-nursing-support-fairview-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6236,6 +7076,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled in an RN program, graduating within 12 months of the summer start, with a high school diploma or GED",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-09",
    "url": "https://nursingjobs.now/jobs/bon-secours/2027-summer-student-nursing-program-greenville-market?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6259,6 +7104,11 @@
    ],
    "start": "May 2027",
    "apply_by": null,
+   "who_can_apply": "Nursing students who have completed Med Surg and pharmacology courses and can work 8 hours a week, for May 2027 grads",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-09",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medical-telemetry-observation-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6281,6 +7131,11 @@
    ],
    "start": "May 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-09",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-inpatient-float-pool-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6305,6 +7160,11 @@
    ],
    "start": "May 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-09",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-neuro-med-surg-unit-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6327,6 +7187,11 @@
    ],
    "start": "May 2027",
    "apply_by": null,
+   "who_can_apply": "Students graduating May 2027 who have completed Med Surg and pharmacology and can start December 28, 2026 or January 11, 2027",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-09",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-angioplasty-10s-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6344,6 +7209,9 @@
    "units": [],
    "start": "Spring 2027",
    "apply_by": null,
+   "who_can_apply": "High school graduate entering a nursing school program, with the first semester of clinicals completed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-06",
    "url": "https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/student-nurse-associate-spring-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6361,6 +7229,11 @@
    "units": [],
    "start": null,
    "apply_by": "2027-01-08",
+   "who_can_apply": "Rising seniors in an associate or bachelor of science nursing program",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 17 to July 10, 2027 (8 weeks)",
    "posted_on": "2026-11-06",
    "url": "https://nursingjobs.now/jobs/anmed/summer-nurse-extern-summer-only?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6380,6 +7253,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited school of professional nursing, currently registered in clinical rotations",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-05",
    "url": "https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-ortho-spine-6n-obc-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6397,30 +7273,13 @@
    "units": [],
    "start": null,
    "apply_by": "2027-01-25",
+   "who_can_apply": "BSN students who have finished their junior year, enrolled in good standing, with BLS and a panel interview",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 1 to August 7, 2027 (10 weeks)",
    "posted_on": "2026-11-05",
    "url": "https://nursingjobs.now/jobs/franciscan-health/student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Tenet Healthcare",
-   "title": "Nurse Extern - Telemetry",
-   "places": [
-    "Framingham, MA"
-   ],
-   "states": [
-    "MA"
-   ],
-   "pay_per_hour": {
-    "low": 18.5,
-    "high": 18.5
-   },
-   "specialty": null,
-   "units": [
-    "Telemetry"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-11-04",
-   "url": "https://nursingjobs.now/jobs/tenet-healthcare/nurse-extern-telemetry?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Tenet Healthcare",
@@ -6444,6 +7303,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited RN program, once the first clinical rotation is complete",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-04",
    "url": "https://nursingjobs.now/jobs/tenet-healthcare/nurse-extern-med-surg?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6461,6 +7323,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled in an RN program, graduating within 12 months of the summer start, with a high school diploma or GED",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-04",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/2027-summer-student-nursing-program-st-rita-s-medical-center?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6480,6 +7347,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled and in good standing in an accredited school of nursing",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-04",
    "url": "https://nursingjobs.now/jobs/jackson-health-system/nurse-extern-emergency-department-per-diem-day-shift?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6497,6 +7367,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students starting their first rotation of clinicals",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-03",
    "url": "https://nursingjobs.now/jobs/terrebonne-general-health-system/nurse-extern-rns-only?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6514,6 +7387,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Completed first semester of an accredited nursing program, or enrolled in one and a Certified Nurse Assistant",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-03",
    "url": "https://nursingjobs.now/jobs/stormont-vail-health/student-nurse-tech-2-variable-shifts?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6531,6 +7407,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in their first semester of an accredited nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-03",
    "url": "https://nursingjobs.now/jobs/stormont-vail-health/student-nurse-tech-1-variable-shifts?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6548,6 +7427,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Current nursing student in good standing, in the last semester, with an accepted RN offer from Stormont Vail",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-03",
    "url": "https://nursingjobs.now/jobs/stormont-vail-health/student-nurse-intern-variable-shifts?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6568,6 +7452,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled in an RN program, graduating within 12 months of the summer start, with a high school diploma or GED",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-11-03",
    "url": "https://nursingjobs.now/jobs/bon-secours/2027-summer-student-nursing-program-richmond-market?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6666,7 +7555,12 @@
     "Telemetry"
    ],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-15",
+   "who_can_apply": "Nursing students entering their last year, graduating December 2027 to May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 14 to August 7, 2027 (8 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/uva-health/nurse-extern-med-tele?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6688,7 +7582,12 @@
     "OR and Perioperative"
    ],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-15",
+   "who_can_apply": "Nursing students entering their last year, graduating December 2027 to May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 14 to August 7, 2027 (8 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/uva-health/nurse-extern-or?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6710,7 +7609,12 @@
     "Oncology"
    ],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-15",
+   "who_can_apply": "Nursing students entering their last year, graduating December 2027 to May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 14 to August 7, 2027 (8 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/uva-health/nurse-extern-medical-oncology?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6732,7 +7636,12 @@
     "Med-Surg"
    ],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-15",
+   "who_can_apply": "Nursing students entering their last year, graduating December 2027 to May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 14 to August 7, 2027 (8 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/uva-health/nurse-extern-med-surg?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6754,7 +7663,12 @@
     "ICU"
    ],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-15",
+   "who_can_apply": "Nursing students entering their last year, graduating December 2027 to May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 14 to August 7, 2027 (8 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/uva-health/nurse-extern-intermediate-critical-care-unit?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6778,7 +7692,12 @@
     "ER"
    ],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-15",
+   "who_can_apply": "Nursing students entering their last year, graduating December 2027 to May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 14 to August 7, 2027 (8 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/uva-health/nurse-extern-emergency-department?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6798,7 +7717,12 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-15",
+   "who_can_apply": "Nursing students entering their last year, graduating December 2027 to May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 14 to August 7, 2027 (8 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/uva-health/nurse-extern-clinical-decision-unit?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6820,7 +7744,12 @@
     "ICU"
    ],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-15",
+   "who_can_apply": "Nursing students entering their last year, graduating December 2027 to May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 14 to August 7, 2027 (8 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/uva-health/nurse-extern-intensive-critical-care-unit?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6838,6 +7767,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited ADN or BSN program, after the first clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/tenet-healthcare/nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6895,6 +7827,11 @@
    "units": [],
    "start": null,
    "apply_by": "2026-12-31",
+   "who_can_apply": "Finished the junior year of a BSN program, or three semesters of an ADN program, by June 7, 2027",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 7 to August 13, 2027 (10 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/summer-iii-student-nurse-internship?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6915,6 +7852,11 @@
    "units": [],
    "start": null,
    "apply_by": "2026-12-31",
+   "who_can_apply": "BSN students who have finished their junior year and are seniors in good standing, or ADN students with two nursing semesters done",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 2 to August 12, 2027 (11 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/swwi-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6935,6 +7877,11 @@
    "units": [],
    "start": null,
    "apply_by": "2026-12-31",
+   "who_can_apply": "Associate's students with two semesters done, or BSN students who finished junior year, graduating Dec 2027 to June 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 7 to August 13, 2027 (10 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/swmn-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6956,6 +7903,11 @@
    "units": [],
    "start": null,
    "apply_by": "2026-12-31",
+   "who_can_apply": "Associate's students with two semesters done, or BSN students who finished junior year, graduating Dec 2027 to June 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 7 to August 13, 2027 (10 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/semn-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6976,6 +7928,11 @@
    "units": [],
    "start": null,
    "apply_by": "2026-12-31",
+   "who_can_apply": "BSN students who have finished their junior year and are seniors in good standing, or ADN students with two nursing semesters done",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 2 to August 13, 2027 (11 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/nwwi-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -6995,7 +7952,12 @@
    "specialty": null,
    "units": [],
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-01-17",
+   "who_can_apply": "Nursing students finishing junior year with a GPA above 3.0 who will graduate in Spring 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 24 to August 6, 2027",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/guthrie/student-nurse-extern-full-time-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7013,6 +7975,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in an accredited RN program, graduating the next calendar year, with Nebraska nurse aide licensure",
+   "class_years": [],
+   "runs": "8 weeks",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/great-plains-health/intern-student-nurses?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7087,6 +8052,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students at Wright State or Cedarville with graduation no later than the spring after the externship",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 17 to July 17, 2027 (9 weeks)",
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/dayton-childrens-hospital/nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7149,6 +8119,9 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Currently enrolled nursing students with a 3.0 GPA who have finished one acute care (med-surg) clinical rotation",
+   "class_years": [],
+   "runs": "8 weeks",
    "posted_on": "2026-11-01",
    "url": "https://nursingjobs.now/jobs/inova/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7185,7 +8158,10 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-01-31",
+   "who_can_apply": "Students accepted and enrolled in a nationally accredited prelicensure nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-30",
    "url": "https://nursingjobs.now/jobs/uofl-health/nursing-scholar-program-for-admitted-nursing-students-louisville-ky?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7202,26 +8178,14 @@
    "specialty": null,
    "units": [],
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-03-01",
+   "who_can_apply": "Actively enrolled nursing students, 3.0 GPA minimum, graduating August 2027 to July 2028, with no RN commitment elsewhere",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 10 to July 16, 2027",
    "posted_on": "2026-10-30",
    "url": "https://nursingjobs.now/jobs/uofl-health/2027-summer-nurse-extern-program-louisville-ky?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "ScionHealth",
-   "title": "Nurse Extern",
-   "places": [
-    "Lander, WY"
-   ],
-   "states": [
-    "WY"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-10-30",
-   "url": "https://nursingjobs.now/jobs/scionhealth/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
@@ -7239,6 +8203,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-30",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-lpn-med-surg-unit-springfield-regional-medical-center-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7257,6 +8224,12 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students in their third year of a School of Professional Nursing or higher, with BLS",
+   "class_years": [
+    "junior",
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-10-30",
    "url": "https://nursingjobs.now/jobs/lifepoint-health/student-nurse-extern-i?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7274,6 +8247,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Senior level nursing students in good standing at a nationally accredited program, 12 to 18 months from graduation",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 17 to July 10, 2027",
    "posted_on": "2026-10-30",
    "url": "https://nursingjobs.now/jobs/bryan-health/summer-nurse-externship?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7291,6 +8269,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students entering their senior year who expect to graduate in December 2027 or May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 6 to August 14, 2027 (10 weeks)",
    "posted_on": "2026-10-29",
    "url": "https://nursingjobs.now/jobs/geisinger/nursing-student-summer-externship-rn-reproductive-endocrinology?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7311,6 +8294,11 @@
    "units": [],
    "start": "Winter 2027",
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-10-29",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-ms1-general-surgical-unit-winter-2027-grads?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7328,6 +8316,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "ASN or BSN students with clinicals done and 2 to 3 full semesters still to go, in good standing",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-28",
    "url": "https://nursingjobs.now/jobs/franciscan-health/franciscan-nurse-internship-indianapolis-or-mooresville?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7345,6 +8336,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Active RN nursing students with BLS before hire and a high school diploma or GED",
+   "class_years": [],
+   "runs": "June to August 2027",
    "posted_on": "2026-10-28",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/student-nurse-prn-nursing-support-hillcrest-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7362,6 +8356,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Senior level nursing students in good standing at a nationally accredited program, 12 to 18 months from graduation",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-10-28",
    "url": "https://nursingjobs.now/jobs/bryan-health/girmc-summer-nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7379,6 +8378,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in an accredited RN program, after the first clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-27",
    "url": "https://nursingjobs.now/jobs/tenet-healthcare/west-boca-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7415,23 +8417,6 @@
    "apply_by": null,
    "posted_on": "2026-10-27",
    "url": "https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-health-network-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Tenet Healthcare",
-   "title": "Good Samaritan Medical Center - Nurse Extern Opportunities",
-   "places": [
-    "West Palm Beach, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-10-27",
-   "url": "https://nursingjobs.now/jobs/tenet-healthcare/good-samaritan-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Tenet Healthcare",
@@ -7557,6 +8542,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Junior BSN students who finished a first semester, or ADN students who finished a first year",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "10 weeks",
    "posted_on": "2026-10-23",
    "url": "https://nursingjobs.now/jobs/vcu-health/nurse-extern-summer-2027-tappahannock-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7575,7 +8565,12 @@
     "Oncology"
    ],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-03-15",
+   "who_can_apply": "Enrolled in a nursing program (diploma, associate or BSN), graduating fall 2027 to summer 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 17 to July 23, 2027 (10 weeks)",
    "posted_on": "2026-10-23",
    "url": "https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-upmc-hillman-cancer-center-flynn-foundation-oncology?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7610,6 +8605,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "PCON students who have started hospital clinical rotations, or other nursing students past fundamentals and a clinical",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-23",
    "url": "https://nursingjobs.now/jobs/crouse-hospital/student-nurse-assistant?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7669,6 +8667,12 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Junior or senior nursing students graduating within 12 months, in a BSN or ADN program",
+   "class_years": [
+    "junior",
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-10-23",
    "url": "https://nursingjobs.now/jobs/banner-health/nursing-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7703,6 +8707,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "BSN students who have finished one medical surgical clinical course and hold current CPR",
+   "class_years": [],
+   "runs": "June 7 to August 20, 2027 (10 weeks)",
    "posted_on": "2026-10-21",
    "url": "https://nursingjobs.now/jobs/good-shepherd-rehabilitation-network/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7759,6 +8766,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled nursing students in a licensed program, with a high school diploma or equivalent, for a per diem float role",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-20",
    "url": "https://nursingjobs.now/jobs/guthrie/student-nurse-care-partner-float-pool-per-diem?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7776,6 +8786,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students entering their senior year who expect to graduate in December 2027 or May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 6 to August 14, 2027 (10 weeks)",
    "posted_on": "2026-10-20",
    "url": "https://nursingjobs.now/jobs/geisinger/nursing-student-summer-externship-apply-here-for-rn-hospital-case-management?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7825,6 +8840,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing program and within six months of finishing it",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-19",
    "url": "https://nursingjobs.now/jobs/marion-health/student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7849,6 +8867,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in a nursing program past the first semester of Nursing Fundamentals, or graduated within a year and unlicensed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-19",
    "url": "https://nursingjobs.now/jobs/adventhealth/student-nurse-tech-east-florida-division?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7869,6 +8890,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Actively enrolled ADN or BSN students, 18 or older, who finished a pharmacology course and two semesters of med-surg",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-16",
    "url": "https://nursingjobs.now/jobs/nebraska-medicine/student-nurse-technician-snt-orthopedic-medical-surgical-nights?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7889,6 +8913,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Actively enrolled ADN or BSN students, 18 or older, who finished a pharmacology course and two semesters of med-surg",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-16",
    "url": "https://nursingjobs.now/jobs/nebraska-medicine/student-nurse-technician-snt-orthopedic-medical-surgical?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7952,6 +8979,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in a nursing program who have finished one clinical nursing course and one clinical rotation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-15",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-med-surg-unit-west-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -7969,6 +8999,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": "2027-01-31",
+   "who_can_apply": "Students in a 2-year or 4-year nursing program, expected to graduate Winter 2027 or Spring 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "Starts June 1, 2027, for 8 weeks",
    "posted_on": "2026-10-15",
    "url": "https://nursingjobs.now/jobs/hartford-healthcare/2027-summer-student-nurse-intern-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8006,6 +9041,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Students in good standing in a Registered Nurse academic program who finish junior year before the extern program",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-10-14",
    "url": "https://nursingjobs.now/jobs/advocate-health/student-nurse-extern-summer-2027-atrium-health-stanly?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8026,6 +9066,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Students in good standing in a Registered Nurse academic program who finish junior year before the extern program",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-10-14",
    "url": "https://nursingjobs.now/jobs/advocate-health/student-nurse-extern-summer-2027-atrium-health-anson?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8042,7 +9087,10 @@
    "specialty": null,
    "units": [],
    "start": "August 2027",
-   "apply_by": null,
+   "apply_by": "2027-03-15",
+   "who_can_apply": "UPMC School of Nursing students graduating August 2027, able to attend the May orientation and July 23 event",
+   "class_years": [],
+   "runs": "May 17 to July 23, 2027 (10 weeks)",
    "posted_on": "2026-10-13",
    "url": "https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-northwestern-pa-western-ny-hospitals-upmc-son-august?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8059,7 +9107,12 @@
    "specialty": null,
    "units": [],
    "start": "Summer 2027",
-   "apply_by": null,
+   "apply_by": "2027-02-01",
+   "who_can_apply": "Nursing students with a target graduation date by the end of May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 7 to July 17, 2027 (6 weeks)",
    "posted_on": "2026-10-13",
    "url": "https://nursingjobs.now/jobs/hannibal-regional-hospital/nurse-intern-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8083,6 +9136,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-10-13",
    "url": "https://nursingjobs.now/jobs/advocate-health/icu-and-med-surg-2-nurse-extern-ii?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8102,6 +9160,9 @@
    ],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled BSN students with two clinical semesters done and a medical-surgical rotation completed",
+   "class_years": [],
+   "runs": "May 17 to July 10, 2027 (8 weeks)",
    "posted_on": "2026-10-12",
    "url": "https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-surgery-rehabilitation-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8119,6 +9180,9 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled BSN students with two clinical semesters done and a medical-surgical rotation completed",
+   "class_years": [],
+   "runs": "May 17 to July 10, 2027 (8 weeks)",
    "posted_on": "2026-10-12",
    "url": "https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-evangelical-community-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8139,6 +9203,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "ASN or BSN students enrolled in an accredited program and graduating December 2027 or May 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "10 weeks",
    "posted_on": "2026-10-12",
    "url": "https://nursingjobs.now/jobs/rochester-regional-health/asn-bsn-excel-nursing-internship-program-rochester-ny?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8175,6 +9244,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Rising seniors in college enrolled in an approved school of nursing, with NA I and NA II training done",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-10-12",
    "url": "https://nursingjobs.now/jobs/cone-health/nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8192,6 +9266,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students in good standing in an accredited BSN or RN associate degree program, who also hold an active Nebraska CNA",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-12",
    "url": "https://nursingjobs.now/jobs/bryan-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8212,6 +9289,11 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Students in good standing in a Registered Nurse academic program who finish junior year before the extern program",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-10-12",
    "url": "https://nursingjobs.now/jobs/advocate-health/student-nurse-extern-summer-2027-atrium-health-cleveland-kings-mountain?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8234,6 +9316,11 @@
    ],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Students in good standing in a Registered Nurse academic program who finish junior year before the extern program",
+   "class_years": [
+    "junior"
+   ],
+   "runs": null,
    "posted_on": "2026-10-12",
    "url": "https://nursingjobs.now/jobs/advocate-health/student-nurse-extern-summer-2027-atrium-health-carolinas-rehabilitation?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8250,7 +9337,10 @@
    "specialty": null,
    "units": [],
    "start": "August 2027",
-   "apply_by": null,
+   "apply_by": "2027-03-15",
+   "who_can_apply": "UPMC School of Nursing students graduating August 2027, able to attend the May orientation and July 23 event",
+   "class_years": [],
+   "runs": "May 17 to July 23, 2027 (10 weeks)",
    "posted_on": "2026-10-11",
    "url": "https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-central-pa-hospitals-upmc-son-august-2027-graduates?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8287,6 +9377,9 @@
    ],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled BSN students with two clinical semesters done and a medical-surgical rotation completed",
+   "class_years": [],
+   "runs": "May 17 to July 10, 2027 (8 weeks)",
    "posted_on": "2026-10-08",
    "url": "https://nursingjobs.now/jobs/wellspan-health/summer-2027-nurse-extern-behavioral-health?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8304,6 +9397,9 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Enrolled BSN students with two clinical semesters done and a medical-surgical rotation completed",
+   "class_years": [],
+   "runs": "May 17 to July 10, 2027 (8 weeks)",
    "posted_on": "2026-10-07",
    "url": "https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-good-samaritan-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8355,6 +9451,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing program, with Fundamentals, Pharmacology and Medication Administration completed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-07",
    "url": "https://nursingjobs.now/jobs/baptist-health-montgomery/advanced-nursing-extern-patient-care-technician-prn-as-needed?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8374,6 +9473,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled in an accredited nursing program, with Fundamentals, Pharmacology and Medication Administration completed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-07",
    "url": "https://nursingjobs.now/jobs/baptist-health-montgomery/advanced-nursing-extern-prn-as-needed-emergency-department?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8414,6 +9516,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students who have completed a Nursing Fundamentals course",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-06",
    "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-coast-medical-surgical-prn-7pm-7am-weekends-only-saturday-sunday?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8465,6 +9570,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students currently enrolled, with one semester of formal nursing education and a clinical semester done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-10-02",
    "url": "https://nursingjobs.now/jobs/froedtert-south/student-nurse-intern-surgery?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8516,6 +9624,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an ADN or BSN program who have completed one acute care clinical rotation",
+   "class_years": [],
+   "runs": "June to August 2027",
    "posted_on": "2026-10-01",
    "url": "https://nursingjobs.now/jobs/cleveland-clinic/student-nurse-prn-nursing-support?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8552,6 +9663,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in an accredited pre-licensure MSN, BSN or ADN program, in good standing",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-09-30",
    "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/student-nurse-micu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8569,6 +9683,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Student nurse in the eighth month of an LVN program, or in the last year of an RN program",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-09-29",
    "url": "https://nursingjobs.now/jobs/hunt-regional-healthcare/prn-nursing-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8586,6 +9705,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "RN nursing students who have completed one semester of an accredited nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-09-28",
    "url": "https://nursingjobs.now/jobs/tift-regional-health-system/nurse-extern-ii-nursing-students-only?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8603,6 +9725,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "LPN nursing students who have completed one semester of an accredited nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-09-28",
    "url": "https://nursingjobs.now/jobs/tift-regional-health-system/nurse-extern-i-nursing-students-only?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8641,7 +9766,12 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-03-01",
+   "who_can_apply": "BSN or ADN students with senior status the following Fall, submitting letters of recommendation and an unofficial transcript",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "June 7 to July 31, 2027",
    "posted_on": "2026-09-24",
    "url": "https://nursingjobs.now/jobs/blessing-hospital/nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8659,6 +9789,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students enrolled in an accredited school of nursing, with the first clinical rotation done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-09-23",
    "url": "https://nursingjobs.now/jobs/ssm-health/nurse-extern-early-admissions-unit?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8676,6 +9809,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Currently enrolled in an NLN School of Nursing",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-09-22",
    "url": "https://nursingjobs.now/jobs/singing-river-health-system/student-nurse-tech-level-3-and-level-4-nursing-students-part-time-flexible-scheduling?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8695,6 +9831,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students in good standing at a state-approved LPN program or an accredited ADN or BSN program, with fundamentals done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-09-17",
    "url": "https://nursingjobs.now/jobs/scionhealth/nurse-extern-er-prn-nights?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8712,6 +9851,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students who finished the first year of an accredited nursing school, with NA I and NA II certification before the start",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-09-14",
    "url": "https://nursingjobs.now/jobs/ecu-health/student-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8827,6 +9969,9 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "Active enrollment in an accredited nursing program, with 1 year or the 1st and 2nd clinical semesters completed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-09-01",
    "url": "https://nursingjobs.now/jobs/calvert-health-system/summer-2027-student-nurse-externship?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8878,6 +10023,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "BSN students with 3 years done, or ADN students with 2 semesters done, plus clinical and pharmacology work",
+   "class_years": [
+    "senior"
+   ],
+   "runs": "10 weeks",
    "posted_on": "2026-08-28",
    "url": "https://nursingjobs.now/jobs/aspirus/nursing-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8895,6 +10045,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "BSN students with 3 years done, or ADN students with 2 semesters done, plus clinical and pharmacology work",
+   "class_years": [
+    "senior"
+   ],
+   "runs": "10 weeks",
    "posted_on": "2026-08-28",
    "url": "https://nursingjobs.now/jobs/aspirus/nurse-technician-i-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8947,7 +10102,10 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-06-15",
+   "who_can_apply": "Healthcare students accepted or actively enrolled in an applicable degree program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-08-26",
    "url": "https://nursingjobs.now/jobs/baptist-health-kentucky/baptist-health-la-grange-nursing-student-knowledge-program-june-15th-and-december-15th?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -8963,6 +10121,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "BSN students in good standing who have finished first-semester nursing fundamentals, with BLS and a 3.0 GPA",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-08-21",
    "url": "https://nursingjobs.now/jobs/moffitt-cancer-center/nurse-extern-ii-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9016,7 +10177,12 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-03-15",
+   "who_can_apply": "Enrolled in a nursing program (diploma, associate or BSN), graduating fall 2027 to summer 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 17 to July 23, 2027 (10 weeks)",
    "posted_on": "2026-08-14",
    "url": "https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-western-md-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9033,7 +10199,12 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-03-15",
+   "who_can_apply": "Enrolled in a nursing program (diploma, associate or BSN), graduating fall 2027 to summer 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 17 to July 23, 2027 (10 weeks)",
    "posted_on": "2026-08-14",
    "url": "https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-west-central-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9050,7 +10221,12 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-03-15",
+   "who_can_apply": "Enrolled in a nursing program (diploma, associate or BSN), graduating fall 2027 to summer 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 17 to July 23, 2027 (10 weeks)",
    "posted_on": "2026-08-14",
    "url": "https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-northwestern-pa-western-ny-hospitals?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9067,7 +10243,12 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": null,
+   "apply_by": "2027-03-15",
+   "who_can_apply": "Enrolled in a nursing program (diploma, associate or BSN), graduating fall 2027 to summer 2028",
+   "class_years": [
+    "junior"
+   ],
+   "runs": "May 17 to July 23, 2027 (10 weeks)",
    "posted_on": "2026-08-14",
    "url": "https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-central-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9158,6 +10339,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled RN nursing students who have finished the first semester or level one of their program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-07-23",
    "url": "https://nursingjobs.now/jobs/baycare-health-system/nurse-intern-i-department-pool-alliant-specialty-acute-care-nights?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9192,6 +10376,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students with continuous enrollment in an accredited nursing program and a 3.0 GPA minimum",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-07-21",
    "url": "https://nursingjobs.now/jobs/halifax-health/student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9209,6 +10396,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students who attend Mount Carmel College of Nursing and want work while in school",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-07-17",
    "url": "https://nursingjobs.now/jobs/trinity-health/mount-carmel-college-of-nursing-student?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9229,6 +10419,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "PCT RN students with 12 college credit hours, English Composition at a C or higher, and a 2.0 GPA",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-07-07",
    "url": "https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student-iha-critical-care-resource-team?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9248,6 +10441,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Active in an established School-to-Work program, or an internship where school credit is applied",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-06-26",
    "url": "https://nursingjobs.now/jobs/beacon-health-system/nursing-student-intern-emergency-dept-prn-evenings?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9270,6 +10466,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students currently enrolled in an RN diploma or degree program, in the final year",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-06-25",
    "url": "https://nursingjobs.now/jobs/riverside-health/nurse-extern-labor-pool-med-surg?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9292,6 +10493,11 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students currently enrolled in an RN diploma or degree program, in the final year",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-06-25",
    "url": "https://nursingjobs.now/jobs/riverside-health/nurse-extern-labor-pool-ed?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9346,6 +10552,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited RN or LPN program, with a high school diploma and clinical lab check-offs done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-06-05",
    "url": "https://nursingjobs.now/jobs/reid-health/student-nurse-technician-4?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9365,6 +10574,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited RN or LPN program, with a high school diploma and clinical lab check-offs done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-06-02",
    "url": "https://nursingjobs.now/jobs/reid-health/student-nurse-technician-float?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9399,6 +10611,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students in a two-year or shorter program, within nine months of graduation",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-05-26",
    "url": "https://nursingjobs.now/jobs/genesis-healthcare-system/student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9452,6 +10667,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited RN or LPN program, with a high school diploma and clinical lab check-offs done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-05-15",
    "url": "https://nursingjobs.now/jobs/reid-health/student-nurse-technician-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9469,6 +10687,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Student RNs, with an Idaho CNA and current BLS preferred",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-05-12",
    "url": "https://nursingjobs.now/jobs/north-canyon-medical-center/intern-student-rn-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9488,6 +10709,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students currently enrolled with an overall 3.0 GPA and at least one semester of clinical experience, on a med surg unit",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-05-11",
    "url": "https://nursingjobs.now/jobs/froedtert-south/student-nurse-intern-med-surg?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9507,6 +10731,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students currently enrolled with an overall 3.0 GPA and at least one semester of clinical experience, on an intermediate care unit",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-05-11",
    "url": "https://nursingjobs.now/jobs/froedtert-south/student-nurse-intern-intermediate-care-unit-imcu?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9542,6 +10769,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Pre-licensure LPN, ASN, ADN or BSN students who have completed at least one semester of nursing clinicals",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-05-08",
    "url": "https://nursingjobs.now/jobs/good-samaritan-hospital-vincennes/student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9559,6 +10789,11 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Pre-licensure ASN, ADN or BSN students in the final year of coursework before graduation",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
    "posted_on": "2026-05-08",
    "url": "https://nursingjobs.now/jobs/good-samaritan-hospital-vincennes/advanced-student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9576,6 +10811,9 @@
    "units": [],
    "start": "Summer 2027",
    "apply_by": null,
+   "who_can_apply": "High school graduate entering a nursing school program, with the first semester of clinicals completed",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-05-07",
    "url": "https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/student-nurse-intern-sni-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9613,6 +10851,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "BSN students who have finished the first clinical year with a medical surgical rotation, a 3.5 GPA and BLS",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-04-28",
    "url": "https://nursingjobs.now/jobs/mount-sinai-health-system/student-nurse-intern-temp-mount-sinai-brooklyn-full-time-day?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9630,6 +10871,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled at Lakeland Community College or Kent State University-Ashtabula in an RN program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-04-07",
    "url": "https://nursingjobs.now/jobs/university-hospitals/registered-nurse-apprentice-inquiry-to-practice?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9664,6 +10908,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students currently enrolled in an approved RN or LPN program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-03-17",
    "url": "https://nursingjobs.now/jobs/saint-bernards-medical-center/patient-care-tech-for-nursing-students?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9715,6 +10962,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in a Registered Nursing Program who have completed Nursing Fundamentals",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-03-05",
    "url": "https://nursingjobs.now/jobs/baycare-health-system/nurse-intern-rn-nursing-student-morton-plant-north-bay-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9732,6 +10982,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in a Registered Nursing Program who have completed Nursing Fundamentals",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-03-05",
    "url": "https://nursingjobs.now/jobs/baycare-health-system/nurse-intern-rn-nursing-student-morton-plant-hospital?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9785,6 +11038,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled or accepted into an accredited nursing program",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2026-02-06",
    "url": "https://nursingjobs.now/jobs/avita-health-system/pca-student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9800,6 +11056,9 @@
    ],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Students enrolled in an accredited RN or LPN program, with a high school diploma and clinical lab check-offs done",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2025-11-13",
    "url": "https://nursingjobs.now/jobs/reid-health/student-nurse-technician-float-north?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9853,6 +11112,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Nursing students wanting a job shadow or extended clinical experience",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2025-06-16",
    "url": "https://nursingjobs.now/jobs/childserve/nursing-student-experience-application?utm_source=github&utm_medium=nurse-externship-list"
   },
@@ -9873,6 +11135,9 @@
    "units": [],
    "start": null,
    "apply_by": null,
+   "who_can_apply": "Enrolled and in good standing in an accredited nursing program for the whole job",
+   "class_years": [],
+   "runs": null,
    "posted_on": "2025-02-11",
    "url": "https://nursingjobs.now/jobs/jersey-community-hospital/student-nurse-tech-per-diem?utm_source=github&utm_medium=nurse-externship-list"
   },
