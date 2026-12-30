@@ -5,13 +5,13 @@ description: "19 open nurse extern, nurse intern and student nurse jobs whose ti
 
 # Nurse externships and student nurse jobs: Ortho (2027)
 
-**19 open at 9 employers in 9 states, newest first. Updated Dec 29, 2026.**
+**19 open at 10 employers in 9 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Ortho nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/orthopedics?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 26 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Ortho nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/orthopedics?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 27 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -34,5 +34,5 @@ Where you could work next: **[New grad Ortho nurse jobs and residencies](https:/
 | MUSC Health | [RN Extern MUSC Florence Orthopedics/Neurology/Stroke Unit - PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-orthopedics-neurology-stroke-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Oct 20 |
 | Nebraska Medicine | [Student Nurse Technician (SNT) - Orthopedic Medical Surgical (Nights)](https://nursingjobs.now/jobs/nebraska-medicine/student-nurse-technician-snt-orthopedic-medical-surgical-nights?utm_source=github&utm_medium=nurse-externship-list) | Omaha, NE |  |  | Oct 16 |
 | Nebraska Medicine | [Student Nurse Technician (SNT) - Orthopedic Medical Surgical](https://nursingjobs.now/jobs/nebraska-medicine/student-nurse-technician-snt-orthopedic-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Omaha, NE |  |  | Oct 16 |
-| Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Med Surg Unit - Ortho - Neuro - Anderson Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-med-surg-unit-ortho-neuro-anderson?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Oct 6 |
+| Baptist Memorial Health Care | [Intern-Nurse II: Ortho/Neuro](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-ortho-neuro?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Oct 15 |
 | Ascension | [Nurse Intern Ortho](https://nursingjobs.now/jobs/ascension/nurse-intern-ortho?utm_source=github&utm_medium=nurse-externship-list) | Racine, WI | $17.84 to $21.29/hr |  | Sep 28 |

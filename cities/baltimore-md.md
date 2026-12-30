@@ -5,11 +5,11 @@ description: "9 open nurse extern, nurse intern and student nurse jobs in Baltim
 
 # Nurse externships and student nurse jobs in Baltimore, MD (2027)
 
-**9 open at 2 employers, newest first. Updated Dec 29, 2026.**
+**9 open at 2 employers, newest first. Updated Dec 30, 2026.**
 
 **[Nurse externships and student nurse jobs in the Baltimore, MD area](https://nursingjobs.now/nurse-externship-programs/in/baltimore-md?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Maryland](../states/maryland.md) · [Other cities](../README.md#by-city)
 

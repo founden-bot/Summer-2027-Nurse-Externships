@@ -5,11 +5,11 @@ description: "5 open nurse extern, nurse intern and student nurse jobs in Topeka
 
 # Nurse externships and student nurse jobs in Topeka, KS (2027)
 
-**5 open at 3 employers, newest first. Updated Dec 29, 2026.**
+**5 open at 3 employers, newest first. Updated Dec 30, 2026.**
 
 **[Nurse externships and student nurse jobs in the Topeka, KS area](https://nursingjobs.now/nurse-externship-programs/in/topeka-ks?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Kansas](../states/kansas.md) · [Other cities](../README.md#by-city)
 

@@ -5,17 +5,17 @@ description: "10 open nurse extern, nurse intern and student nurse jobs in Idaho
 
 # Nurse externships and student nurse jobs in Idaho (2027)
 
-**10 open at 3 employers, newest first. Updated Dec 29, 2026.**
+**10 open at 3 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Idaho on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/idaho?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Trinity Health | [Temporary Nurse Apprentice Float Pool (Nights)](https://nursingjobs.now/jobs/trinity-health/temporary-nurse-apprentice-float-pool-nights?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Dec 23 |
+| Trinity Health | [Temporary Nurse Apprentice Trauma Gen Surg (Nights)](https://nursingjobs.now/jobs/trinity-health/temporary-nurse-apprentice-trauma-gen-surg-nights?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Dec 29 |
 | Trinity Health | [Nurse Apprentice Neuro Surgical Trauma (Days)](https://nursingjobs.now/jobs/trinity-health/nurse-apprentice-neuro-surgical-trauma-days?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Dec 23 |
 | Heritage Health | [Medical Assistant, LPN, & Registered Nurse Student Placement/Accepting 2027 Students](https://nursingjobs.now/jobs/heritage-health/medical-assistant-lpn-registered-nurse-student-placement-accepting-2027-students?utm_source=github&utm_medium=nurse-externship-list) | ID |  |  | Dec 18 |
 | Trinity Health | [Temporary Nurse Apprentice Telemetry (Days)](https://nursingjobs.now/jobs/trinity-health/temporary-nurse-apprentice-telemetry-days?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Dec 15 |

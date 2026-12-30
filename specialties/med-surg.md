@@ -1,17 +1,17 @@
 ---
 title: "Nurse externships and student nurse jobs: Med-Surg (2027)"
-description: "47 open nurse extern, nurse intern and student nurse jobs whose title names Med-Surg, at Advocate Health, Universal Health Services, Mercy Health (Ohio and Kentucky) and others. Updated every day."
+description: "54 open nurse extern, nurse intern and student nurse jobs whose title names Med-Surg, at Advocate Health, Baptist Memorial Health Care, Universal Health Services and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Med-Surg (2027)
 
-**47 open at 21 employers in 18 states, newest first. Updated Dec 29, 2026.**
+**54 open at 23 employers in 20 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Med-Surg nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/med-surg?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 67 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Med-Surg nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/med-surg?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 68 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -24,8 +24,13 @@ Where you could work next: **[New grad Med-Surg nurse jobs and residencies](http
 | CHS (Community Health Systems) | [Nurse Intern Neuro Med/Surg Nights](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-nights?utm_source=github&utm_medium=nurse-externship-list) | Naples, FL |  |  | Dec 18 |
 | CHS (Community Health Systems) | [Nurse Intern Neuro Med/Surg Days](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-days?utm_source=github&utm_medium=nurse-externship-list) | Naples, FL |  |  | Dec 18 |
 | Mercyhealth | [Student Nurse Intern, Med-Surg - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | Mercyhealth Freeport Hospital - Freeport, IL | $17.34/hr |  | Dec 14 |
+| Baptist Memorial Health Care | [Intern-Nurse II- Med/Surg- 8T](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-med-surg-8t?utm_source=github&utm_medium=nurse-externship-list) | Southaven, MS |  |  | Dec 14 |
+| Baptist Memorial Health Care | [Intern-Nurse II- Med/Surg- 7T](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-med-surg-7t?utm_source=github&utm_medium=nurse-externship-list) | Southaven, MS |  |  | Dec 14 |
+| Baptist Memorial Health Care | [Intern-Nurse II- Med/Surg 9T](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-med-surg-9t?utm_source=github&utm_medium=nurse-externship-list) | Southaven, MS |  |  | Dec 14 |
 | Universal Health Services | [NURSE APPRENTICE, Med/Surg 6 Unit - Per Diem](https://nursingjobs.now/jobs/universal-health-services/nurse-apprentice-med-surg-6-unit-per-diem?utm_source=github&utm_medium=nurse-externship-list) | SPARKS, NV | $19.59 to $27.91/hr |  | Dec 11 |
+| Baptist Memorial Health Care | [Intern-Nurse II Med/Surg Nights](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-med-surg-nights?utm_source=github&utm_medium=nurse-externship-list) | New Albany, MS |  |  | Dec 11 |
 | Universal Health Services | [Nurse Tech - RN Student- Med Surg - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | ENID, OK |  |  | Dec 10 |
+| UF Health | [Intern Nurse II / 7S Med/Surg / PRN](https://nursingjobs.now/jobs/uf-health/intern-nurse-ii-7s-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | Jacksonville, FL |  |  | Dec 8 |
 | Ascension | [Student RN Intern Medical Surgical](https://nursingjobs.now/jobs/ascension/student-rn-intern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Hoffman Estates, IL | $18.73 to $22.35/hr |  | Dec 4 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student (RN) - Med Surg Unit - Springfield Regional Medical Center - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-rn-med-surg-unit-springfield-regional-medical-center-prn?utm_source=github&utm_medium=nurse-externship-list) | Springfield, OH |  |  | Dec 3 |
 | WVU Medicine | [SRMC MedSurg Nurse Extern](https://nursingjobs.now/jobs/wvu-medicine/srmc-medsurg-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Summersville Regional Medical Center (SRMC) |  |  | Dec 2 |
@@ -53,6 +58,7 @@ Where you could work next: **[New grad Med-Surg nurse jobs and residencies](http
 | Universal Health Services | [Student Nurse Med-Surg 2RS Per Diem Nights MMH](https://nursingjobs.now/jobs/universal-health-services/student-nurse-med-surg-2rs-per-diem-nights-mmh?utm_source=github&utm_medium=nurse-externship-list) | BRADENTON, FL |  |  | Nov 2 |
 | Universal Health Services | [Nurse Extern- Ortho Med/Surg](https://nursingjobs.now/jobs/universal-health-services/nurse-extern-ortho-med-surg?utm_source=github&utm_medium=nurse-externship-list) | WEST PALM BEACH, FL |  |  | Nov 2 |
 | UVA Health | [Nurse Extern- Med/Surg](https://nursingjobs.now/jobs/uva-health/nurse-extern-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Manassas, VA | $17.28/hr | **Jan 15** | Nov 2 |
+| Baptist Memorial Health Care | [Intern-Nurse II 3 South Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-3-south-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Nov 2 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student (LPN) - Med Surg Unit - Springfield Regional Medical Center - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-lpn-med-surg-unit-springfield-regional-medical-center-prn?utm_source=github&utm_medium=nurse-externship-list) | Springfield, OH |  |  | Oct 30 |
 | Novant Health | [Student Nurse Apprentice- Medical Surgical](https://nursingjobs.now/jobs/novant-health/student-nurse-apprentice-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Hilton Head, SC |  |  | Oct 27 |
 | Nebraska Medicine | [Student Nurse Technician (SNT) - Orthopedic Medical Surgical (Nights)](https://nursingjobs.now/jobs/nebraska-medicine/student-nurse-technician-snt-orthopedic-medical-surgical-nights?utm_source=github&utm_medium=nurse-externship-list) | Omaha, NE |  |  | Oct 16 |
@@ -60,7 +66,8 @@ Where you could work next: **[New grad Med-Surg nurse jobs and residencies](http
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Med Surg Unit - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-med-surg-unit-west-hospital?utm_source=github&utm_medium=nurse-externship-list) | GreenTwp, OH |  |  | Oct 15 |
 | Advocate Health | [ICU and Med Surg 2 - Nurse Extern II](https://nursingjobs.now/jobs/advocate-health/icu-and-med-surg-2-nurse-extern-ii?utm_source=github&utm_medium=nurse-externship-list) | Two Rivers, WI | $21.85 to $32.80/hr |  | Oct 13 |
 | MUSC Health | [RN Extern Med/Surg - MUSC Black River PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-med-surg-musc-black-river-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Oct 12 |
-| Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Med Surg Unit - Ortho - Neuro - Anderson Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-med-surg-unit-ortho-neuro-anderson?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Oct 6 |
 | McLeod Health | [Nurse Extern Coast - Medical Surgical - PRN, 7pm-7am, Weekends Only (Saturday/Sunday)](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-coast-medical-surgical-prn-7pm-7am-weekends-only-saturday-sunday?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Oct 6 |
+| Baptist Memorial Health Care | [Intern-Nurse II 5 North Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-5-north-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Sep 28 |
+| Baptist Memorial Health Care | [Intern-Nurse II 3 North Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-3-north-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Sep 15 |
 | Riverside Health | [Nurse Extern - Labor Pool - Med Surg](https://nursingjobs.now/jobs/riverside-health/nurse-extern-labor-pool-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Riverside Shore Memorial Hospital - Onancock, Virginia | $18/hr |  | Jun 25 |
 | Froedtert South | [Student Nurse Intern - Med Surg](https://nursingjobs.now/jobs/froedtert-south/student-nurse-intern-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Pleasant Prairie, WI |  |  | May 11 |

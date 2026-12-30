@@ -5,19 +5,19 @@ description: "10 open nurse extern, nurse intern and student nurse jobs in North
 
 # Nurse externships and student nurse jobs in North Carolina (2027)
 
-**10 open at 6 employers, newest first. Updated Dec 29, 2026.**
+**10 open at 6 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| LifePoint Health | [Nurse Extern](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Maysville, KY and 2 more places |  |  | Dec 29 |
 | Advocate Health | [2027 Nurse Residency Program I Early Application For 2026 Nurse Externs ONLY](https://nursingjobs.now/jobs/advocate-health/2027-nurse-residency-program-i-early-application-for-2026-nurse-externs-only?utm_source=github&utm_medium=nurse-externship-list) | Charlotte, NC | $38.20 to $57.30/hr |  | Dec 21 |
 | Duke Health | [DUSON Duke Health Nurse Extern (DNE) - Float Pool](https://nursingjobs.now/jobs/duke-health/duson-duke-health-nurse-extern-dne-float-pool?utm_source=github&utm_medium=nurse-externship-list) | Durham, NC |  | **Jan 25** | Dec 7 |
-| LifePoint Health | [Nurse Extern](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Rutherfordton, NC and 1 more place |  |  | Nov 17 |
 | FirstHealth of the Carolinas | [Nurse Extern](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Troy, NC |  |  | Nov 2 |
 | Advocate Health | [Student Nurse Extern Summer 2027 - Atrium Health Stanly](https://nursingjobs.now/jobs/advocate-health/student-nurse-extern-summer-2027-atrium-health-stanly?utm_source=github&utm_medium=nurse-externship-list) | Albemarle, NC | $19.80 to $29.70/hr |  | Oct 14 |
 | Advocate Health | [Student Nurse Extern Summer 2027 - Atrium Health Anson](https://nursingjobs.now/jobs/advocate-health/student-nurse-extern-summer-2027-atrium-health-anson?utm_source=github&utm_medium=nurse-externship-list) | Wadesboro, NC | $19.80 to $29.70/hr |  | Oct 14 |

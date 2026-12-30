@@ -1,20 +1,21 @@
 ---
 title: "Nurse externships and student nurse jobs in Michigan (2027)"
-description: "15 open nurse extern, nurse intern and student nurse jobs in Michigan, at Trinity Health, Beacon Health System, Munson Healthcare and others. Updated every day."
+description: "17 open nurse extern, nurse intern and student nurse jobs in Michigan, at Beacon Health System, Trinity Health, Munson Healthcare and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Michigan (2027)
 
-**15 open at 7 employers, newest first. Updated Dec 29, 2026.**
+**17 open at 8 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/michigan?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Corewell Health | [Cardiac Progressive PRN Student Nurse](https://nursingjobs.now/jobs/corewell-health/cardiac-progressive-prn-student-nurse?utm_source=github&utm_medium=nurse-externship-list) | St Joseph, MI |  |  | Dec 29 |
 | Beacon Health System | [Nursing Intern 2 KAL](https://nursingjobs.now/jobs/beacon-health-system/nursing-intern-2-kal?utm_source=github&utm_medium=nurse-externship-list) | Kalamazoo, MI |  |  | Dec 23 |
 | Trinity Health | [Nurse Extern - Emergency Department](https://nursingjobs.now/jobs/trinity-health/nurse-extern-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Grand Haven, MI |  |  | Dec 22 |
 | Trinity Health | [Nurse Extern - 5S Oncology Unit](https://nursingjobs.now/jobs/trinity-health/nurse-extern-5s-oncology-unit?utm_source=github&utm_medium=nurse-externship-list) | Pontiac, MI |  |  | Dec 18 |
@@ -28,5 +29,6 @@ Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nu
 | Munson Healthcare | [Nurse Externship - Nights](https://nursingjobs.now/jobs/munson-healthcare/nurse-externship-nights?utm_source=github&utm_medium=nurse-externship-list) | Traverse City, Michigan |  |  | Nov 13 |
 | Munson Healthcare | [Nurse Externship - Days](https://nursingjobs.now/jobs/munson-healthcare/nurse-externship-days?utm_source=github&utm_medium=nurse-externship-list) | Traverse City, Michigan |  |  | Nov 13 |
 | Beacon Health System | [Nursing Intern KAL](https://nursingjobs.now/jobs/beacon-health-system/nursing-intern-kal?utm_source=github&utm_medium=nurse-externship-list) | Kalamazoo, MI |  |  | Nov 13 |
+| Beacon Health System | [Student Nurse, DOW Nurse Station 2N, PRN Days](https://nursingjobs.now/jobs/beacon-health-system/student-nurse-dow-nurse-station-2n-prn-days?utm_source=github&utm_medium=nurse-externship-list) | Dowagiac, MI |  |  | Nov 2 |
 | Beacon Health System | [Nursing Student Intern, Emergency Dept, PRN, Evenings](https://nursingjobs.now/jobs/beacon-health-system/nursing-student-intern-emergency-dept-prn-evenings?utm_source=github&utm_medium=nurse-externship-list) | Allegan, MI |  |  | Jun 26 |
 | Senior Helpers | [Weekend, Overnights, and PRN Caregiver (CNAs, Nursing Students, and Retired Healthcare Professionals Encouraged to Apply)](https://nursingjobs.now/jobs/senior-helpers/weekend-overnights-and-prn-caregiver-cnas-nursing-students-and-retired-healthcare?utm_source=github&utm_medium=nurse-externship-list) | Grandville, MI | $16 to $18/hr |  | Jun 23 |

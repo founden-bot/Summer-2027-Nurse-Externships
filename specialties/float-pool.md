@@ -5,20 +5,20 @@ description: "21 open nurse extern, nurse intern and student nurse jobs whose ti
 
 # Nurse externships and student nurse jobs: Float Pool (2027)
 
-**21 open at 14 employers in 13 states, newest first. Updated Dec 29, 2026.**
+**21 open at 14 employers in 12 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Float Pool nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/float-pool?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 16 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Float Pool nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/float-pool?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 15 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| University of Mississippi Medical Center | [Student Nurse Tech - Nursing Resource Team -Adult Hospital](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/student-nurse-tech-nursing-resource-team-adult-hospital?utm_source=github&utm_medium=nurse-externship-list) | Jackson, MS - Main Campus |  |  | Dec 29 |
 | Baptist Health (Arkansas) | [PCT RN Student IHA - LRPCT Resource Team](https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student-iha-lrpct-resource-team?utm_source=github&utm_medium=nurse-externship-list) | Little Rock, AR |  |  | Dec 28 |
-| Trinity Health | [Temporary Nurse Apprentice Float Pool (Nights)](https://nursingjobs.now/jobs/trinity-health/temporary-nurse-apprentice-float-pool-nights?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Dec 23 |
 | PIH Health | [Student Nurse, Float Pool, Nursing Administration, Per Diem, Days](https://nursingjobs.now/jobs/pih-health/student-nurse-float-pool-nursing-administration-per-diem-days?utm_source=github&utm_medium=nurse-externship-list) | Downey, CA |  |  | Dec 23 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Site Float Pool - The Jewish Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-site-float-pool-the-jewish-hospital?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Dec 22 |
 | Unity Health | [Nurse Intern L, 6p-6a, PRN, Float Pool](https://nursingjobs.now/jobs/unity-health/nurse-intern-l-6p-6a-prn-float-pool?utm_source=github&utm_medium=nurse-externship-list) | AR |  |  | Dec 21 |

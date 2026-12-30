@@ -5,9 +5,9 @@ description: "3 open nurse extern, nurse intern and student nurse jobs in Hender
 
 # Nurse externships and student nurse jobs in Henderson, NV (2027)
 
-**3 open at 1 employer, newest first. Updated Dec 29, 2026.**
+**3 open at 1 employer, newest first. Updated Dec 30, 2026.**
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Nevada](../states/nevada.md) · [Other cities](../README.md#by-city)
 

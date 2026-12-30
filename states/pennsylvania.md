@@ -1,15 +1,15 @@
 ---
 title: "Nurse externships and student nurse jobs in Pennsylvania (2027)"
-description: "30 open nurse extern, nurse intern and student nurse jobs in Pennsylvania, at UPMC, WellSpan Health, Geisinger and others. Updated every day."
+description: "34 open nurse extern, nurse intern and student nurse jobs in Pennsylvania, at UPMC, WellSpan Health, Geisinger and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Pennsylvania (2027)
 
-**30 open at 9 employers, newest first. Updated Dec 29, 2026.**
+**34 open at 9 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-**City by city, with the hospitals, units and pay side by side:** [Philadelphia, PA](https://nursingjobs.now/nurse-externship-programs/in/philadelphia-pa?utm_source=github&utm_medium=nurse-externship-list), [Allentown, PA](https://nursingjobs.now/nurse-externship-programs/in/allentown-pa?utm_source=github&utm_medium=nurse-externship-list).
+**City by city, with the hospitals, units and pay side by side:** [Philadelphia, PA](https://nursingjobs.now/nurse-externship-programs/in/philadelphia-pa?utm_source=github&utm_medium=nurse-externship-list).
 
 ## When to apply in Pennsylvania
 
@@ -19,7 +19,7 @@ Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https:
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 Before you sign: [what Pennsylvania law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/pennsylvania.html).
 
@@ -27,6 +27,9 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Penn State Health | [Nurse Externship - Adult Intensive Care Unit](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-adult-intensive-care-unit?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 29 |
+| Penn State Health | [Nurse Externship - Adult ICU](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-adult-icu?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 29 |
+| Jefferson Health | [Nurse Extern (Part Time, Days) Northeast-Jefferson](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-part-time-days-northeast-jefferson?utm_source=github&utm_medium=nurse-externship-list) | Northeast Philadelphia, PA |  |  | Dec 29 |
 | Penn State Health | [Nurse Externship Surgical Telemetry - Med/Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-surgical-telemetry-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 28 |
 | Penn State Health | [Nurse Externship Neuro/Trauma - Med Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-neuro-trauma-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 28 |
 | Jefferson Health | [Nurse Extern - Telemetry - FT - Day - Jefferson Einstein Philly](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-telemetry-ft-day-jefferson-einstein-philly?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA |  |  | Dec 17 |
@@ -56,4 +59,5 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | UPMC | [Student Nurse Internship (SNI) Program: West Central PA Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-west-central-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | **Mar 15** | Aug 14 |
 | UPMC | [Student Nurse Internship (SNI) Program: Northwestern PA & Western NY Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-northwestern-pa-western-ny-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | **Mar 15** | Aug 14 |
 | UPMC | [Student Nurse Internship (SNI) Program: Central PA Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-central-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | **Mar 15** | Aug 14 |
+| UPMC | [Student Nurse Internship (SNI) Program: Southwestern PA Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-southwestern-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  |  | Aug 12 |
 | Good Shepherd Rehabilitation Network | [Licensed Practical Nurse - LPN -- RN Students](https://nursingjobs.now/jobs/good-shepherd-rehabilitation-network/licensed-practical-nurse-lpn-rn-students?utm_source=github&utm_medium=nurse-externship-list) | Allentown, PA |  |  | Mar 13 |

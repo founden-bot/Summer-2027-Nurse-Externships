@@ -5,13 +5,13 @@ description: "22 open nurse extern, nurse intern and student nurse jobs whose ti
 
 # Nurse externships and student nurse jobs: Neuro (2027)
 
-**22 open at 14 employers in 12 states, newest first. Updated Dec 29, 2026.**
+**22 open at 15 employers in 12 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 32 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -37,5 +37,5 @@ Where you could work next: **[New grad Neuro nurse jobs and residencies](https:/
 | MUSC Health | [RN Extern MUSC Florence Orthopedics/Neurology Unit - PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-orthopedics-neurology-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Nov 10 |
 | Advocate Health | [Nurse Extern II - Cardiac/Neuro Med/Surg Unit - May 2027 Grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-neuro-med-surg-unit-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Grafton, WI | $21.85 to $32.80/hr |  | Nov 9 |
 | MUSC Health | [RN Extern MUSC Florence Orthopedics/Neurology/Stroke Unit - PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-orthopedics-neurology-stroke-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Oct 20 |
-| Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Med Surg Unit - Ortho - Neuro - Anderson Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-med-surg-unit-ortho-neuro-anderson?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Oct 6 |
+| Baptist Memorial Health Care | [Intern-Nurse II: Ortho/Neuro](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-ortho-neuro?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Oct 15 |
 | The MetroHealth System | [Nurse Intern- Neuro Trauma Recovery Stroke 5N OBC - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-neuro-trauma-recovery-stroke-5n-obc-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | May 22 |

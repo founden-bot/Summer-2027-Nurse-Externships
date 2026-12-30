@@ -1,22 +1,23 @@
 ---
 title: "Nurse externships and student nurse jobs: Cardiac (2027)"
-description: "23 open nurse extern, nurse intern and student nurse jobs whose title names Cardiac, at Advocate Health, MUSC Health, Erlanger Health and others. Updated every day."
+description: "25 open nurse extern, nurse intern and student nurse jobs whose title names Cardiac, at Advocate Health, MUSC Health, Erlanger Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Cardiac (2027)
 
-**23 open at 12 employers in 9 states, newest first. Updated Dec 29, 2026.**
+**25 open at 14 employers in 10 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 26 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 25 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Corewell Health | [Cardiac Progressive PRN Student Nurse](https://nursingjobs.now/jobs/corewell-health/cardiac-progressive-prn-student-nurse?utm_source=github&utm_medium=nurse-externship-list) | St Joseph, MI |  |  | Dec 29 |
 | SSM Health | [Nurse Extern - Cardiac Stepdown Unit](https://nursingjobs.now/jobs/ssm-health/nurse-extern-cardiac-stepdown-unit?utm_source=github&utm_medium=nurse-externship-list) | Mount Vernon, IL | $18/hr |  | Dec 23 |
 | Erlanger Health | [Nurse Tech 2 PRN Cardiac Short Stay RN student in the last semester of nursing school](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-2-prn-cardiac-short-stay-rn-student-in-the-last-semester-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list) | Erlanger Baroness Hospital Chattanooga, TN |  |  | Dec 23 |
 | Erlanger Health | [Nurse Tech 1 Cardiac Stepdown Unit RN Student in the last year of Nursing School](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-cardiac-stepdown-unit-rn-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list) | Erlanger Baroness Hospital Chattanooga, TN |  |  | Dec 23 |
@@ -40,3 +41,4 @@ Where you could work next: **[New grad Cardiac nurse jobs and residencies](https
 | MUSC Health | [RN Extern - Cardiac Observation, PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-cardiac-observation-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Oct 27 |
 | MUSC Health | [Nurse Extern - PRN Cardiac Observation](https://nursingjobs.now/jobs/musc-health/nurse-extern-prn-cardiac-observation?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Oct 27 |
 | MUSC Health | [RN Extern (PRN) - Cardiac Observation](https://nursingjobs.now/jobs/musc-health/rn-extern-prn-cardiac-observation?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Aug 7 |
+| Baptist Memorial Health Care | [Intern-Nurse II-2 East: Heart Failure](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-2-east-heart-failure?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Jul 6 |

@@ -5,7 +5,7 @@ description: "1 open nurse extern, nurse intern and student nurse jobs in Maine,
 
 # Nurse externships and student nurse jobs in Maine (2027)
 
-**1 open at 1 employer, newest first. Updated Dec 29, 2026.**
+**1 open at 1 employer, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Maine on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/maine?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Maine on NursingJobs.Now](https://nursi
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 Before you sign: [what Maine law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/maine.html).
 

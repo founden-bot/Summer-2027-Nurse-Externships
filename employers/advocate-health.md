@@ -1,15 +1,15 @@
 ---
 title: "Advocate Health: nurse extern, nurse intern and student nurse jobs (2027)"
-description: "38 open nurse extern, nurse intern and student nurse jobs at Advocate Health. Updated every day."
+description: "37 open nurse extern, nurse intern and student nurse jobs at Advocate Health. Updated every day."
 ---
 
 # Advocate Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**38 open, newest first. Updated Dec 29, 2026.**
+**37 open, newest first. Updated Dec 30, 2026.**
 
 Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/advocate-health?utm_source=github&utm_medium=nurse-externship-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other employers](../README.md#by-employer)
 
@@ -30,7 +30,6 @@ Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursing
 | Advocate Health | [Nurse Extern II - Cardiac MedSurg - Spring 2027 Grads - Aurora Sheboygan](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-medsurg-spring-2027-grads-aurora-sheboygan?utm_source=github&utm_medium=nurse-externship-list) | Sheboygan, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - 9LM Medical and Telemetry - Spring 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-9lm-medical-and-telemetry-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - 4CD Geriatric Med/Tele Unit - Spring 2027 Grads - St Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-4cd-geriatric-med-tele-unit-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 19 |
-| Advocate Health | [Nurse Extern II - 12S Oncology Unit - Spring 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-12s-oncology-unit-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - 11LM Med/Surg Tele - Spring 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-11lm-med-surg-tele-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - MedSurg4 - Spring 2027 - Aurora Baycare](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg4-spring-2027-aurora-baycare?utm_source=github&utm_medium=nurse-externship-list) | Green Bay, WI | $21.85 to $32.80/hr |  | Nov 17 |
 | Advocate Health | [Nurse Extern II - MedSurg Ortho- Spring 2027 Grads - Aurora Baycare](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg-ortho-spring-2027-grads-aurora-baycare?utm_source=github&utm_medium=nurse-externship-list) | Green Bay, WI | $21.85 to $32.80/hr |  | Nov 17 |
@@ -42,7 +41,7 @@ Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursing
 | Advocate Health | [Nurse Extern II - Cardiac Surgical - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-surgical-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Cardiac Medical Telemetry - May 2027 Grads - Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-medical-telemetry-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Cardiac - Advanced Heart Failure - May 2027 Grads - St . Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-advanced-heart-failure-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
-| Advocate Health | [Nurse Extern - Multi Unit Externship - Best Fit - May 2027 Grads -Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-multi-unit-externship-best-fit-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
+| Advocate Health | [Nurse Extern II - CVICU - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cvicu-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Medical Telemetry Observation - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medical-telemetry-observation-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 9 |
 | Advocate Health | [Nurse Extern II - Inpatient Float Pool - May 2027 grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-inpatient-float-pool-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Grafton, WI | $21.85 to $32.80/hr |  | Nov 9 |
 | Advocate Health | [Nurse Extern II - Cardiac/Neuro Med/Surg Unit - May 2027 Grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-neuro-med-surg-unit-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Grafton, WI | $21.85 to $32.80/hr |  | Nov 9 |

@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Florida (2027)"
-description: "36 open nurse extern, nurse intern and student nurse jobs in Florida, at Universal Health Services, Tenet Healthcare, Baptist Health South Florida and others. Updated every day."
+description: "31 open nurse extern, nurse intern and student nurse jobs in Florida, at Universal Health Services, Baptist Health South Florida, BayCare Health System and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Florida (2027)
 
-**36 open at 14 employers, newest first. Updated Dec 29, 2026.**
+**31 open at 13 employers, newest first. Updated Dec 30, 2026.**
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -19,7 +19,7 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -32,6 +32,7 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | Orlando Health | [Senior Nurse Intern - PCU Part Time Days](https://nursingjobs.now/jobs/orlando-health/senior-nurse-intern-pcu-part-time-days?utm_source=github&utm_medium=nurse-externship-list) | MELBOURNE, FL |  |  | Dec 11 |
 | Baptist Health South Florida | [Nurse Intern, 2-Hope Multispecialty Stepdown, PT, 7A-7P](https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-2-hope-multispecialty-stepdown-pt-7a-7p?utm_source=github&utm_medium=nurse-externship-list) | Miami, FL | $23.50/hr |  | Dec 11 |
 | Baptist Health South Florida | [Nurse Intern, 4-Hope Neuro Cardiac Progressive Care, Per Diem, 7P-7A](https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-4-hope-neuro-cardiac-progressive-care-per-diem-7p-7a?utm_source=github&utm_medium=nurse-externship-list) | Miami, FL | $23.50/hr |  | Dec 10 |
+| UF Health | [Intern Nurse II / 7S Med/Surg / PRN](https://nursingjobs.now/jobs/uf-health/intern-nurse-ii-7s-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | Jacksonville, FL |  |  | Dec 8 |
 | Orlando Health | [Summer Senior Nurse Extern Program: Orlando Health Hospitals](https://nursingjobs.now/jobs/orlando-health/summer-senior-nurse-extern-program-orlando-health-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Orlando, FL |  |  | Dec 7 |
 | Moffitt Cancer Center | [NURSE EXTERN II PRN- Nights Shift](https://nursingjobs.now/jobs/moffitt-cancer-center/nurse-extern-ii-prn-nights-shift?utm_source=github&utm_medium=nurse-externship-list) | Magnolia Hospital; Moffitt McKinley Hospital | $17.97 to $27.16/hr |  | Dec 4 |
 | Broward Health | [Nurse Extern](https://nursingjobs.now/jobs/broward-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Fort Lauderdale, FL and 1 more place |  |  | Dec 4 |
@@ -48,13 +49,7 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | Universal Health Services | [Student Nurse Oncology Per Diem Nights MMH](https://nursingjobs.now/jobs/universal-health-services/student-nurse-oncology-per-diem-nights-mmh?utm_source=github&utm_medium=nurse-externship-list) | BRADENTON, FL |  |  | Nov 2 |
 | Universal Health Services | [Student Nurse Med-Surg 2RS Per Diem Nights MMH](https://nursingjobs.now/jobs/universal-health-services/student-nurse-med-surg-2rs-per-diem-nights-mmh?utm_source=github&utm_medium=nurse-externship-list) | BRADENTON, FL |  |  | Nov 2 |
 | Universal Health Services | [Nurse Extern- Ortho Med/Surg](https://nursingjobs.now/jobs/universal-health-services/nurse-extern-ortho-med-surg?utm_source=github&utm_medium=nurse-externship-list) | WEST PALM BEACH, FL |  |  | Nov 2 |
-| Tenet Healthcare | [West Boca Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/west-boca-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | Boca Raton, FL |  |  | Oct 27 |
-| Tenet Healthcare | [St. Mary's Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/st-mary-s-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | West Palm Beach, FL |  |  | Oct 27 |
-| Tenet Healthcare | [Palm Beach Health Network - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-health-network-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | West Palm Beach, FL; Palm Beach Gardens, FL; Delray Beach, FL; Boca Raton, FL |  |  | Oct 27 |
-| Tenet Healthcare | [Good Samaritan Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/good-samaritan-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | West Palm Beach, FL |  |  | Oct 27 |
-| Tenet Healthcare | [Delray Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/delray-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | Delray Beach, FL |  |  | Oct 27 |
 | AdventHealth | [Student Nurse Tech East Florida Division](https://nursingjobs.now/jobs/adventhealth/student-nurse-tech-east-florida-division?utm_source=github&utm_medium=nurse-externship-list) | Deland, FL and 4 more places | $16.02 to $25.63/hr |  | Oct 19 |
-| Tenet Healthcare | [Palm Beach Gardens Medical Center - Nurse Extern Opportunities](https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-gardens-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list) | Palm Beach Gardens, FL |  |  | Oct 7 |
 | BayCare Health System | [Clinical Nurse Internship Program ER Nights](https://nursingjobs.now/jobs/baycare-health-system/clinical-nurse-internship-program-er-nights?utm_source=github&utm_medium=nurse-externship-list) | Tampa, FL |  |  | Oct 1 |
 | Moffitt Cancer Center | [Nurse Extern II PRN](https://nursingjobs.now/jobs/moffitt-cancer-center/nurse-extern-ii-prn?utm_source=github&utm_medium=nurse-externship-list) | FL |  |  | Aug 21 |
 | BayCare Health System | [Nurse Intern I Department Pool -Alliant - Specialty Acute Care - Nights](https://nursingjobs.now/jobs/baycare-health-system/nurse-intern-i-department-pool-alliant-specialty-acute-care-nights?utm_source=github&utm_medium=nurse-externship-list) | Dunedin, FL |  |  | Jul 23 |

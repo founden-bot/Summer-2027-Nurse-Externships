@@ -5,15 +5,15 @@ description: "8 open nurse extern, nurse intern and student nurse jobs in Boise,
 
 # Nurse externships and student nurse jobs in Boise, ID (2027)
 
-**8 open at 1 employer, newest first. Updated Dec 29, 2026.**
+**8 open at 1 employer, newest first. Updated Dec 30, 2026.**
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Idaho](../states/idaho.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Trinity Health | [Temporary Nurse Apprentice Float Pool (Nights)](https://nursingjobs.now/jobs/trinity-health/temporary-nurse-apprentice-float-pool-nights?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Dec 23 |
+| Trinity Health | [Temporary Nurse Apprentice Trauma Gen Surg (Nights)](https://nursingjobs.now/jobs/trinity-health/temporary-nurse-apprentice-trauma-gen-surg-nights?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Dec 29 |
 | Trinity Health | [Nurse Apprentice Neuro Surgical Trauma (Days)](https://nursingjobs.now/jobs/trinity-health/nurse-apprentice-neuro-surgical-trauma-days?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Dec 23 |
 | Trinity Health | [Temporary Nurse Apprentice Telemetry (Days)](https://nursingjobs.now/jobs/trinity-health/temporary-nurse-apprentice-telemetry-days?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Dec 15 |
 | Trinity Health | [Temporary CNA/Nurse Apprentice-Telemetry (Days)](https://nursingjobs.now/jobs/trinity-health/temporary-cna-nurse-apprentice-telemetry-days?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Aug 26 |

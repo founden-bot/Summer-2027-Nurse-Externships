@@ -1,17 +1,17 @@
 ---
 title: "Nurse externships and student nurse jobs: Oncology (2027)"
-description: "13 open nurse extern, nurse intern and student nurse jobs whose title names Oncology, at Advocate Health, MUSC Health, UPMC and others. Updated every day."
+description: "12 open nurse extern, nurse intern and student nurse jobs whose title names Oncology, at Advocate Health, MUSC Health, UPMC and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Oncology (2027)
 
-**13 open at 9 employers in 9 states, newest first. Updated Dec 29, 2026.**
+**12 open at 9 employers in 9 states, newest first. Updated Dec 30, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
 Where you could work next: **[New grad Oncology nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/oncology?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 29 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -24,7 +24,6 @@ Where you could work next: **[New grad Oncology nurse jobs and residencies](http
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Oncology Services - Springfield Regional Medical Center](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-oncology-services-springfield-regional-medical-center?utm_source=github&utm_medium=nurse-externship-list) | Springfield, OH |  |  | Dec 8 |
 | Advocate Health | [Nurse Extern II - Oncology MedSurg - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-oncology-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - MedSurg Oncology - Winter 2027 Grads - Aurora Sheboygan](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg-oncology-winter-2027-grads-aurora-sheboygan?utm_source=github&utm_medium=nurse-externship-list) | Sheboygan, WI | $21.85 to $32.80/hr |  | Nov 19 |
-| Advocate Health | [Nurse Extern II - 12S Oncology Unit - Spring 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-12s-oncology-unit-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Universal Health Services | [Student Nurse Oncology Per Diem Nights MMH](https://nursingjobs.now/jobs/universal-health-services/student-nurse-oncology-per-diem-nights-mmh?utm_source=github&utm_medium=nurse-externship-list) | BRADENTON, FL |  |  | Nov 2 |
 | UVA Health | [Nurse Extern- Medical Oncology](https://nursingjobs.now/jobs/uva-health/nurse-extern-medical-oncology?utm_source=github&utm_medium=nurse-externship-list) | Manassas, VA | $17.28/hr | **Jan 15** | Nov 2 |
 | UPMC | [Student Nurse Internship (SNI) Program: UPMC Hillman Cancer Center / Flynn Foundation Oncology Nursing Fellowship Program](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-upmc-hillman-cancer-center-flynn-foundation-oncology?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | **Mar 15** | Oct 23 |
