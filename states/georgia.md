@@ -11,6 +11,14 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 
 **City by city, with the hospitals, units and pay side by side:** [Atlanta, GA](https://nursingjobs.now/nurse-externship-programs/in/atlanta-ga?utm_source=github&utm_medium=nurse-externship-list).
 
+## When to apply in Georgia
+
+[Georgia deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=GA&utm_source=github&utm_medium=nurse-externship-list) · [Save Georgia dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=GA&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[Atrium Health Floyd](https://nursingjobs.now/nurse-externship-deadlines?state=GA&utm_source=github&utm_medium=nurse-externship-list#advocate-health-rome-externship-2027-03-01)**, Rome, GA. Applications open Mar 1, 2027, no deadline given. Starts May 31, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)

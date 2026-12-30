@@ -9,6 +9,16 @@ description: "23 open nurse extern, nurse intern and student nurse jobs in Virgi
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+## When to apply in Virginia
+
+[Virginia deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list) · [Save Virginia dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=VA&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[UVA Community Health](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list#uva-health-externship-2026-11-01)**, Culpeper, Haymarket and Manassas, VA. Open now, apply by Jan 15, 2027. Starts June 14, 2027.
+- **[Centra Health](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list#centra-health-externship-2026-12-14)**, Lynchburg, VA. Open now, apply by Feb 1, 2027. Starts June 14, 2027.
+- **[Carilion Clinic](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list#carilion-clinic-externship-by-2027-02-13)**, Roanoke, VA. Apply by Feb 13, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Virginia law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/virginia.html).

@@ -11,6 +11,15 @@ Read from the hospitals' own job sites. [Delaware on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [Philadelphia, PA](https://nursingjobs.now/nurse-externship-programs/in/philadelphia-pa?utm_source=github&utm_medium=nurse-externship-list).
 
+## When to apply in Delaware
+
+[Delaware deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=DE&utm_source=github&utm_medium=nurse-externship-list) · [Save Delaware dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=DE&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[Nemours Children's Health](https://nursingjobs.now/nurse-externship-deadlines?state=DE&utm_source=github&utm_medium=nurse-externship-list#nemours-externship-by-2026-12-30)**, Wilmington, DE. Apply by Dec 30, 2026.
+- **[ChristianaCare](https://nursingjobs.now/nurse-externship-deadlines?state=DE&utm_source=github&utm_medium=nurse-externship-list#christianacare-externship-by-2027-02-14)**, Wilmington, DE. Apply by Feb 14, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)

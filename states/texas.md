@@ -11,6 +11,16 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 
 **City by city, with the hospitals, units and pay side by side:** [Austin, TX](https://nursingjobs.now/nurse-externship-programs/in/austin-tx?utm_source=github&utm_medium=nurse-externship-list).
 
+## When to apply in Texas
+
+[Texas deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=TX&utm_source=github&utm_medium=nurse-externship-list) · [Save Texas dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=TX&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[Houston Methodist](https://nursingjobs.now/nurse-externship-deadlines?state=TX&utm_source=github&utm_medium=nurse-externship-list#houston-methodist-externship-2027-01-01)**, Houston, TX. Apply Jan 1, 2027 to Jan 31, 2027 at 4 pm CT. Starts the first week of June 2027.
+- **[Texas Health Dallas](https://nursingjobs.now/nurse-externship-deadlines?state=TX&utm_source=github&utm_medium=nurse-externship-list#texas-health-resources-externship-2027-01-17)**, Dallas, TX. Apply Jan 17, 2027 to Feb 6, 2027. Starts May 31, 2027.
+- **[Children's Health](https://nursingjobs.now/nurse-externship-deadlines?state=TX&utm_source=github&utm_medium=nurse-externship-list#childrens-health-dallas-externship-2027-01-25)**, Dallas, TX. Apply Jan 25, 2027 to Feb 3, 2027. Starts May 24, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)

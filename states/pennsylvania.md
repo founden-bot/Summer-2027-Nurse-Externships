@@ -11,6 +11,14 @@ Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https:
 
 **City by city, with the hospitals, units and pay side by side:** [Philadelphia, PA](https://nursingjobs.now/nurse-externship-programs/in/philadelphia-pa?utm_source=github&utm_medium=nurse-externship-list), [Allentown, PA](https://nursingjobs.now/nurse-externship-programs/in/allentown-pa?utm_source=github&utm_medium=nurse-externship-list).
 
+## When to apply in Pennsylvania
+
+[Pennsylvania deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=PA&utm_source=github&utm_medium=nurse-externship-list) · [Save Pennsylvania dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=PA&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[UPMC](https://nursingjobs.now/nurse-externship-deadlines?state=PA&utm_source=github&utm_medium=nurse-externship-list#upmc-externship-2026-08-15)**, Pennsylvania and western New York. Open now, apply by Mar 15, 2027. Starts May 17, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Pennsylvania law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/pennsylvania.html).

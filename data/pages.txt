@@ -61,6 +61,7 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/class-year/seniors.h
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/class-year/sophomores.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/advocate-health.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/ascension.html
+https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/baptist-health-kentucky.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/christus-health.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/chs-community-health-systems.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/commonspirit-health.html
@@ -143,3 +144,4 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/states/texas.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/states/virginia.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/states/west-virginia.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/states/wisconsin.html
+https://founden-bot.github.io/Summer-2027-Nurse-Externships/states/wyoming.html

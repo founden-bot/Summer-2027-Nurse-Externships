@@ -5,6 +5,26 @@
  "note": "\"Posted on\" is the day a job went up, not a last day to apply. \"Apply by\" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.",
  "jobs": [
   {
+   "hospital": "University of Mississippi Medical Center",
+   "title": "Student Nurse Tech I - General Surgery/Trauma, ENT & Plastic Surgery – 3 North - PT",
+   "places": [
+    "Jackson, MS"
+   ],
+   "states": [
+    "MS"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "who_can_apply": "Nursing students actively enrolled and progressing full time in an accredited RN program",
+   "class_years": [],
+   "runs": null,
+   "posted_on": "2026-12-28",
+   "url": "https://nursingjobs.now/jobs/university-of-mississippi-medical-center/student-nurse-tech-i-general-surgery-trauma-ent-plastic-surgery-3-north-pt?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
    "hospital": "Penn State Health",
    "title": "Nurse Externship Surgical Telemetry - Med/Surg",
    "places": [
@@ -1159,6 +1179,31 @@
    "runs": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Mass General Brigham",
+   "title": "ED Unit Service Tech Nursing Student",
+   "places": [
+    "Jamaica Plain, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "pay_per_hour": {
+    "low": 22.44,
+    "high": 33.34
+   },
+   "specialty": null,
+   "units": [
+    "ER"
+   ],
+   "start": null,
+   "apply_by": null,
+   "who_can_apply": "Current nursing students who have completed Fundamentals of Nursing or an equivalent med/surgical clinical rotation",
+   "class_years": [],
+   "runs": null,
+   "posted_on": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/mass-general-brigham/ed-unit-service-tech-nursing-student?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "WVU Medicine",
@@ -3034,6 +3079,26 @@
    "runs": null,
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-2-hope-multispecialty-stepdown-pt-7a-7p?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Baptist Health (Kentucky)",
+   "title": "Student Nursing Assistant",
+   "places": [
+    "Lexington, KY"
+   ],
+   "states": [
+    "KY"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "who_can_apply": "Currently enrolled in an RN program past the first clinical rotation, or holding a current SRNA certification",
+   "class_years": [],
+   "runs": null,
+   "posted_on": "2026-12-11",
+   "url": "https://nursingjobs.now/jobs/baptist-health-kentucky/student-nursing-assistant?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Ascension",
@@ -6792,6 +6857,31 @@
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-advanced-heart-failure-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
+   "hospital": "Advocate Health",
+   "title": "Nurse Extern - Multi Unit Externship - Best Fit - May 2027 Grads -Sinai",
+   "places": [
+    "Milwaukee, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "pay_per_hour": {
+    "low": 21.85,
+    "high": 32.8
+   },
+   "specialty": null,
+   "units": [],
+   "start": "May 2027",
+   "apply_by": null,
+   "who_can_apply": "Final-year nursing students, or graduates of an accredited nursing program",
+   "class_years": [
+    "senior"
+   ],
+   "runs": "Starts January 2027",
+   "posted_on": "2026-11-12",
+   "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-multi-unit-externship-best-fit-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
    "hospital": "Universal Health Services",
    "title": "Student Nurse Med-Surg 4NT Per Diem Nights MMH",
    "places": [
@@ -7280,6 +7370,31 @@
    "runs": "June 1 to August 7, 2027 (10 weeks)",
    "posted_on": "2026-11-05",
    "url": "https://nursingjobs.now/jobs/franciscan-health/student-nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Tenet Healthcare",
+   "title": "Nurse Extern - Telemetry",
+   "places": [
+    "Framingham, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "pay_per_hour": {
+    "low": 18.5,
+    "high": 18.5
+   },
+   "specialty": null,
+   "units": [
+    "Telemetry"
+   ],
+   "start": null,
+   "apply_by": null,
+   "who_can_apply": "Currently enrolled in an accredited RN program, after the first clinical rotation",
+   "class_years": [],
+   "runs": null,
+   "posted_on": "2026-11-04",
+   "url": "https://nursingjobs.now/jobs/tenet-healthcare/nurse-extern-telemetry?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Tenet Healthcare",
@@ -8188,6 +8303,26 @@
    "url": "https://nursingjobs.now/jobs/uofl-health/2027-summer-nurse-extern-program-louisville-ky?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
+   "hospital": "ScionHealth",
+   "title": "Nurse Extern",
+   "places": [
+    "Lander, WY"
+   ],
+   "states": [
+    "WY"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "who_can_apply": "Nursing students in good standing at a state-approved LPN program or an accredited ADN or BSN program, with fundamentals done",
+   "class_years": [],
+   "runs": null,
+   "posted_on": "2026-10-30",
+   "url": "https://nursingjobs.now/jobs/scionhealth/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
    "hospital": "Mercy Health (Ohio and Kentucky)",
    "title": "Clinical Nursing Student (LPN) - Med Surg Unit - Springfield Regional Medical Center - PRN",
    "places": [
@@ -8417,6 +8552,28 @@
    "apply_by": null,
    "posted_on": "2026-10-27",
    "url": "https://nursingjobs.now/jobs/tenet-healthcare/palm-beach-health-network-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Tenet Healthcare",
+   "title": "Good Samaritan Medical Center - Nurse Extern Opportunities",
+   "places": [
+    "West Palm Beach, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "who_can_apply": "Currently enrolled in an accredited RN program and in the senior year",
+   "class_years": [
+    "senior"
+   ],
+   "runs": null,
+   "posted_on": "2026-10-27",
+   "url": "https://nursingjobs.now/jobs/tenet-healthcare/good-samaritan-medical-center-nurse-extern-opportunities?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Tenet Healthcare",

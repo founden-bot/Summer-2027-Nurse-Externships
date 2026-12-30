@@ -11,6 +11,14 @@ Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [Omaha, NE](https://nursingjobs.now/nurse-externship-programs/in/omaha-ne?utm_source=github&utm_medium=nurse-externship-list).
 
+## When to apply in Nebraska
+
+[Nebraska deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=NE&utm_source=github&utm_medium=nurse-externship-list) · [Save Nebraska dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=NE&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[VA Omaha](https://nursingjobs.now/nurse-externship-deadlines?state=NE&utm_source=github&utm_medium=nurse-externship-list#va-nebraska-western-iowa-externship-2027-03-15)**, Omaha, NE. Apply by Mar 15, 2027. Starts summer 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Nebraska law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/nebraska.html).

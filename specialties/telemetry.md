@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs: Telemetry (2027)"
-description: "24 open nurse extern, nurse intern and student nurse jobs whose title names Telemetry, at Advocate Health, Universal Health Services, Trinity Health and others. Updated every day."
+description: "25 open nurse extern, nurse intern and student nurse jobs whose title names Telemetry, at Advocate Health, Universal Health Services, Trinity Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Telemetry (2027)
 
-**24 open at 15 employers in 12 states, newest first. Updated Dec 29, 2026.**
+**25 open at 16 employers in 13 states, newest first. Updated Dec 29, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
@@ -39,5 +39,6 @@ Where you could work next: **[New grad Telemetry nurse jobs and residencies](htt
 | Advocate Health | [Nurse Extern II - Cardiac Medical Telemetry - May 2027 Grads - Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-medical-telemetry-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | The MetroHealth System | [Nurse Intern- 9W Telemetry - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-9w-telemetry-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Nov 11 |
 | Advocate Health | [Nurse Extern II - Medical Telemetry Observation - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medical-telemetry-observation-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 9 |
+| Tenet Healthcare | [Nurse Extern - Telemetry](https://nursingjobs.now/jobs/tenet-healthcare/nurse-extern-telemetry?utm_source=github&utm_medium=nurse-externship-list) | Framingham, MA | $18.50/hr |  | Nov 4 |
 | UVA Health | [Nurse Extern-Med/Tele](https://nursingjobs.now/jobs/uva-health/nurse-extern-med-tele?utm_source=github&utm_medium=nurse-externship-list) | Culpeper, VA | $17.28/hr | **Jan 15** | Nov 2 |
 | Trinity Health | [Temporary CNA/Nurse Apprentice-Telemetry (Days)](https://nursingjobs.now/jobs/trinity-health/temporary-cna-nurse-apprentice-telemetry-days?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Aug 26 |

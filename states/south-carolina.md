@@ -11,6 +11,14 @@ Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](http
 
 **City by city, with the hospitals, units and pay side by side:** [Florence, SC](https://nursingjobs.now/nurse-externship-programs/in/florence-sc?utm_source=github&utm_medium=nurse-externship-list).
 
+## When to apply in South Carolina
+
+[South Carolina deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=SC&utm_source=github&utm_medium=nurse-externship-list) · [Save South Carolina dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=SC&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[AnMed](https://nursingjobs.now/nurse-externship-deadlines?state=SC&utm_source=github&utm_medium=nurse-externship-list#anmed-externship-by-2027-01-08)**, Anderson, SC. Apply by Jan 8, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)

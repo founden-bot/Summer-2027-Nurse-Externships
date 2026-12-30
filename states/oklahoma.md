@@ -9,6 +9,14 @@ description: "4 open nurse extern, nurse intern and student nurse jobs in Oklaho
 
 Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+## When to apply in Oklahoma
+
+[Oklahoma deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=OK&utm_source=github&utm_medium=nurse-externship-list) · [Save Oklahoma dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=OK&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[VA Oklahoma City](https://nursingjobs.now/nurse-externship-deadlines?state=OK&utm_source=github&utm_medium=nurse-externship-list#va-oklahoma-city-externship-2027-02-22)**, Oklahoma City. Apply by Feb 22, 2027. Starts June 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Oklahoma law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/oklahoma.html).

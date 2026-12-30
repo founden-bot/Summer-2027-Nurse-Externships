@@ -11,6 +11,17 @@ Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [New York City, NY](https://nursingjobs.now/nurse-externship-programs/in/new-york-city-ny?utm_source=github&utm_medium=nurse-externship-list).
 
+## When to apply in New York
+
+[New York deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=NY&utm_source=github&utm_medium=nurse-externship-list) · [Save New York dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=NY&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[United Health Services](https://nursingjobs.now/nurse-externship-deadlines?state=NY&utm_source=github&utm_medium=nurse-externship-list#united-health-services-new-york-externship-2027-01-15)**, Binghamton, NY. Apply by Jan 15, 2027. Starts late May 2027.
+- **[Guthrie](https://nursingjobs.now/nurse-externship-deadlines?state=NY&utm_source=github&utm_medium=nurse-externship-list#guthrie-externship-2027-01-17)**, Binghamton, NY. Apply by Jan 17, 2027. Starts May 24, 2027.
+- **[UPMC](https://nursingjobs.now/nurse-externship-deadlines?state=NY&utm_source=github&utm_medium=nurse-externship-list#upmc-externship-2026-08-15)**, Pennsylvania and western New York. Open now, apply by Mar 15, 2027. Starts May 17, 2027.
+- **[Northwell Health](https://nursingjobs.now/nurse-externship-deadlines?state=NY&utm_source=github&utm_medium=nurse-externship-list#northwell-health-externship-2027-01-03)**, New York area. Apply Jan 3, 2027 to Jan 8, 2027. Starts June 4, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what New York law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/new-york.html).

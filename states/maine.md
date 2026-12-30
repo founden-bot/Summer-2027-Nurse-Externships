@@ -9,6 +9,14 @@ description: "1 open nurse extern, nurse intern and student nurse jobs in Maine,
 
 Read from the hospitals' own job sites. [Maine on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/maine?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+## When to apply in Maine
+
+[Maine deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=ME&utm_source=github&utm_medium=nurse-externship-list) · [Save Maine dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=ME&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[Northern Light Health](https://nursingjobs.now/nurse-externship-deadlines?state=ME&utm_source=github&utm_medium=nurse-externship-list#northern-light-health-externship-by-2027-01-29)**, Bangor, ME. Apply by Jan 29, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Maine law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/maine.html).

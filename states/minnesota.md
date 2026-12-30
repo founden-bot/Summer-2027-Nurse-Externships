@@ -9,6 +9,15 @@ description: "8 open nurse extern, nurse intern and student nurse jobs in Minnes
 
 Read from the hospitals' own job sites. [Minnesota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/minnesota?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+## When to apply in Minnesota
+
+[Minnesota deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=MN&utm_source=github&utm_medium=nurse-externship-list) · [Save Minnesota dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=MN&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[Mayo Clinic Health System](https://nursingjobs.now/nurse-externship-deadlines?state=MN&utm_source=github&utm_medium=nurse-externship-list#mayo-clinic-minnesota-externship-2026-11-02)**, Austin, Cannon Falls and Mankato, MN. Open now, apply by Dec 31, 2026. Starts June 7, 2027.
+- **[Mayo Clinic Rochester](https://nursingjobs.now/nurse-externship-deadlines?state=MN&utm_source=github&utm_medium=nurse-externship-list#mayo-clinic-rochester-externship-2026-11-02)**, Rochester, MN. Open now, apply by Dec 31, 2026. Starts June 7, 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Minnesota law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/minnesota.html).

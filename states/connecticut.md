@@ -9,6 +9,15 @@ description: "7 open nurse extern, nurse intern and student nurse jobs in Connec
 
 Read from the hospitals' own job sites. [Connecticut on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/connecticut?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+## When to apply in Connecticut
+
+[Connecticut deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=CT&utm_source=github&utm_medium=nurse-externship-list) · [Save Connecticut dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=CT&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[Trinity Health](https://nursingjobs.now/nurse-externship-deadlines?state=CT&utm_source=github&utm_medium=nurse-externship-list#trinity-health-externship-by-2026-12-31)**, Connecticut. Apply by Dec 31, 2026.
+- **[Hartford HealthCare](https://nursingjobs.now/nurse-externship-deadlines?state=CT&utm_source=github&utm_medium=nurse-externship-list#hartford-healthcare-externship-by-2027-01-31)**, Hartford, CT. Apply by Jan 31, 2027. Starts Summer 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Connecticut law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/connecticut.html).

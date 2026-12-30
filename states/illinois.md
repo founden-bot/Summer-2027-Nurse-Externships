@@ -11,6 +11,17 @@ Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nu
 
 **City by city, with the hospitals, units and pay side by side:** [Chicago, IL](https://nursingjobs.now/nurse-externship-programs/in/chicago-il?utm_source=github&utm_medium=nurse-externship-list), [St. Louis, MO](https://nursingjobs.now/nurse-externship-programs/in/st-louis-mo?utm_source=github&utm_medium=nurse-externship-list).
 
+## When to apply in Illinois
+
+[Illinois deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list) · [Save Illinois dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=IL&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[Northwestern Medicine](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#northwestern-medicine-externship-2026-12-11)**, Chicago, IL. Open now, apply by Jan 15, 2027. Starts May 26, 2027.
+- **[Blessing Health](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#blessing-hospital-externship-2027-03-01)**, Quincy, IL. Apply by Mar 1, 2027. Starts June 7, 2027.
+- **[Lurie Children's Hospital](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#lurie-childrens-externship-2027-01-04)**, Chicago, IL. Apply Jan 4, 2027 to Jan 11, 2027 at 9 am CT. Starts May 17, 2027.
+- **[Advocate Health Care](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#advocate-health-illinois-externship-2027-01-11)**, Chicago area, IL. Applications open Jan 11, 2027, no deadline given. Starts June 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what Illinois law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/illinois.html).

@@ -9,6 +9,17 @@ description: "11 open nurse extern, nurse intern and student nurse jobs in India
 
 Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/indiana?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+## When to apply in Indiana
+
+[Indiana deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list) · [Save Indiana dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=IN&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[Franciscan Health](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list#franciscan-health-externship-by-2027-01-25)**, Indianapolis. Apply by Jan 25, 2027.
+- **[Eskenazi Health](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list#eskenazi-health-externship-2027-01-01)**, Indianapolis. Apply Jan 1, 2027 to Jan 31, 2027 at 11:59 pm ET. Starts 2027.
+- **[Deaconess](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list#deaconess-health-system-externship-2027-02-01)**, Evansville, IN. Apply Feb 1, 2027 to Apr 1, 2027. Starts mid-May 2027.
+- **[Deaconess](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list#deaconess-health-system-externship-2027-06-01)**, Evansville, IN. Apply Jun 1, 2027 to Jul 1, 2027. Starts early August 2027.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)

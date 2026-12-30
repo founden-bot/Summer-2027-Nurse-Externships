@@ -9,6 +9,15 @@ description: "5 open nurse extern, nurse intern and student nurse jobs in Califo
 
 Read from the hospitals' own job sites. [California on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/california?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+## When to apply in California
+
+[California deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=CA&utm_source=github&utm_medium=nurse-externship-list) · [Save California dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=CA&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[UC San Diego Health](https://nursingjobs.now/nurse-externship-deadlines?state=CA&utm_source=github&utm_medium=nurse-externship-list#uc-san-diego-health-externship-2027-01-04)**, San Diego, CA. Applications open Jan 4, 2027, no deadline given. Starts summer 2027.
+- **[UC San Diego Health](https://nursingjobs.now/nurse-externship-deadlines?state=CA&utm_source=github&utm_medium=nurse-externship-list#uc-san-diego-health-externship-2027-02-12)**, San Diego, CA. Applications open Feb 12, 2027, no deadline given.
+
+## Jobs
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 29, 2026.
 
 Before you sign: [what California law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/california.html).
