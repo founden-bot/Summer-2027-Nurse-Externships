@@ -1,20 +1,21 @@
 ---
 title: "WVU Medicine: nurse extern, nurse intern and student nurse jobs (2027)"
-description: "6 open nurse extern, nurse intern and student nurse jobs at WVU Medicine. Updated every day."
+description: "7 open nurse extern, nurse intern and student nurse jobs at WVU Medicine. Updated every day."
 ---
 
 # WVU Medicine: nurse extern, nurse intern and student nurse jobs (2027)
 
-**6 open, newest first. Updated Dec 30, 2026.**
+**7 open, newest first. Updated Dec 31, 2026.**
 
 Read from its own job site. [WVU Medicine on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/wvu-medicine?utm_source=github&utm_medium=nurse-externship-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| WVU Medicine | [Nurse Extern - Open Heart Recovery](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-open-heart-recovery?utm_source=github&utm_medium=nurse-externship-list) | Thomas Memorial Hospital (TMH) |  |  | Dec 30 |
 | WVU Medicine | [Nurse Extern-Summer 2027](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Camden Clark Medical Center (CCMC) and 2 more places |  |  | Dec 22 |
 | WVU Medicine | [UHC-Nurse Externship Summer of 2027](https://nursingjobs.now/jobs/wvu-medicine/uhc-nurse-externship-summer-of-2027?utm_source=github&utm_medium=nurse-externship-list) | United Hospital Center (UHC) |  |  | Dec 21 |
 | WVU Medicine | [Nurse Externship- Wheeling Hospital- June 2027 to June 2028](https://nursingjobs.now/jobs/wvu-medicine/nurse-externship-wheeling-hospital-june-2027-to-june-2028?utm_source=github&utm_medium=nurse-externship-list) | Wheeling Hospital (WHH) |  |  | Dec 15 |

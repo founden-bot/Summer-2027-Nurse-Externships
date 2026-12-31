@@ -1,11 +1,11 @@
 ---
 title: "Nurse Externship Application Dates for Summer 2027"
-description: "When Deaconess, Mayo Clinic Health System, Presbyterian Healthcare Services and others take applications: 49 windows with first day, last day and start date."
+description: "When Deaconess, Mayo Clinic Health System, Presbyterian Healthcare Services and others take applications: 48 windows with first day, last day and start date."
 ---
 
 # Nurse Externship Application Dates for Summer 2027
 
-**49 application windows at 45 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 30, 2026.**
+**48 application windows at 44 hospitals and health systems, the first and last day to apply. Read on their own program pages and postings, last checked Dec 31, 2026.**
 
 Check the hospital’s page before applying. Some programs close early once they have enough applicants.
 
@@ -21,7 +21,6 @@ Dates that hospitals publish later come into your calendar by themselves if you 
 
 ## Open now
 
-- **[Nemours Children's Health](https://nursingjobs.now/nurse-residency-programs/nemours?utm_source=github&utm_medium=nurse-externship-list)**, Wilmington, DE: Apply by Dec 30, 2026. 5 open jobs close on this day.
 - **[Mayo Clinic Health System](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list)**, Austin, Cannon Falls and Mankato, MN: Open now, apply by Dec 31, 2026. Starts June 7, 2027. For students who graduate between December 2027 and June 2028. Ten weeks, to August 13. Pays $23.30 an hour. Offers go out from the start of February.
 - **[Mayo Clinic Health System](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list)**, La Crosse and Eau Claire, WI: Open now, apply by Dec 31, 2026. Starts June 2, 2027. For ADN and BSN students who graduate between December 2027 and June 2028. Eleven weeks, into August. Pays $22.05 an hour. Offers go out from the start of February.
 - **[Mayo Clinic Rochester](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list)**, Rochester, MN: Open now, apply by Dec 31, 2026. Starts June 7, 2027. Summer III. BSN students need their junior year done by June 7. Ten weeks, to August 13. Pays $23.30 an hour. Offers go out from the start of February.

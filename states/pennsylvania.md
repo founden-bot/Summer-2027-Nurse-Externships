@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Pennsylvania (2027)"
-description: "34 open nurse extern, nurse intern and student nurse jobs in Pennsylvania, at UPMC, WellSpan Health, Geisinger and others. Updated every day."
+description: "40 open nurse extern, nurse intern and student nurse jobs in Pennsylvania, at Penn State Health, UPMC, WellSpan Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Pennsylvania (2027)
 
-**34 open at 9 employers, newest first. Updated Dec 30, 2026.**
+**40 open at 9 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -19,7 +19,7 @@ Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https:
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what Pennsylvania law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/pennsylvania.html).
 
@@ -27,16 +27,22 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Penn State Health | [Nurse Externship - MEDICAL IMC 1](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-medical-imc-1?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
+| Penn State Health | [Nurse Externship - Inpatient Nursing Womens Health 1](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-inpatient-nursing-womens-health-1?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
+| Penn State Health | [Nurse Externship - Inpatient Nursing MED/SURG 1](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-inpatient-nursing-med-surg-1?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
+| Penn State Health | [Nurse Externship - IP Nurs Med/Surg 2](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-ip-nurs-med-surg-2?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
+| Penn State Health | [Nurse Externship - IP Nurs - MICU 1](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-ip-nurs-micu-1?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
+| Penn State Health | [Nurse Externship - Emergency Services](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-emergency-services?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
 | Penn State Health | [Nurse Externship - Adult Intensive Care Unit](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-adult-intensive-care-unit?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 29 |
 | Penn State Health | [Nurse Externship - Adult ICU](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-adult-icu?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 29 |
 | Jefferson Health | [Nurse Extern (Part Time, Days) Northeast-Jefferson](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-part-time-days-northeast-jefferson?utm_source=github&utm_medium=nurse-externship-list) | Northeast Philadelphia, PA |  |  | Dec 29 |
+| UPMC | [Casual Patient Care Technician/Nursing Student - Ortho Trauma (UPMC Presbyterian/9N)](https://nursingjobs.now/jobs/upmc/casual-patient-care-technician-nursing-student-ortho-trauma-upmc-presbyterian-9n?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA | $20.80 to $31.94/hr |  | Dec 28 |
 | Penn State Health | [Nurse Externship Surgical Telemetry - Med/Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-surgical-telemetry-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 28 |
 | Penn State Health | [Nurse Externship Neuro/Trauma - Med Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-neuro-trauma-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 28 |
 | Jefferson Health | [Nurse Extern - Telemetry - FT - Day - Jefferson Einstein Philly](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-telemetry-ft-day-jefferson-einstein-philly?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA |  |  | Dec 17 |
 | Guthrie | [Student Nurse Care Partner - 6SW - Per Diem](https://nursingjobs.now/jobs/guthrie/student-nurse-care-partner-6sw-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Sayre, PA |  |  | Dec 16 |
 | Jefferson Health | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA; Camden County, NJ; Montgomery County, PA; Northeast Philadelphia, PA; Bucks County, PA |  |  | Dec 15 |
 | WellSpan Health | [Nurse Extern - Summer 2027 - York Hospital](https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-york-hospital?utm_source=github&utm_medium=nurse-externship-list) | York, PA |  |  | Dec 11 |
-| UPMC | [Casual Patient Care Technician/Nursing Student - Neurosurgery (UPMC Presbyterian/6D)](https://nursingjobs.now/jobs/upmc/casual-patient-care-technician-nursing-student-neurosurgery-upmc-presbyterian-6d?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA | $20.40 to $31.69/hr |  | Dec 10 |
 | WellSpan Health | [Summer 2027 Nurse Extern - Adult Psychiatric Inpatient](https://nursingjobs.now/jobs/wellspan-health/summer-2027-nurse-extern-adult-psychiatric-inpatient?utm_source=github&utm_medium=nurse-externship-list) | York, PA |  |  | Dec 9 |
 | UPMC | [Patient Care Technician, Nursing Student - T14 Surgical Trauma/Oncology](https://nursingjobs.now/jobs/upmc/patient-care-technician-nursing-student-t14-surgical-trauma-oncology?utm_source=github&utm_medium=nurse-externship-list) | Altoona, PA | $19.99 to $29.59/hr |  | Dec 9 |
 | St. Luke's University Health Network | [Patient Care (All Areas) or LPN – St. Luke’s School of Nursing Students](https://nursingjobs.now/jobs/st-lukes-university-health-network/patient-care-all-areas-or-lpn-st-luke-s-school-of-nursing-students?utm_source=github&utm_medium=nurse-externship-list) | Bethlehem, PA - 801 Ostrum St; Coaldale, PA - 360 W Ruddle St; Quakertown, PA - 3000 John Fries Highway; Orwigsburg, PA - 100 Paramount Blvd; Easton, PA - 250 S 21st St; Lehighton, PA - 211 N. 12th St; Allentown, PA - 421 Chew St; Lehighton, PA - 500 St. Luke's Drive; Stroudsburg, PA - 100 St. Lukes Lane; Easton, PA - 1872 St Lukes Blvd; Allentown, PA - 1736 Hamilton St; Phillipsburg, NJ - 185 Roseberry St; Quakertown, PA - 1021 Park Ave; Sellersville, PA - 807 Lawn Avenue; Allentown, PA - 521 Cetronia Rd |  |  | Dec 1 |

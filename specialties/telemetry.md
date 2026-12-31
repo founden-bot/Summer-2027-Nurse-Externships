@@ -1,22 +1,23 @@
 ---
 title: "Nurse externships and student nurse jobs: Telemetry (2027)"
-description: "24 open nurse extern, nurse intern and student nurse jobs whose title names Telemetry, at Advocate Health, Universal Health Services, Trinity Health and others. Updated every day."
+description: "25 open nurse extern, nurse intern and student nurse jobs whose title names Telemetry, at Advocate Health, Universal Health Services, Trinity Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Telemetry (2027)
 
-**24 open at 15 employers in 12 states, newest first. Updated Dec 30, 2026.**
+**25 open at 16 employers in 13 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
 Where you could work next: **[New grad Telemetry nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/telemetry?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 30 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| CHS (Community Health Systems) | [Nurse Intern Telemetry](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-telemetry?utm_source=github&utm_medium=nurse-externship-list) | Bullhead City, AZ |  |  | Dec 30 |
 | Penn State Health | [Nurse Externship Surgical Telemetry - Med/Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-surgical-telemetry-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 28 |
 | Denver Health | [Nursing Extern 1 (NE1) - Acute Care - Med/Surg/Tele](https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-acute-care-med-surg-tele?utm_source=github&utm_medium=nurse-externship-list) | Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204 | $26/hr |  | Dec 24 |
 | Piedmont Healthcare | [Nurse Extern, Cardiac/Tele, PRN](https://nursingjobs.now/jobs/piedmont-healthcare/nurse-extern-cardiac-tele-prn?utm_source=github&utm_medium=nurse-externship-list) | Athens, GA |  |  | Dec 17 |

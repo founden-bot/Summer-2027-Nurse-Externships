@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Texas (2027)"
-description: "10 open nurse extern, nurse intern and student nurse jobs in Texas, at Creative Solutions in Healthcare, Universal Health Services, Ardent Health and others. Updated every day."
+description: "11 open nurse extern, nurse intern and student nurse jobs in Texas, at Creative Solutions in Healthcare, Universal Health Services, Ardent Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Texas (2027)
 
-**10 open at 8 employers, newest first. Updated Dec 30, 2026.**
+**11 open at 9 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/texas?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -21,12 +21,13 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Texas Health Resources | [Nurse Extern, PT, Days, Float Pool](https://nursingjobs.now/jobs/texas-health-resources/nurse-extern-pt-days-float-pool?utm_source=github&utm_medium=nurse-externship-list) | Denton |  |  | Dec 30 |
 | Scottish Rite for Children | [2027 Summer Nurse Extern Program](https://nursingjobs.now/jobs/scottish-rite-for-children/2027-summer-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | Dallas, TX |  | **Feb 10** | Dec 23 |
 | Creative Solutions in Healthcare | [Student Nurse Aide](https://nursingjobs.now/jobs/creative-solutions-in-healthcare/student-nurse-aide?utm_source=github&utm_medium=nurse-externship-list) | Yorktown, TX and 15 more places |  |  | Dec 21 |
 | Creative Solutions in Healthcare | [Student Nurse Aide $1000 Sign on Bonus](https://nursingjobs.now/jobs/creative-solutions-in-healthcare/student-nurse-aide-1000-sign-on-bonus?utm_source=github&utm_medium=nurse-externship-list) | McLean, TX |  |  | Dec 9 |

@@ -1,24 +1,27 @@
 ---
 title: "Nurse externships and student nurse jobs in West Virginia (2027)"
-description: "17 open nurse extern, nurse intern and student nurse jobs in West Virginia, at Marshall Health Network, WVU Medicine, LifePoint Health. Updated every day."
+description: "20 open nurse extern, nurse intern and student nurse jobs in West Virginia, at Marshall Health Network, WVU Medicine, Fresenius Medical Care and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in West Virginia (2027)
 
-**17 open at 3 employers, newest first. Updated Dec 30, 2026.**
+**20 open at 4 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/west-virginia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Marshall Health Network | [Nurse Extern - Mother Baby Unit](https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-mother-baby-unit?utm_source=github&utm_medium=nurse-externship-list) | Huntington, WV |  |  | Dec 31 |
+| WVU Medicine | [Nurse Extern - Open Heart Recovery](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-open-heart-recovery?utm_source=github&utm_medium=nurse-externship-list) | Thomas Memorial Hospital (TMH) |  |  | Dec 30 |
+| Fresenius Medical Care | [Student Nurse Clinical Placement - Fairmont, WV](https://nursingjobs.now/jobs/fresenius-medical-care/student-nurse-clinical-placement-fairmont-wv?utm_source=github&utm_medium=nurse-externship-list) | Fairmont, WV |  |  | Dec 30 |
+| Fresenius Medical Care | [Student Nurse Clinical Placement - Bruceton Mills, WV](https://nursingjobs.now/jobs/fresenius-medical-care/student-nurse-clinical-placement-bruceton-mills-wv?utm_source=github&utm_medium=nurse-externship-list) | Bruceton Mills, WV |  |  | Dec 30 |
 | LifePoint Health | [Nurse Extern (RN)](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern-rn?utm_source=github&utm_medium=nurse-externship-list) | Beckley, WV |  |  | Dec 28 |
 | WVU Medicine | [Nurse Extern-Summer 2027](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Camden Clark Medical Center (CCMC) and 2 more places |  |  | Dec 22 |
 | WVU Medicine | [UHC-Nurse Externship Summer of 2027](https://nursingjobs.now/jobs/wvu-medicine/uhc-nurse-externship-summer-of-2027?utm_source=github&utm_medium=nurse-externship-list) | United Hospital Center (UHC) |  |  | Dec 21 |
-| Marshall Health Network | [RN Nurse Extern-South 1](https://nursingjobs.now/jobs/marshall-health-network/rn-nurse-extern-south-1?utm_source=github&utm_medium=nurse-externship-list) | Point Pleasant, WV |  |  | Dec 17 |
 | Marshall Health Network | [Nurse Intern - Telemetry I (Part Time) - 6162](https://nursingjobs.now/jobs/marshall-health-network/nurse-intern-telemetry-i-part-time-6162?utm_source=github&utm_medium=nurse-externship-list) | Huntington, WV |  |  | Dec 17 |
 | Marshall Health Network | [Nurse Intern - IMCU (Part Time) - 6027](https://nursingjobs.now/jobs/marshall-health-network/nurse-intern-imcu-part-time-6027?utm_source=github&utm_medium=nurse-externship-list) | Huntington, WV |  |  | Dec 17 |
 | Marshall Health Network | [Nurse Intern - Cardiac Stepdown (Part Time) - 6028](https://nursingjobs.now/jobs/marshall-health-network/nurse-intern-cardiac-stepdown-part-time-6028?utm_source=github&utm_medium=nurse-externship-list) | Huntington, WV |  |  | Dec 17 |

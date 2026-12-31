@@ -5,11 +5,11 @@ description: "8 open nurse extern, nurse intern and student nurse jobs in Chicag
 
 # Nurse externships and student nurse jobs in Chicago, IL (2027)
 
-**8 open at 5 employers, newest first. Updated Dec 30, 2026.**
+**8 open at 5 employers, newest first. Updated Dec 31, 2026.**
 
 **[Nurse externships and student nurse jobs in the Chicago, IL area](https://nursingjobs.now/nurse-externship-programs/in/chicago-il?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 8 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Illinois](../states/illinois.md) · [Other cities](../README.md#by-city)
 

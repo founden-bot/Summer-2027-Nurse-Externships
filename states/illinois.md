@@ -5,7 +5,7 @@ description: "29 open nurse extern, nurse intern and student nurse jobs in Illin
 
 # Nurse externships and student nurse jobs in Illinois (2027)
 
-**29 open at 17 employers, newest first. Updated Dec 30, 2026.**
+**29 open at 17 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -22,7 +22,7 @@ Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what Illinois law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/illinois.html).
 
@@ -30,12 +30,11 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Ascension | [Student Registered Nurse Intern](https://nursingjobs.now/jobs/ascension/student-registered-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Hoffman Estates, IL | $18.73 to $22.35/hr |  | Dec 28 |
 | SSM Health | [Nurse Extern - Cardiac Stepdown Unit](https://nursingjobs.now/jobs/ssm-health/nurse-extern-cardiac-stepdown-unit?utm_source=github&utm_medium=nurse-externship-list) | Mount Vernon, IL | $18/hr |  | Dec 23 |
 | Blessing Hospital | [Certified Nursing Assistant (CNA)/ Student Nursing Assistant (SNA)](https://nursingjobs.now/jobs/blessing-hospital/certified-nursing-assistant-cna-student-nursing-assistant-sna?utm_source=github&utm_medium=nurse-externship-list) | Quincy, IL | $18.16 to $24.52/hr |  | Dec 23 |
 | Silver Cross Hospital | [Student Nurse Assistant](https://nursingjobs.now/jobs/silver-cross-hospital/student-nurse-assistant?utm_source=github&utm_medium=nurse-externship-list) | New Lenox, Illinois | $20/hr |  | Dec 21 |
 | Encompass Health | [Nurse Extern](https://nursingjobs.now/jobs/encompass-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Town and Country, MO and 7 more places |  |  | Dec 21 |
-| Deaconess Health System | [LPN Opportunity for RN Students / PRN](https://nursingjobs.now/jobs/deaconess-health-system/lpn-opportunity-for-rn-students-prn?utm_source=github&utm_medium=nurse-externship-list) | Anna, IL and 1 more place | $23 to $34.50/hr |  | Dec 17 |
+| Deaconess Health System | [LPN Opportunity for RN Students / PRN](https://nursingjobs.now/jobs/deaconess-health-system/lpn-opportunity-for-rn-students-prn?utm_source=github&utm_medium=nurse-externship-list) | Anna, IL | $23 to $34.50/hr |  | Dec 17 |
 | Mercyhealth | [Student Nurse Intern, Med-Surg - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | Mercyhealth Freeport Hospital - Freeport, IL | $17.34/hr |  | Dec 14 |
 | Mercyhealth | [Student Nurse Intern, Emergency Department - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-emergency-department-prn?utm_source=github&utm_medium=nurse-externship-list) | Mercyhealth Freeport Hospital - Freeport, IL | $17.34/hr |  | Dec 14 |
 | Hospital Sisters Health System | [RN Residency and Nurse Extern II - Winter 2026 grads](https://nursingjobs.now/jobs/hospital-sisters-health-system/rn-residency-and-nurse-extern-ii-winter-2026-grads?utm_source=github&utm_medium=nurse-externship-list) | Shelbyville, IL and 8 more places | $30.50 to $55.50/hr |  | Dec 14 |
@@ -47,6 +46,7 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 | Mercyhealth | [Student Nurse Intern, Telemetry - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-telemetry-prn?utm_source=github&utm_medium=nurse-externship-list) | Mercyhealth Freeport Hospital - Freeport, IL | $17.34/hr |  | Dec 9 |
 | Shirley Ryan AbilityLab | [Nursing Student/PCT - Nursing Flex Staff, Registry](https://nursingjobs.now/jobs/shirley-ryan-abilitylab/nursing-student-pct-nursing-flex-staff-registry?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $25/hr |  | Dec 8 |
 | Mercyhealth | [Student Nurse Intern, ICU - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-icu-prn?utm_source=github&utm_medium=nurse-externship-list) | Mercyhealth Freeport Hospital - Freeport, IL | $17.34/hr |  | Dec 7 |
+| Ascension | [Student Registered Nurse Intern](https://nursingjobs.now/jobs/ascension/student-registered-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Hoffman Estates, IL | $18.73 to $22.35/hr |  | Dec 4 |
 | Ascension | [Student RN Intern Medical Surgical](https://nursingjobs.now/jobs/ascension/student-rn-intern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Hoffman Estates, IL | $18.73 to $22.35/hr |  | Dec 4 |
 | UChicago Medicine | [Specialty Nurse Intern, Registry , Adult Emergency Department](https://nursingjobs.now/jobs/uchicago-medicine/specialty-nurse-intern-registry-adult-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $20/hr |  | Dec 1 |
 | SSM Health | [Nurse Extern - Telemetry](https://nursingjobs.now/jobs/ssm-health/nurse-extern-telemetry?utm_source=github&utm_medium=nurse-externship-list) | Centralia, IL | $18/hr |  | Nov 30 |

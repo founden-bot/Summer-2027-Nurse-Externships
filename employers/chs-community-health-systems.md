@@ -1,20 +1,21 @@
 ---
 title: "CHS (Community Health Systems): nurse extern, nurse intern and student nurse jobs (2027)"
-description: "7 open nurse extern, nurse intern and student nurse jobs at CHS (Community Health Systems). Updated every day."
+description: "8 open nurse extern, nurse intern and student nurse jobs at CHS (Community Health Systems). Updated every day."
 ---
 
 # CHS (Community Health Systems): nurse extern, nurse intern and student nurse jobs (2027)
 
-**7 open, newest first. Updated Dec 30, 2026.**
+**8 open, newest first. Updated Dec 31, 2026.**
 
-Read from its own job site. [CHS (Community Health Systems) on NursingJobs.Now](https://nursingjobs.now/employers/chs-community-health-systems?utm_source=github&utm_medium=nurse-externship-list).
+Read from its own job site. [CHS (Community Health Systems) on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/chs-community-health-systems?utm_source=github&utm_medium=nurse-externship-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| CHS (Community Health Systems) | [Nurse Intern Telemetry](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-telemetry?utm_source=github&utm_medium=nurse-externship-list) | Bullhead City, AZ |  |  | Dec 30 |
 | CHS (Community Health Systems) | [Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL and 1 more place |  |  | Dec 23 |
 | CHS (Community Health Systems) | [Student Nurse Intern PRN House Rotation](https://nursingjobs.now/jobs/chs-community-health-systems/student-nurse-intern-prn-house-rotation?utm_source=github&utm_medium=nurse-externship-list) | Fort Wayne, IN |  |  | Dec 21 |
 | CHS (Community Health Systems) | [PT Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/pt-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Foley, AL |  |  | Dec 18 |

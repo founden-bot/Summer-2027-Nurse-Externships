@@ -1,15 +1,15 @@
 ---
 title: "Nurse externships and student nurse jobs in Green Township, OH (2027)"
-description: "4 open nurse extern, nurse intern and student nurse jobs in Green Township, Ohio, at Mercy Health (Ohio and Kentucky). Updated every day."
+description: "3 open nurse extern, nurse intern and student nurse jobs in Green Township, Ohio, at Mercy Health (Ohio and Kentucky). Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Green Township, OH (2027)
 
-**4 open at 1 employer, newest first. Updated Dec 30, 2026.**
+**3 open at 1 employer, newest first. Updated Dec 31, 2026.**
 
 **[Nurse externships and student nurse jobs in the Cincinnati, OH area](https://nursingjobs.now/nurse-externship-programs/in/cincinnati-oh?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Ohio](../states/ohio.md) · [Other cities](../README.md#by-city)
 
@@ -18,4 +18,3 @@ description: "4 open nurse extern, nurse intern and student nurse jobs in Green 
 | Mercy Health (Ohio and Kentucky) | [Patient Care Assistant (PCA) - Clinical Nursing Student - Progressive Care Unit (PCU) - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-pca-clinical-nursing-student-progressive-care-unit-pcu-west?utm_source=github&utm_medium=nurse-externship-list) | GreenTwp, OH and 1 more place |  |  | Dec 28 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Assistant - Clinical Nursing Student - Progressive Care Unit (PCU) - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-clinical-nursing-student-progressive-care-unit-pcu-west-hospital?utm_source=github&utm_medium=nurse-externship-list) | GreenTwp, OH |  |  | Dec 11 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Patient Care Assistant - Progressive Care Unit (PCU) - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-patient-care-assistant-progressive-care-unit-pcu-west-hospital?utm_source=github&utm_medium=nurse-externship-list) | GreenTwp, OH |  |  | Dec 11 |
-| Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Med Surg Unit - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-med-surg-unit-west-hospital?utm_source=github&utm_medium=nurse-externship-list) | GreenTwp, OH |  |  | Oct 15 |

@@ -5,7 +5,7 @@ description: "69 open nurse externships and student nurse jobs that take nursing
 
 # Nurse externships and student nurse jobs for seniors (2027)
 
-**69 open at 21 employers. Updated Dec 30, 2026.**
+**69 open at 21 employers. Updated Dec 31, 2026.**
 
 Your class year now, in the 2026-27 school year. Hospitals say it in many ways ("completed two clinical semesters", "graduating in May 2028"), so we read each posting whole and put it under the years it leaves open. Read the posting before you count on it.
 

@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Nebraska (2027)"
-description: "14 open nurse extern, nurse intern and student nurse jobs in Nebraska, at CommonSpirit Health, Bryan Health, Nebraska Medicine and others. Updated every day."
+description: "13 open nurse extern, nurse intern and student nurse jobs in Nebraska, at CommonSpirit Health, Bryan Health, Nebraska Medicine and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Nebraska (2027)
 
-**14 open at 6 employers, newest first. Updated Dec 30, 2026.**
+**13 open at 6 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/nebraska?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -19,7 +19,7 @@ Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what Nebraska law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/nebraska.html).
 
@@ -35,7 +35,6 @@ Before you sign: [what Nebraska law lets an employer ask back from a nurse who l
 | Lexington Regional Health Center | [Full-time Surgery Nursing Externship](https://nursingjobs.now/jobs/lexington-regional-health-center/full-time-surgery-nursing-externship?utm_source=github&utm_medium=nurse-externship-list) | Lexington, NE |  |  | Nov 25 |
 | Great Plains Health | [Intern - Student Nurses](https://nursingjobs.now/jobs/great-plains-health/intern-student-nurses?utm_source=github&utm_medium=nurse-externship-list) | North Platte, NE |  |  | Nov 2 |
 | CommonSpirit Health | [Student Nurse Technician Campus Float](https://nursingjobs.now/jobs/commonspirit-health/student-nurse-technician-campus-float?utm_source=github&utm_medium=nurse-externship-list) | Omaha, NE | $15.67 to $22.14/hr |  | Nov 2 |
-| Bryan Health | [Summer Nurse Externship](https://nursingjobs.now/jobs/bryan-health/summer-nurse-externship?utm_source=github&utm_medium=nurse-externship-list) | Kearney, NE |  |  | Oct 30 |
 | Bryan Health | [GIRMC Summer Nurse Extern](https://nursingjobs.now/jobs/bryan-health/girmc-summer-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Grand Island, NE |  |  | Oct 28 |
 | Banner Health | [Nursing Extern](https://nursingjobs.now/jobs/banner-health/nursing-extern?utm_source=github&utm_medium=nurse-externship-list) | Ogallala Community Hosp (2601 N Spruce St) |  |  | Oct 23 |
 | Nebraska Medicine | [Student Nurse Technician (SNT) - Orthopedic Medical Surgical (Nights)](https://nursingjobs.now/jobs/nebraska-medicine/student-nurse-technician-snt-orthopedic-medical-surgical-nights?utm_source=github&utm_medium=nurse-externship-list) | Omaha, NE |  |  | Oct 16 |

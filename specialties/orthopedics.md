@@ -1,22 +1,23 @@
 ---
 title: "Nurse externships and student nurse jobs: Ortho (2027)"
-description: "19 open nurse extern, nurse intern and student nurse jobs whose title names Ortho, at Advocate Health, MUSC Health, Universal Health Services and others. Updated every day."
+description: "20 open nurse extern, nurse intern and student nurse jobs whose title names Ortho, at Advocate Health, MUSC Health, Universal Health Services and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Ortho (2027)
 
-**19 open at 10 employers in 9 states, newest first. Updated Dec 30, 2026.**
+**20 open at 11 employers in 10 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Ortho nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/orthopedics?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 27 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Ortho nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/orthopedics?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 26 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| UPMC | [Casual Patient Care Technician/Nursing Student - Ortho Trauma (UPMC Presbyterian/9N)](https://nursingjobs.now/jobs/upmc/casual-patient-care-technician-nursing-student-ortho-trauma-upmc-presbyterian-9n?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA | $20.80 to $31.94/hr |  | Dec 28 |
 | Erlanger Health | [Nurse Tech 1 NW6 Ortho/Trauma Neurosurgical PRN Nights Nursing Student in the last year of Nursing School](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-nw6-ortho-trauma-neurosurgical-prn-nights-nursing-student-in-the-last-year?utm_source=github&utm_medium=nurse-externship-list) | Erlanger Baroness Hospital Chattanooga, TN |  |  | Dec 23 |
 | MUSC Health | [Nurse Scholar (Nurse Extern) - 10E Orthopedics](https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-10e-orthopedics?utm_source=github&utm_medium=nurse-externship-list) | UNIVERSITY HOSPITAL |  |  | Dec 18 |
 | CHS (Community Health Systems) | [Nurse Intern Ortho](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-ortho?utm_source=github&utm_medium=nurse-externship-list) | Gadsden, AL |  |  | Dec 18 |

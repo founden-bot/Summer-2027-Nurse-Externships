@@ -5,18 +5,20 @@ description: "54 open nurse extern, nurse intern and student nurse jobs whose ti
 
 # Nurse externships and student nurse jobs: Med-Surg (2027)
 
-**54 open at 23 employers in 20 states, newest first. Updated Dec 30, 2026.**
+**54 open at 22 employers in 19 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Med-Surg nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/med-surg?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 68 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Med-Surg nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/med-surg?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 66 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Penn State Health | [Nurse Externship - Inpatient Nursing MED/SURG 1](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-inpatient-nursing-med-surg-1?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
+| Penn State Health | [Nurse Externship - IP Nurs Med/Surg 2](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-ip-nurs-med-surg-2?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
 | Penn State Health | [Nurse Externship Surgical Telemetry - Med/Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-surgical-telemetry-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 28 |
 | Penn State Health | [Nurse Externship Neuro/Trauma - Med Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-neuro-trauma-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 28 |
 | Denver Health | [Nursing Extern 1 (NE1) - Acute Care - Med/Surg/Tele](https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-acute-care-med-surg-tele?utm_source=github&utm_medium=nurse-externship-list) | Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204 | $26/hr |  | Dec 24 |
@@ -36,7 +38,6 @@ Where you could work next: **[New grad Med-Surg nurse jobs and residencies](http
 | WVU Medicine | [SRMC MedSurg Nurse Extern](https://nursingjobs.now/jobs/wvu-medicine/srmc-medsurg-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Summersville Regional Medical Center (SRMC) |  |  | Dec 2 |
 | Universal Health Services | [Student Nurse Med-Surg 2RS Per Diem Days MMH](https://nursingjobs.now/jobs/universal-health-services/student-nurse-med-surg-2rs-per-diem-days-mmh?utm_source=github&utm_medium=nurse-externship-list) | BRADENTON, FL |  |  | Dec 1 |
 | Mercy | [Medical-Surgical Nursing Student Practicum (Earn As You Learn) Spring 2027 – Mercy St. Louis](https://nursingjobs.now/jobs/mercy/medical-surgical-nursing-student-practicum-earn-as-you-learn-spring-2027-mercy-st-louis?utm_source=github&utm_medium=nurse-externship-list) | Mercy Hospital St Louis |  |  | Nov 30 |
-| Baptist Health (Arkansas) | [PCT RN Student - MedSurg Resource Team](https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student-medsurg-resource-team?utm_source=github&utm_medium=nurse-externship-list) | Conway, AR |  |  | Nov 24 |
 | Advocate Health | [Nurse Extern II - Stroke/ACE MedSurg - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-stroke-ace-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - Ortho MedSurg - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-ortho-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - Oncology MedSurg - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-oncology-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |
@@ -63,7 +64,6 @@ Where you could work next: **[New grad Med-Surg nurse jobs and residencies](http
 | Novant Health | [Student Nurse Apprentice- Medical Surgical](https://nursingjobs.now/jobs/novant-health/student-nurse-apprentice-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Hilton Head, SC |  |  | Oct 27 |
 | Nebraska Medicine | [Student Nurse Technician (SNT) - Orthopedic Medical Surgical (Nights)](https://nursingjobs.now/jobs/nebraska-medicine/student-nurse-technician-snt-orthopedic-medical-surgical-nights?utm_source=github&utm_medium=nurse-externship-list) | Omaha, NE |  |  | Oct 16 |
 | Nebraska Medicine | [Student Nurse Technician (SNT) - Orthopedic Medical Surgical](https://nursingjobs.now/jobs/nebraska-medicine/student-nurse-technician-snt-orthopedic-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Omaha, NE |  |  | Oct 16 |
-| Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Med Surg Unit - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-med-surg-unit-west-hospital?utm_source=github&utm_medium=nurse-externship-list) | GreenTwp, OH |  |  | Oct 15 |
 | Advocate Health | [ICU and Med Surg 2 - Nurse Extern II](https://nursingjobs.now/jobs/advocate-health/icu-and-med-surg-2-nurse-extern-ii?utm_source=github&utm_medium=nurse-externship-list) | Two Rivers, WI | $21.85 to $32.80/hr |  | Oct 13 |
 | MUSC Health | [RN Extern Med/Surg - MUSC Black River PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-med-surg-musc-black-river-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Oct 12 |
 | McLeod Health | [Nurse Extern Coast - Medical Surgical - PRN, 7pm-7am, Weekends Only (Saturday/Sunday)](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-coast-medical-surgical-prn-7pm-7am-weekends-only-saturday-sunday?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Oct 6 |

@@ -5,7 +5,7 @@ description: "31 open nurse extern, nurse intern and student nurse jobs in Flori
 
 # Nurse externships and student nurse jobs in Florida (2027)
 
-**31 open at 13 employers, newest first. Updated Dec 30, 2026.**
+**31 open at 13 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -19,12 +19,13 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mount Sinai Medical Center (Miami Beach) | [Registered Nurse Intern Acute Care](https://nursingjobs.now/jobs/mount-sinai-medical-center-miami/registered-nurse-intern-acute-care?utm_source=github&utm_medium=nurse-externship-list) | Miami Beach, FL |  |  | Dec 30 |
 | Baptist Health South Florida | [Nurse Intern, Observation, Per Diem, 07A-7:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-observation-per-diem-07a-7-30p?utm_source=github&utm_medium=nurse-externship-list) | Miami, FL | $23.50/hr |  | Dec 24 |
 | Baptist Health South Florida | [Nurse Intern, Emergency Department, PT, 7P-4:30A](https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-emergency-department-pt-7p-4-30a?utm_source=github&utm_medium=nurse-externship-list) | Miami, FL | $23.50/hr |  | Dec 24 |
 | CHS (Community Health Systems) | [Nurse Intern Neuro Med/Surg Nights](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-nights?utm_source=github&utm_medium=nurse-externship-list) | Naples, FL |  |  | Dec 18 |
@@ -42,7 +43,6 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | UF Health | [Nurse Intern II / ED / PRN](https://nursingjobs.now/jobs/uf-health/nurse-intern-ii-ed-prn?utm_source=github&utm_medium=nurse-externship-list) | Jacksonville, FL |  |  | Nov 25 |
 | Universal Health Services | [Nurse Extern per Diem Nights](https://nursingjobs.now/jobs/universal-health-services/nurse-extern-per-diem-nights?utm_source=github&utm_medium=nurse-externship-list) | PALM BEACH GARDENS, FL |  |  | Nov 23 |
 | Universal Health Services | [Student Nurse (SNAP) Orthopedics and General Surgery Part Time Nights](https://nursingjobs.now/jobs/universal-health-services/student-nurse-snap-orthopedics-and-general-surgery-part-time-nights?utm_source=github&utm_medium=nurse-externship-list) | BRADENTON, FL |  |  | Nov 18 |
-| Mount Sinai Medical Center (Miami Beach) | [Registered Nurse Intern Acute Care](https://nursingjobs.now/jobs/mount-sinai-medical-center-miami/registered-nurse-intern-acute-care?utm_source=github&utm_medium=nurse-externship-list) | Miami Beach, FL |  |  | Nov 18 |
 | Universal Health Services | [Student Nurse Med-Surg 4NT Per Diem Nights MMH](https://nursingjobs.now/jobs/universal-health-services/student-nurse-med-surg-4nt-per-diem-nights-mmh?utm_source=github&utm_medium=nurse-externship-list) | BRADENTON, FL |  |  | Nov 11 |
 | Jackson Health System | [Nurse Extern, Emergency Department, Per Diem, Day shift](https://nursingjobs.now/jobs/jackson-health-system/nurse-extern-emergency-department-per-diem-day-shift?utm_source=github&utm_medium=nurse-externship-list) | Miami, FL |  |  | Nov 4 |
 | Universal Health Services | [Student Nurse Orthopedics Per Diem Nights MMH](https://nursingjobs.now/jobs/universal-health-services/student-nurse-orthopedics-per-diem-nights-mmh?utm_source=github&utm_medium=nurse-externship-list) | BRADENTON, FL |  |  | Nov 2 |

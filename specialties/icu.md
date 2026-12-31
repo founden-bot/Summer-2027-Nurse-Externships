@@ -1,22 +1,23 @@
 ---
 title: "Nurse externships and student nurse jobs: ICU (2027)"
-description: "29 open nurse extern, nurse intern and student nurse jobs whose title names ICU, at Advocate Health, Ascension, Baptist Memorial Health Care and others. Updated every day."
+description: "30 open nurse extern, nurse intern and student nurse jobs whose title names ICU, at Advocate Health, Penn State Health, Ascension and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: ICU (2027)
 
-**29 open at 19 employers in 16 states, newest first. Updated Dec 30, 2026.**
+**30 open at 19 employers in 16 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
 Where you could work next: **[New grad ICU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/icu?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Penn State Health | [Nurse Externship - IP Nurs - MICU 1](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-ip-nurs-micu-1?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
 | Penn State Health | [Nurse Externship - Adult Intensive Care Unit](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-adult-intensive-care-unit?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 29 |
 | Penn State Health | [Nurse Externship - Adult ICU](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-adult-icu?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 29 |
 | FMOL Health | [Nurse Technician RN Student - Medical ICU](https://nursingjobs.now/jobs/fmol-health/nurse-technician-rn-student-medical-icu?utm_source=github&utm_medium=nurse-externship-list) | Baton Rouge, LA |  |  | Dec 29 |

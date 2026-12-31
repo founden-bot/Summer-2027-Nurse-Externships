@@ -5,19 +5,19 @@ description: "17 open nurse extern, nurse intern and student nurse jobs at MUSC 
 
 # MUSC Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**17 open, newest first. Updated Dec 30, 2026.**
+**17 open, newest first. Updated Dec 31, 2026.**
 
 Read from its own job site. [MUSC Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/musc-health?utm_source=github&utm_medium=nurse-externship-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other employers](../README.md#by-employer)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| MUSC Health | [Nurse Scholar (Nurse Extern) - 8W Neuro Acute Care](https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-8w-neuro-acute-care?utm_source=github&utm_medium=nurse-externship-list) | UNIVERSITY HOSPITAL |  |  | Dec 30 |
 | MUSC Health | [Nurse Scholar (Nurse Extern) - 10W Trauma & Spine](https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-10w-trauma-spine?utm_source=github&utm_medium=nurse-externship-list) | UNIVERSITY HOSPITAL |  |  | Dec 18 |
 | MUSC Health | [Nurse Scholar (Nurse Extern) - 10E Orthopedics](https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-10e-orthopedics?utm_source=github&utm_medium=nurse-externship-list) | UNIVERSITY HOSPITAL |  |  | Dec 18 |
-| MUSC Health | [Nurse Scholar (Nurse Extern) - 8W Neuro Acute Care](https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-8w-neuro-acute-care?utm_source=github&utm_medium=nurse-externship-list) | UNIVERSITY HOSPITAL |  |  | Dec 17 |
 | MUSC Health | [RN Extern MUSC Florence Inpatient Oncology PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-inpatient-oncology-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Dec 16 |
 | MUSC Health | [RN Extern MUSC Florence Orthopedics/Neurology Unit - PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-orthopedics-neurology-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Nov 10 |
 | MUSC Health | [RN Extern - SICU PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-sicu-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Nov 10 |

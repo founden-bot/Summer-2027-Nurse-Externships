@@ -16,6 +16,7 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/danville-pa.h
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/decatur-il.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/denver-co.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/effingham-il.html
+https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/enola-pa.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/florence-sc.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/franklin-tn.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/freeport-il.html
@@ -57,7 +58,6 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/topeka-ks.htm
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/vincennes-in.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/west-allis-wi.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/wichita-ks.html
-https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/wilmington-de.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/class-year/juniors.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/class-year/seniors.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/class-year/sophomores.html
@@ -78,7 +78,7 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/mcleod-hea
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/mercy-health-ohio-kentucky.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/mercyhealth.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/musc-health.html
-https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/nemours.html
+https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/penn-state-health.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/reid-health.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/saint-lukes-health-system.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/sanford-health.html
@@ -95,7 +95,6 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/float-po
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/icu.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/med-surg.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/neuro.html
-https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/nicu.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/observation.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/oncology.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/orthopedics.html

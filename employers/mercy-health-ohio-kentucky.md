@@ -1,15 +1,15 @@
 ---
 title: "Mercy Health (Ohio and Kentucky): nurse extern, nurse intern and student nurse jobs (2027)"
-description: "17 open nurse extern, nurse intern and student nurse jobs at Mercy Health (Ohio and Kentucky). Updated every day."
+description: "16 open nurse extern, nurse intern and student nurse jobs at Mercy Health (Ohio and Kentucky). Updated every day."
 ---
 
 # Mercy Health (Ohio and Kentucky): nurse extern, nurse intern and student nurse jobs (2027)
 
-**17 open, newest first. Updated Dec 30, 2026.**
+**16 open, newest first. Updated Dec 31, 2026.**
 
 Read from its own job site. [Mercy Health (Ohio and Kentucky) on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/mercy-health-ohio-kentucky?utm_source=github&utm_medium=nurse-externship-list).
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other employers](../README.md#by-employer)
 
@@ -31,4 +31,3 @@ Read from its own job site. [Mercy Health (Ohio and Kentucky) on NursingJobs.Now
 | Mercy Health (Ohio and Kentucky) | [2027 Summer Student Nursing Program - Cincinnati Market](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/2027-summer-student-nursing-program-cincinnati-market?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Nov 17 |
 | Mercy Health (Ohio and Kentucky) | [2027 Summer Student Nursing Program - St. Rita's Medical Center](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/2027-summer-student-nursing-program-st-rita-s-medical-center?utm_source=github&utm_medium=nurse-externship-list) | Lima, OH |  |  | Nov 4 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student (LPN) - Med Surg Unit - Springfield Regional Medical Center - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-lpn-med-surg-unit-springfield-regional-medical-center-prn?utm_source=github&utm_medium=nurse-externship-list) | Springfield, OH |  |  | Oct 30 |
-| Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Med Surg Unit - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-med-surg-unit-west-hospital?utm_source=github&utm_medium=nurse-externship-list) | GreenTwp, OH |  |  | Oct 15 |

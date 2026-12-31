@@ -5,7 +5,7 @@ description: "12 open nurse extern, nurse intern and student nurse jobs in New Y
 
 # Nurse externships and student nurse jobs in New York (2027)
 
-**12 open at 9 employers, newest first. Updated Dec 30, 2026.**
+**12 open at 9 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -22,7 +22,7 @@ Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 Before you sign: [what New York law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/new-york.html).
 

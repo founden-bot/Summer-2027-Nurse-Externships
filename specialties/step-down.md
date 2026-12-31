@@ -1,22 +1,24 @@
 ---
 title: "Nurse externships and student nurse jobs: Step-Down and PCU (2027)"
-description: "19 open nurse extern, nurse intern and student nurse jobs whose title names Step-Down and PCU, at Mercy Health (Ohio and Kentucky), Universal Health Services, Baptist Health South Florida and others. Updated every day."
+description: "21 open nurse extern, nurse intern and student nurse jobs whose title names Step-Down and PCU, at Mercy Health (Ohio and Kentucky), Universal Health Services, Baptist Health South Florida and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Step-Down and PCU (2027)
 
-**19 open at 11 employers in 11 states, newest first. Updated Dec 30, 2026.**
+**21 open at 13 employers in 13 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
 Where you could work next: **[New grad Step-Down and PCU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/step-down?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 34 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Penn State Health | [Nurse Externship - MEDICAL IMC 1](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-medical-imc-1?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
+| Banner Health | [Nurse Extern PCU Oncology](https://nursingjobs.now/jobs/banner-health/nurse-extern-pcu-oncology?utm_source=github&utm_medium=nurse-externship-list) | BUMC Tucson (1625 N Campbell Ave) |  |  | Dec 30 |
 | Baptist Memorial Health Care | [Intern-Nurse II- ICU Stepdown](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-icu-stepdown?utm_source=github&utm_medium=nurse-externship-list) | Southaven, MS |  |  | Dec 29 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Assistant (PCA) - Clinical Nursing Student - Progressive Care Unit (PCU) - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-pca-clinical-nursing-student-progressive-care-unit-pcu-west?utm_source=github&utm_medium=nurse-externship-list) | GreenTwp, OH and 1 more place |  |  | Dec 28 |
 | SSM Health | [Nurse Extern - Cardiac Stepdown Unit](https://nursingjobs.now/jobs/ssm-health/nurse-extern-cardiac-stepdown-unit?utm_source=github&utm_medium=nurse-externship-list) | Mount Vernon, IL | $18/hr |  | Dec 23 |

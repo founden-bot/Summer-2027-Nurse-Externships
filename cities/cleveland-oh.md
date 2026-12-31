@@ -1,21 +1,20 @@
 ---
 title: "Nurse externships and student nurse jobs in Cleveland, OH (2027)"
-description: "8 open nurse extern, nurse intern and student nurse jobs in Cleveland, Ohio, at The MetroHealth System, Cleveland Clinic. Updated every day."
+description: "7 open nurse extern, nurse intern and student nurse jobs in Cleveland, Ohio, at The MetroHealth System, Cleveland Clinic. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Cleveland, OH (2027)
 
-**8 open at 2 employers, newest first. Updated Dec 30, 2026.**
+**7 open at 2 employers, newest first. Updated Dec 31, 2026.**
 
 **[Nurse externships and student nurse jobs in the Cleveland, OH area](https://nursingjobs.now/nurse-externship-programs/in/cleveland-oh?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Ohio](../states/ohio.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| The MetroHealth System | [Nurse Intern LPN- Inpatient Post-Surgical 6E - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-lpn-inpatient-post-surgical-6e-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Dec 16 |
 | The MetroHealth System | [Nurse Intern - Neuroscience Center 6W - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-neuroscience-center-6w-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Dec 15 |
 | The MetroHealth System | [Nurse Intern- Operating Room - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-operating-room-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Nov 25 |
 | The MetroHealth System | [Nurse Intern- 9W Telemetry - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-9w-telemetry-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Nov 11 |

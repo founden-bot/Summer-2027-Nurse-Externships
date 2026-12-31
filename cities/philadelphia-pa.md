@@ -5,11 +5,11 @@ description: "4 open nurse extern, nurse intern and student nurse jobs in Philad
 
 # Nurse externships and student nurse jobs in Philadelphia, PA (2027)
 
-**4 open at 2 employers, newest first. Updated Dec 30, 2026.**
+**4 open at 2 employers, newest first. Updated Dec 31, 2026.**
 
-**[Nurse externships and student nurse jobs in the Philadelphia, PA area](https://nursingjobs.now/nurse-externship-programs/in/philadelphia-pa?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 6 employers side by side, with their units, start dates and pay.
+**[Nurse externships and student nurse jobs in the Philadelphia, PA area](https://nursingjobs.now/nurse-externship-programs/in/philadelphia-pa?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 5 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
 

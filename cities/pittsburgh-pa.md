@@ -5,15 +5,15 @@ description: "8 open nurse extern, nurse intern and student nurse jobs in Pittsb
 
 # Nurse externships and student nurse jobs in Pittsburgh, PA (2027)
 
-**8 open at 1 employer, newest first. Updated Dec 30, 2026.**
+**8 open at 1 employer, newest first. Updated Dec 31, 2026.**
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
+"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Pennsylvania](../states/pennsylvania.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| UPMC | [Casual Patient Care Technician/Nursing Student - Neurosurgery (UPMC Presbyterian/6D)](https://nursingjobs.now/jobs/upmc/casual-patient-care-technician-nursing-student-neurosurgery-upmc-presbyterian-6d?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA | $20.40 to $31.69/hr |  | Dec 10 |
+| UPMC | [Casual Patient Care Technician/Nursing Student - Ortho Trauma (UPMC Presbyterian/9N)](https://nursingjobs.now/jobs/upmc/casual-patient-care-technician-nursing-student-ortho-trauma-upmc-presbyterian-9n?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA | $20.80 to $31.94/hr |  | Dec 28 |
 | UPMC | [Student Nurse Internship (SNI) Program: UPMC Hillman Cancer Center / Flynn Foundation Oncology Nursing Fellowship Program](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-upmc-hillman-cancer-center-flynn-foundation-oncology?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | **Mar 15** | Oct 23 |
 | UPMC | [Student Nurse Internship (SNI) Program: Northwestern PA & Western NY Hospitals (UPMC SON August 2027 Graduates)](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-northwestern-pa-western-ny-hospitals-upmc-son-august?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | **Mar 15** | Oct 13 |
 | UPMC | [Student Nurse Internship (SNI) Program: Central PA Hospitals (UPMC SON August 2027 Graduates)](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-central-pa-hospitals-upmc-son-august-2027-graduates?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | **Mar 15** | Oct 11 |
