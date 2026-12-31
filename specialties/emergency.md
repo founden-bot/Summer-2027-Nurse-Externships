@@ -9,7 +9,7 @@ description: "16 open nurse extern, nurse intern and student nurse jobs whose ti
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad ER nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/emergency?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 36 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad ER nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/emergency?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 35 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 30, 2026.
 
