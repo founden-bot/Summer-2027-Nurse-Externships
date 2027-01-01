@@ -72,7 +72,7 @@ LISTS = {
         "dates": "/nurse-residency-deadlines",
         "calendar": "/api/nurse-residencies/dates.ics",
         "dates_title": "Nurse Residency Application Dates 2027",
-        "intro": "Open jobs for new nurses at US hospitals: nurse residencies, new grad RN jobs and graduate nurse (GN) jobs. "
+        "intro": "Jobs for new nurses at US hospitals include nurse residencies, new grad RN jobs and graduate nurse (GN) jobs. "
                  "A residency is a normal paid nursing job whose first six to twelve months include classes and a preceptor.",
         "before": "Read the job page before you apply: by when you must hold your license, whether the hospital asks for a BSN, "
                   "and which start date the posting is for.",
@@ -200,6 +200,24 @@ def main():
     updated = day(read, year=True)
     states = {s["code"]: s for s in doc["states"]}
     hospitals = {e["slug"]: e for e in doc["employers"]}
+    # Only current, in-state application routes from the US graduate directory.
+    # This file never carries feed postings, partner URLs or a second job count.
+    applications = {
+        row["state"]: row["url"] for row in doc.get("graduate_applications", [])
+        if kind == "residencies" and row["state"] in states
+    }
+
+    def compare_applications(codes, source):
+        labels = []
+        for code in sorted(set(codes).intersection(applications), key=lambda c: states[c]["name"]):
+            base, _, anchor = applications[code].partition("#")
+            tag = f"utm_campaign=graduate-applications&utm_content={source}"
+            url = link(f"{base}{'&' if '?' in base else '?'}{tag}#{anchor}")
+            labels.append(f"[{states[code]['name']}]({url})")
+        if not labels:
+            return []
+        return ["**Compare graduate RN openings across employers by posted location** in " + ", ".join(labels) + ".", ""]
+
     by_state, by_hospital, by_start, by_specialty, by_city = {}, {}, {}, {}, {}
     for j in jobs:
         by_hospital.setdefault(j["employer_slug"], []).append(j)
@@ -241,13 +259,20 @@ def main():
     by_year = [(one, many, [j for j in jobs if one in ((j.get("student") or {}).get("class_years") or [])])
                for one, many in (("freshman", "Freshmen"), ("sophomore", "Sophomores"), ("junior", "Juniors"), ("senior", "Seniors"))]
     by_year = [(one, many, some) for one, many, some in by_year if len(some) >= YEAR_MIN]
-    note = f"\"Posted on\" is the day a job went up, not a last day to apply. \"Apply by\" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on {updated}."
+    note = '"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one.'
+    down = {key for key in by_hospital if hospitals[key]["job_site_down"]}
+    if down:
+        note += ' Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.'
+
+    def hospital_label(j):
+        name = text(j["employer"])
+        return name + (" (Check availability)" if j["employer_slug"] in down else "")
 
     def rows(some):
         out = ["| Employer | Job | Where | Pay in the posting | Apply by | Posted on |", "|---|---|---|---|---|---|"]
         for j in some:
             last = apply_by.get(j["url"])
-            out.append(f"| {text(j['employer'])} | [{text(j['title'])}]({link(j['url'])}) | {where(j)} | {pay(j)} | {'**' + day(last) + '**' if last else ''} | {day(j['posted'])} |")
+            out.append(f"| {hospital_label(j)} | [{text(j['title'])}]({link(j['url'])}) | {where(j)} | {pay(j)} | {'**' + day(last) + '**' if last else ''} | {day(j['posted'])} |")
         return out
 
     def employers_of(some):
@@ -298,17 +323,16 @@ def main():
                     lines += ["", f"## {text(place)}", ""]
                     last = place
                 site = f" · {where(j)}" if where(j) else ""
-                lines += [f"- **[{text(j['title'])}]({link(j['url'])})** · {text(j['employer'])}{site}. {text(j['licensure']['note'])}"]
+                lines += [f"- **[{text(j['title'])}]({link(j['url'])})** · {hospital_label(j)}{site}. {text(j['licensure']['note'])}"]
             page(filename, f"New grad nursing jobs: {text(label)}",
                  f"{len(some)} nursing openings with the hiring requirements from each posting, organized by state.", lines)
     if by_license:
         related = ["## Applying before graduation or the NCLEX", "",
                    f"[Compare the requirements by state]({link(guide['url'])}). Each opening appears under one requirement. Check the note for other conditions.", "",
                    *by_license, "", "## More ways to find a job", "", *related]
-    down = [key for key in by_hospital if hospitals[key]["job_site_down"]]
     at_down = sum(len(by_hospital[key]) for key in down)
-    outage = [f"{at_down} of these jobs are at {len(down)} employers whose own job sites are down since the iCIMS outage of December 17, 2026. "
-              f"They stay here as last read, and [this list]({OUTAGE_LIST}) says how to apply meanwhile.", ""] if down else []
+    outage = [f"At our last check, {len(down)} employers with {at_down} listings had application sites affected by the iCIMS outage. "
+              f"[Check the latest status and other ways to apply]({OUTAGE_LIST}).", ""] if down else []
 
     lawful = states_with_contract_law()
     # The cities with a page of their own on the site, by the towns their jobs are in ("TX/sugar-land").
@@ -360,26 +384,32 @@ def main():
             compare = link(f"{base}?gradState={code}#{anchor}")
             local_licenses = [f"[When {s['name']} employers require a license and who can apply before the NCLEX]({compare})", ""]
         page(f"states/{s['slug']}.md", f"{me['group']} in {s['name']} (2027)",
-             f"{n} open {me['what']} in {s['name']}, at {names(who, 3)}. Updated every day.",
-             [f"**{n} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
-              f"Read from the hospitals' own job sites.{more}", "", job_alert(code), "", *local_licenses, *near, *local_dates(code, s["name"]), note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
+             f"{n} {me['what']} in {s['name']}, at {names(who, 3)}. Updated every day.",
+             [f"**{n} listings at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
+              f"Read from the hospitals' own job sites.{'' if code in applications else more}", "",
+              *compare_applications([code], "state"), job_alert(code), "", *local_licenses, *near, *local_dates(code, s["name"]), note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
     for key, some in big:
         name = some[0]["employer"]
+        # Also include states with a published residency application window
+        # for this exact program, even between postings.
+        local = {c for j in some for c in j["states"]}
+        local.update(c for w in dates if w.get("url") and w["url"] == hospitals[key]["url"] for c in w["states"])
         n = len(some)
         page(f"employers/{key}.md", f"{name}: {me['what']} (2027)",
-             f"{n} open {me['what']} at {name}. Updated every day.",
-             [f"**{n} open, newest first. Updated {updated}.**", "",
+             f"{n} {me['what']} at {name}. Updated every day.",
+             [f"**{n} listings, newest first. Updated {updated}.**", "",
               f"Read from its own job site. [{text(name)} on NursingJobs.Now]({link(hospitals[key]['url'])}).", "",
-              *([f"Its job site is down since the iCIMS outage of December 17, 2026, so these are the jobs it last listed. [How to apply meanwhile]({OUTAGE_LIST}).", ""] if key in down else []),
+              *([f"We could not confirm that {name} is taking applications through its site. These are its last listed jobs. [Check current options]({OUTAGE_LIST}).", ""] if key in down else []),
+              *compare_applications(local, "hospital"),
               note, "", f"{back} · [Other employers](../README.md#by-employer)", ""] + rows(some))
     for (city, code), some in cities:
         who = employers_of(some)
         a = area_of.get(f"{code}/{next(t['slug'] for t in some[0]['towns'] if (t['name'], t['state']) == (city, code))}")
         whole = [f"**[{me['area']} in the {a['name']} area]({link(a['url'])})** on NursingJobs.Now: {a['employers']} employers side by side, with their units, start dates and pay.", ""] if a else []
         page(f"cities/{slug(city)}-{code.lower()}.md", f"{me['group']} in {city}, {code} (2027)",
-             f"{len(some)} open {me['what']} in {city}, {states[code]['name']}, at {names(who, 3)}. Updated every day.",
-             [f"**{len(some)} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "", *whole, note, "",
-              job_alert(code), "", f"{back} · [All of {states[code]['name']}](../states/{states[code]['slug']}.md) · [Other cities](../README.md#by-city)", ""] + rows(some))
+             f"{len(some)} {me['what']} in {city}, {states[code]['name']}, at {names(who, 3)}. Updated every day.",
+             [f"**{len(some)} listings at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "", *whole, note, "",
+              *compare_applications([code], "city"), job_alert(code), "", f"{back} · [All of {states[code]['name']}](../states/{states[code]['slug']}.md) · [Other cities](../README.md#by-city)", ""] + rows(some))
     for (key, name), some in specialties:
         who = employers_of(some)
         u = units.get(key)
@@ -389,8 +419,8 @@ def main():
         pay_page = [f"[{name[0].upper() + name[1:]} pay, state by state]({link('/salaries/' + paid)})", ""] if paid else []
         n, titled = len(some), re.sub(r"(?<![A-Za-z])(?!and |of )[a-z]", lambda m: m.group().upper(), name)
         page(f"specialties/{key}.md", f"New Grad {titled} Jobs and Residencies (2027)" if kind == "residencies" else f"{me['group']}: {name} (2027)",
-             f"{n} open {me['what']} {'for a new ' + name if kind == 'residencies' else 'whose title names ' + name}, at {names(who, 3)}. Updated every day.",
-             [f"**{n} open at {len(who)} employer{'s' if len(who) != 1 else ''} in {len({c for j in some for c in j['states']})} states, newest first. Updated {updated}.**", "",
+             f"{n} {me['what']} {'for a new ' + name if kind == 'residencies' else 'whose title names ' + name}, at {names(who, 3)}. Updated every day.",
+             [f"**{n} listings at {len(who)} employer{'s' if len(who) != 1 else ''} in {len({c for j in some for c in j['states']})} states, newest first. Updated {updated}.**", "",
               ("Only jobs whose title names the unit or the license are here. Many hospitals hire new nurses into one residency and place them on a unit later" if kind == "residencies"
                else "Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later") + ", so read [your state](../README.md#by-state) too.", "",
               *whole, note, "", *pay_page,
@@ -400,8 +430,8 @@ def main():
         start_page = (doc.get("start_pages") or {}).get(label) if kind == "residencies" else None
         whole = [f"**[{label} nurse residency programs, hospital by hospital]({link(start_page)})** on NursingJobs.Now, with units, pay and states.", ""] if start_page else []
         page(f"starts/{slug(label)}.md", f"{me['group']} starting {label}",
-             f"{len(some)} open {me['what']} whose title names {label}, at {names(who, 3)}. Updated every day.",
-             [f"**{len(some)} open at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
+             f"{len(some)} {me['what']} whose title names {label}, at {names(who, 3)}. Updated every day.",
+             [f"**{len(some)} listings at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
               *whole, "Only jobs whose title names this start are here. Many postings leave the date out of the title.", "", note, "", f"{back} · [Other start dates](../README.md#by-start-date)", ""] + rows(some))
 
     def said(j):
@@ -409,7 +439,7 @@ def main():
         s, last = j["student"], apply_by.get(j["url"])
         facts = [s["who_can_apply"], s["runs"] and (s["runs"] if s["runs"].startswith(("Starts", "Until")) else f"Runs {s['runs']}"), pay(j)]
         due = f" **Apply by {day(last, year=True)}.**" if last else ""
-        return f"- **[{text(j['title'])}]({link(j['url'])})**, {text(j['employer'])}, {where(j)}.{due} " + " ".join(f"{text(f).rstrip('.')}." for f in facts if f)
+        return f"- **[{text(j['title'])}]({link(j['url'])})**, {hospital_label(j)}, {where(j)}.{due} " + " ".join(f"{text(f).rstrip('.')}." for f in facts if f)
 
     for one, many, some in by_year:
         # A last day comes first, then one job of each hospital before anyone's second, so forty openings of one hospital hide nobody.
@@ -421,8 +451,8 @@ def main():
         who = employers_of(some)
         dated = sum(1 for j in some if apply_by.get(j["url"]))
         page(f"class-year/{many.lower()}.md", f"Nurse externships and student nurse jobs for {many.lower()} (2027)",
-             f"{len(some)} open nurse externships and student nurse jobs that take nursing {many.lower()}, at {names(who, 3)}: who can apply, dates and pay.",
-             [f"**{len(some)} open at {len(who)} employer{'s' if len(who) != 1 else ''}. Updated {updated}.**", "",
+             f"{len(some)} nurse externships and student nurse jobs that take nursing {many.lower()}, at {names(who, 3)}: who can apply, dates and pay.",
+             [f"**{len(some)} listings at {len(who)} employer{'s' if len(who) != 1 else ''}. Updated {updated}.**", "",
               f"Your class year now, in the 2026-27 school year. Hospitals say it in many ways (\"completed two clinical semesters\", \"graduating in May 2028\"), so we read each posting whole and put it under the years it leaves open. "
               f"{'The ones with a last day to apply come first. ' if dated else ''}Read the posting before you count on it.", "",
               f"[The same jobs by class year on NursingJobs.Now]({link('/nurse-externship-programs#your-year')})", "",
@@ -486,10 +516,10 @@ def main():
     with_pay = sum(1 for j in jobs if j.get("pay"))
     readme = [
         f"# {me['title']}", "", me["intro"], "",
-        f"**{len(jobs):,} open jobs at {len(by_hospital)} hospitals and care companies in {len(by_state)} states. Updated {updated}.**", "",
+        f"**{len(jobs):,} listings at {len(by_hospital)} hospitals and care companies in {len(by_state)} states. Updated {updated}.**", "",
         f"[NursingJobs.Now]({link(me['page'])}) reads the hospitals' own job sites every night and this list follows once a day. A job is "
         f"added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it ({with_pay:,} of them do).", "",
-        f"> {note}", "", me["before"], "", *soon, *outage, *related,
+        f"> {note}", "", me["before"], "", *compare_applications(applications, "overview"), *soon, *outage, *related,
         f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
         *([f"- When hospitals take applications: [{me['dates_title']}](application-dates.md), {len(dates)} windows"] if dates else []),
         f"- Meet the people who hire: [Nurse hiring events and job fairs](https://github.com/{OWNER}/Nurse-Hiring-Events), the days hospitals interview nurses, in person and online",
@@ -540,7 +570,7 @@ def main():
 
     written["data/jobs.json"] = json.dumps({
         "source": "NursingJobs.Now (https://nursingjobs.now)", "license": "CC BY 4.0", "updated": read, "note": note,
-        "jobs": [{"hospital": j["employer"], "title": j["title"], "places": j["places"], "states": j["states"], "pay_per_hour": j["pay"], "specialty": (j.get("specialty") or {}).get("name"), "units": [units[u]["name"] for u in j.get("units") or [] if u in units],
+        "jobs": [{"hospital": j["employer"], "job_site_down": j["employer_slug"] in down, "title": j["title"], "places": j["places"], "states": j["states"], "pay_per_hour": j["pay"], "specialty": (j.get("specialty") or {}).get("name"), "units": [units[u]["name"] for u in j.get("units") or [] if u in units],
                   "start": j["start"]["label"] if j.get("start") else None, "apply_by": apply_by.get(j["url"]),
                   **({"licensure": j["licensure"]} if j.get("licensure") else {}),
                   **({k: j["student"][k] for k in ("who_can_apply", "class_years", "runs")} if j.get("student") else {}), "posted_on": j["posted"], "url": link(j["url"])} for j in jobs],
