@@ -15,8 +15,8 @@ Read from its own job site. [Hartford HealthCare on NursingJobs.Now](https://nur
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Hartford HealthCare | [Student Nursing Technician](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician?utm_source=github&utm_medium=nurse-externship-list) | Connecticut, CT and 1 more place |  |  | Dec 28 |
-| Hartford HealthCare | [Student Nursing Technician - Per Diem](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Meriden, CT and 1 more place |  |  | Dec 7 |
+| Hartford HealthCare | [Student Nursing Technician](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician?utm_source=github&utm_medium=nurse-externship-list) | Bridgeport, CT |  |  | Dec 28 |
+| Hartford HealthCare | [Student Nursing Technician - Per Diem](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Meriden, CT; New Britain, CT |  |  | Dec 7 |
 | Hartford HealthCare | [Student Nursing Technician (SNT) - Shea](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician-snt-shea?utm_source=github&utm_medium=nurse-externship-list) | Willimantic, CT |  |  | Nov 25 |
 | Hartford HealthCare | [Student Nurse Tech (Per Diem) - Med Surg](https://nursingjobs.now/jobs/hartford-healthcare/student-nurse-tech-per-diem-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Bridgeport, CT |  |  | Nov 10 |
 | Hartford HealthCare | [2027 Summer Student Nurse Intern Program](https://nursingjobs.now/jobs/hartford-healthcare/2027-summer-student-nurse-intern-program?utm_source=github&utm_medium=nurse-externship-list) | Hartford, CT |  | **Jan 31** | Oct 15 |

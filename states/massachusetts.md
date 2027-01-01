@@ -17,5 +17,5 @@ Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Vibra Healthcare (Check availability) | [Nurse Apprentice Full Time Nursing Students](https://nursingjobs.now/jobs/vibra-healthcare/nurse-apprentice-full-time-nursing-students?utm_source=github&utm_medium=nurse-externship-list) | New Bedford, MA and 1 more place | $20 to $29/hr |  | Nov 9 |
+| Vibra Healthcare (Check availability) | [Nurse Apprentice Full Time Nursing Students](https://nursingjobs.now/jobs/vibra-healthcare/nurse-apprentice-full-time-nursing-students?utm_source=github&utm_medium=nurse-externship-list) | New Bedford, MA | $20 to $29/hr |  | Nov 9 |
 | Tenet Healthcare | [Nurse Extern - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/nurse-extern-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Framingham, MA | $18.50/hr |  | Nov 4 |

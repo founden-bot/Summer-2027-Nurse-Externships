@@ -27,4 +27,4 @@ Read from the hospitals' own job sites. [Delaware on NursingJobs.Now](https://nu
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| ChristianaCare | [Summer Only OR Year- Round Nurse Extern (Cecil, Newark and Wilmington Available)](https://nursingjobs.now/jobs/christianacare/summer-only-or-year-round-nurse-extern-cecil-newark-and-wilmington-available?utm_source=github&utm_medium=nurse-externship-list) | Union Hospital; Wilmington Hospital | $20.22/hr | **Feb 14** | Dec 21 |
+| ChristianaCare | [Summer Only OR Year- Round Nurse Extern (Cecil, Newark and Wilmington Available)](https://nursingjobs.now/jobs/christianacare/summer-only-or-year-round-nurse-extern-cecil-newark-and-wilmington-available?utm_source=github&utm_medium=nurse-externship-list) | Wilmington, DE | $20.22/hr | **Feb 14** | Dec 21 |

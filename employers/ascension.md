@@ -16,7 +16,7 @@ Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.n
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Ascension | [Nurse Intern Medical ICU](https://nursingjobs.now/jobs/ascension/nurse-intern-medical-icu?utm_source=github&utm_medium=nurse-externship-list) | Wichita, KS | $16.95 to $20.23/hr |  | Dec 21 |
-| Ascension | [Nursing Intern](https://nursingjobs.now/jobs/ascension/nursing-intern?utm_source=github&utm_medium=nurse-externship-list) | Oshkosh, WI and 2 more places | $17.84 to $21.29/hr |  | Dec 18 |
+| Ascension | [Nursing Intern](https://nursingjobs.now/jobs/ascension/nursing-intern?utm_source=github&utm_medium=nurse-externship-list) | Oshkosh, WI; Mequon, WI; Milwaukee, WI | $17.84 to $21.29/hr |  | Dec 18 |
 | Ascension | [Nurse Intern Ortho Neuro](https://nursingjobs.now/jobs/ascension/nurse-intern-ortho-neuro?utm_source=github&utm_medium=nurse-externship-list) | Wichita, KS | $16.95 to $20.23/hr |  | Dec 11 |
 | Ascension | [Nurse Intern Observation Telemetry](https://nursingjobs.now/jobs/ascension/nurse-intern-observation-telemetry?utm_source=github&utm_medium=nurse-externship-list) | Wichita, KS | $16.95 to $20.23/hr |  | Dec 11 |
 | Ascension | [Student Registered Nurse Intern](https://nursingjobs.now/jobs/ascension/student-registered-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Hoffman Estates, IL | $18.73 to $22.35/hr |  | Dec 4 |

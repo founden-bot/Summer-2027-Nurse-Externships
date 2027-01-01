@@ -128,17 +128,26 @@ def where(job, state=None, city=None):
     # opening. The first location on a multistate posting can be elsewhere.
     if city and state:
         return text(f"{city}, {state}")
+    towns = dict.fromkeys(f"{t['name']}, {t['state']}" for t in job.get("towns", [])
+                          if not state or t["state"] == state)
+    if towns:
+        # A campus name alone does not tell a nurse which city to choose.
+        # Preserve every location for exact city filtering, even on national lists.
+        if not state:
+            named = {t["state"] for t in job["towns"]}
+            towns.update(dict.fromkeys(code for code in job["states"] if code not in named))
+        return text("; ".join(towns))
     if state and len(job["states"]) > 1:
-        here = dict.fromkeys(t["name"] for t in job.get("towns", []) if t["state"] == state)
-        if here:
-            return text("; ".join(f"{name}, {state}" for name in here))
-        # A county-only posting can be in this state without a named town.
         return text(state)
     places = job.get("places") or []
     if not places:
         return ", ".join(job.get("states") or [])
     more = len(places) - 1
-    return text(places[0]) + (f" and {more} more place{'s' if more > 1 else ''}" if more else "")
+    label = text(places[0]) + (f" and {more} more place{'s' if more > 1 else ''}" if more else "")
+    codes = job.get("states") or []
+    if len(codes) == 1 and not (label == codes[0] or label.endswith(", " + codes[0])):
+        return f"{label}, {codes[0]}"
+    return label
 
 
 def names(items, n):

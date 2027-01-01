@@ -22,7 +22,14 @@
     const rows = Array.from(table.tBodies[0].rows, row => {
       const company = row.cells[employer];
       const name = company?.textContent.trim();
-      const places = row.cells[place]?.textContent.split(";").map(s => s.trim()).filter(Boolean) || [];
+      const locationCell = row.cells[place];
+      const places = locationCell?.textContent.split(";").map(s => s.trim()).filter(Boolean) || [];
+      let locations;
+      if (places.length > 1 && !locationCell.querySelector("a")) {
+        locations = element("details", "", "places");
+        locations.append(element("summary", places[0] + " +" + (places.length - 1)), element("div", places.join("; ")));
+        locationCell.replaceChildren(locations);
+      }
       if (name) {
         const mark = element("span", name.slice(0, 1).toUpperCase(), "logo");
         mark.setAttribute("aria-hidden", "true");
@@ -34,7 +41,7 @@
           if (section === "jobs" && slug) logos.set(mark, slug);
         }
       }
-      return {row, employer: name ? [name] : [], place: places};
+      return {row, employer: name ? [name] : [], place: places, locations};
     });
     lists.push({table, rows, companyLabel: columns[employer]});
   }
@@ -49,7 +56,7 @@
         image.loading = "lazy";
         image.decoding = "async";
         image.onerror = () => image.remove();
-        image.onload = () => mark.firstChild?.nodeType === Node.TEXT_NODE && mark.firstChild.remove();
+        image.onload = () => image.classList.add("loaded");
         image.src = ownSite + "/platform-logos/" + encodeURIComponent(slug) + ".png";
         mark.append(image);
       }
@@ -111,7 +118,13 @@
     let shown = 0;
     for (const r of rows) {
       r.row.hidden = !chosen.every(({key, value}) => r[key].includes(value));
-      if (!r.row.hidden) shown++;
+      if (r.row.hidden) continue;
+      shown++;
+      if (r.locations) {
+        const town = params.get("place");
+        const first = r.place.includes(town) ? town : r.place[0];
+        r.locations.querySelector("summary").textContent = first + " +" + (r.place.length - 1);
+      }
     }
     count.textContent = shown ? "Showing " + shown + " of " + rows.length : "No matches. Clear a filter to see more.";
     reset.hidden = !chosen.length;

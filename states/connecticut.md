@@ -27,8 +27,8 @@ Before you sign: [what Connecticut law lets an employer ask back from a nurse wh
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Hartford HealthCare | [Student Nursing Technician](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician?utm_source=github&utm_medium=nurse-externship-list) | Connecticut, CT and 1 more place |  |  | Dec 28 |
-| Hartford HealthCare | [Student Nursing Technician - Per Diem](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Meriden, CT and 1 more place |  |  | Dec 7 |
+| Hartford HealthCare | [Student Nursing Technician](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician?utm_source=github&utm_medium=nurse-externship-list) | Bridgeport, CT |  |  | Dec 28 |
+| Hartford HealthCare | [Student Nursing Technician - Per Diem](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Meriden, CT; New Britain, CT |  |  | Dec 7 |
 | Hartford HealthCare | [Student Nursing Technician (SNT) - Shea](https://nursingjobs.now/jobs/hartford-healthcare/student-nursing-technician-snt-shea?utm_source=github&utm_medium=nurse-externship-list) | Willimantic, CT |  |  | Nov 25 |
 | Trinity Health | [Student Nurse Internship Program](https://nursingjobs.now/jobs/trinity-health/student-nurse-internship-program?utm_source=github&utm_medium=nurse-externship-list) | Hartford, CT | $20/hr |  | Nov 23 |
 | Trinity Health | [Student Nurse Internship](https://nursingjobs.now/jobs/trinity-health/student-nurse-internship?utm_source=github&utm_medium=nurse-externship-list) | Waterbury, CT | $17.50 to $23.80/hr |  | Nov 23 |

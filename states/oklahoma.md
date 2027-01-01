@@ -27,7 +27,7 @@ Before you sign: [what Oklahoma law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Universal Health Services (Check availability) | [Nurse Tech - RN Student- Med Surg - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | ENID, OK |  |  | Dec 10 |
-| Universal Health Services (Check availability) | [Nurse Tech - RN Student - Stepdown - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-stepdown-prn?utm_source=github&utm_medium=nurse-externship-list) | ENID, OK |  |  | Dec 10 |
-| Mercy | [Mercy OKC Summer Externship Program - Open to December 2027 & May 2028 RN Graduates](https://nursingjobs.now/jobs/mercy/mercy-okc-summer-externship-program-open-to-december-2027-may-2028-rn-graduates?utm_source=github&utm_medium=nurse-externship-list) | Mercy Hospital Oklahoma City | $18/hr | **Jan 29** | Dec 8 |
-| Mercy | [Nurse Intern (Non-Exempt)](https://nursingjobs.now/jobs/mercy/nurse-intern-non-exempt?utm_source=github&utm_medium=nurse-externship-list) | Mercy Hospital Oklahoma City |  |  | Nov 2 |
+| Universal Health Services (Check availability) | [Nurse Tech - RN Student- Med Surg - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | Enid, OK |  |  | Dec 10 |
+| Universal Health Services (Check availability) | [Nurse Tech - RN Student - Stepdown - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-stepdown-prn?utm_source=github&utm_medium=nurse-externship-list) | Enid, OK |  |  | Dec 10 |
+| Mercy | [Mercy OKC Summer Externship Program - Open to December 2027 & May 2028 RN Graduates](https://nursingjobs.now/jobs/mercy/mercy-okc-summer-externship-program-open-to-december-2027-may-2028-rn-graduates?utm_source=github&utm_medium=nurse-externship-list) | Oklahoma City, OK | $18/hr | **Jan 29** | Dec 8 |
+| Mercy | [Nurse Intern (Non-Exempt)](https://nursingjobs.now/jobs/mercy/nurse-intern-non-exempt?utm_source=github&utm_medium=nurse-externship-list) | Oklahoma City, OK |  |  | Nov 2 |

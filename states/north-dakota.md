@@ -17,4 +17,4 @@ Read from the hospitals' own job sites. [North Dakota on NursingJobs.Now](https:
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Sanford Health | [Sanford Student Nurse Advancement Program](https://nursingjobs.now/jobs/sanford-health/sanford-student-nurse-advancement-program?utm_source=github&utm_medium=nurse-externship-list) | ND, Bismarck |  |  | Sep 8 |
+| Sanford Health | [Sanford Student Nurse Advancement Program](https://nursingjobs.now/jobs/sanford-health/sanford-student-nurse-advancement-program?utm_source=github&utm_medium=nurse-externship-list) | Bismarck, ND |  |  | Sep 8 |

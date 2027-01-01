@@ -16,7 +16,7 @@ Read from its own job site. [CHS (Community Health Systems) on NursingJobs.Now](
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | CHS (Community Health Systems) | [Nurse Intern Telemetry](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-telemetry?utm_source=github&utm_medium=nurse-externship-list) | Bullhead City, AZ |  |  | Dec 30 |
-| CHS (Community Health Systems) | [Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL and 1 more place |  |  | Dec 23 |
+| CHS (Community Health Systems) | [Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL; Carlsbad, NM |  |  | Dec 23 |
 | CHS (Community Health Systems) | [Student Nurse Intern PRN House Rotation](https://nursingjobs.now/jobs/chs-community-health-systems/student-nurse-intern-prn-house-rotation?utm_source=github&utm_medium=nurse-externship-list) | Fort Wayne, IN |  |  | Dec 21 |
 | CHS (Community Health Systems) | [PT Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/pt-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Foley, AL |  |  | Dec 18 |
 | CHS (Community Health Systems) | [Nurse Intern Ortho](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-ortho?utm_source=github&utm_medium=nurse-externship-list) | Gadsden, AL |  |  | Dec 18 |

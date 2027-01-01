@@ -17,5 +17,5 @@ Read from the hospitals' own job sites. [South Dakota on NursingJobs.Now](https:
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Sanford Health | [Student Nurse Internship Program - Sanford Watertown](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-program-sanford-watertown?utm_source=github&utm_medium=nurse-externship-list) | SD, Watertown |  |  | Dec 9 |
-| Sanford Health | [Student Nurse Internship Program - Sanford Aberdeen](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-program-sanford-aberdeen?utm_source=github&utm_medium=nurse-externship-list) | SD, Aberdeen |  |  | Oct 22 |
+| Sanford Health | [Student Nurse Internship Program - Sanford Watertown](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-program-sanford-watertown?utm_source=github&utm_medium=nurse-externship-list) | Watertown, SD |  |  | Dec 9 |
+| Sanford Health | [Student Nurse Internship Program - Sanford Aberdeen](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-program-sanford-aberdeen?utm_source=github&utm_medium=nurse-externship-list) | Aberdeen, SD |  |  | Oct 22 |

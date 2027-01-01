@@ -15,8 +15,8 @@ Read from its own job site. [Sanford Health on NursingJobs.Now](https://nursingj
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Sanford Health | [Sanford Student Nurse Internship Program - Marshfield Medical Center](https://nursingjobs.now/jobs/sanford-health/sanford-student-nurse-internship-program-marshfield-medical-center?utm_source=github&utm_medium=nurse-externship-list) | WI, Marshfield |  |  | Dec 17 |
-| Sanford Health | [Student Nurse Internship Program - Sanford Watertown](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-program-sanford-watertown?utm_source=github&utm_medium=nurse-externship-list) | SD, Watertown |  |  | Dec 9 |
-| Sanford Health | [Student Nurse Internship, Summer 2027: Minocqua, WI](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-summer-2027-minocqua-wi?utm_source=github&utm_medium=nurse-externship-list) | WI, Minocqua |  |  | Dec 3 |
-| Sanford Health | [Student Nurse Internship Program - Sanford Aberdeen](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-program-sanford-aberdeen?utm_source=github&utm_medium=nurse-externship-list) | SD, Aberdeen |  |  | Oct 22 |
-| Sanford Health | [Sanford Student Nurse Advancement Program](https://nursingjobs.now/jobs/sanford-health/sanford-student-nurse-advancement-program?utm_source=github&utm_medium=nurse-externship-list) | ND, Bismarck |  |  | Sep 8 |
+| Sanford Health | [Sanford Student Nurse Internship Program - Marshfield Medical Center](https://nursingjobs.now/jobs/sanford-health/sanford-student-nurse-internship-program-marshfield-medical-center?utm_source=github&utm_medium=nurse-externship-list) | Marshfield, WI |  |  | Dec 17 |
+| Sanford Health | [Student Nurse Internship Program - Sanford Watertown](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-program-sanford-watertown?utm_source=github&utm_medium=nurse-externship-list) | Watertown, SD |  |  | Dec 9 |
+| Sanford Health | [Student Nurse Internship, Summer 2027: Minocqua, WI](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-summer-2027-minocqua-wi?utm_source=github&utm_medium=nurse-externship-list) | Minocqua, WI |  |  | Dec 3 |
+| Sanford Health | [Student Nurse Internship Program - Sanford Aberdeen](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-program-sanford-aberdeen?utm_source=github&utm_medium=nurse-externship-list) | Aberdeen, SD |  |  | Oct 22 |
+| Sanford Health | [Sanford Student Nurse Advancement Program](https://nursingjobs.now/jobs/sanford-health/sanford-student-nurse-advancement-program?utm_source=github&utm_medium=nurse-externship-list) | Bismarck, ND |  |  | Sep 8 |
