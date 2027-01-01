@@ -1,15 +1,15 @@
 ---
 title: "Nurse externships and student nurse jobs: Step-Down and PCU (2027)"
-description: "21 nurse extern, nurse intern and student nurse jobs whose title names Step-Down and PCU, at Mercy Health (Ohio and Kentucky), Universal Health Services, Baptist Health South Florida and others. Updated every day."
+description: "20 nurse extern, nurse intern and student nurse jobs whose title names Step-Down and PCU, at Mercy Health (Ohio and Kentucky), Universal Health Services, Baptist Memorial Health Care and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Step-Down and PCU (2027)
 
-**21 listings at 13 employers in 13 states, newest first. Updated Jan 1, 2027.**
+**20 listings at 13 employers in 13 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Step-Down and PCU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/step-down?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Step-Down and PCU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/step-down?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 29 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -31,7 +31,6 @@ Where you could work next: **[New grad Step-Down and PCU nurse jobs and residenc
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Patient Care Assistant - Progressive Care Unit (PCU) - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-patient-care-assistant-progressive-care-unit-pcu-west-hospital?utm_source=github&utm_medium=nurse-externship-list) | Green Township, OH |  |  | Dec 11 |
 | Baptist Health South Florida | [Nurse Intern, 2-Hope Multispecialty Stepdown, PT, 7A-7P](https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-2-hope-multispecialty-stepdown-pt-7a-7p?utm_source=github&utm_medium=nurse-externship-list) | Miami, FL | $23.50/hr |  | Dec 11 |
 | Universal Health Services (Check availability) | [Nurse Tech - RN Student - Stepdown - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-stepdown-prn?utm_source=github&utm_medium=nurse-externship-list) | Enid, OK |  |  | Dec 10 |
-| Baptist Health South Florida | [Nurse Intern, 4-Hope Neuro Cardiac Progressive Care, Per Diem, 7P-7A](https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-4-hope-neuro-cardiac-progressive-care-per-diem-7p-7a?utm_source=github&utm_medium=nurse-externship-list) | Miami, FL | $23.50/hr |  | Dec 10 |
 | Universal Health Services (Check availability) | [Nursing Student Apprentice IMC (Per Diem Varied)](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-imc-per-diem-varied?utm_source=github&utm_medium=nurse-externship-list) | Henderson, NV | $18/hr |  | Dec 6 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Progressive Care Unit (PCU) - Anderson Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-progressive-care-unit-pcu-anderson?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Dec 3 |
 | Universal Health Services (Check availability) | [Student Nurse Cardiac Step-Down Diem Days MMH](https://nursingjobs.now/jobs/universal-health-services/student-nurse-cardiac-step-down-diem-days-mmh?utm_source=github&utm_medium=nurse-externship-list) | Bradenton, FL |  |  | Dec 1 |

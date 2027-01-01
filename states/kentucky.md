@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Kentucky (2027)"
-description: "13 nurse extern, nurse intern and student nurse jobs in Kentucky, at Baptist Health (Kentucky), Mercy Health (Ohio and Kentucky), UofL Health and others. Updated every day."
+description: "12 nurse extern, nurse intern and student nurse jobs in Kentucky, at Baptist Health (Kentucky), Mercy Health (Ohio and Kentucky), UofL Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Kentucky (2027)
 
-**13 listings at 8 employers, newest first. Updated Jan 1, 2027.**
+**12 listings at 8 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kentucky?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -34,7 +34,6 @@ Before you sign: [what Kentucky law lets an employer ask back from a nurse who l
 |---|---|---|---|---|---|
 | LifePoint Health | [Nurse Extern](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Maysville, KY; Lebanon, KY |  |  | Dec 29 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Progressive Care - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-progressive-care-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Paducah, KY |  |  | Dec 16 |
-| Baptist Health (Kentucky) | [Summer 2027 SPICEE (Nurse Extern I) Program](https://nursingjobs.now/jobs/baptist-health-kentucky/summer-2027-spicee-nurse-extern-i-program?utm_source=github&utm_medium=nurse-externship-list) | Lexington, KY |  |  | Dec 15 |
 | Owensboro Health | [Nurse Extern - Integrated Care](https://nursingjobs.now/jobs/owensboro-health/nurse-extern-integrated-care?utm_source=github&utm_medium=nurse-externship-list) | Leitchfield, KY |  |  | Dec 4 |
 | St. Elizabeth Healthcare | [Student Nurse Achievement Program - Student Nurses Apply Here!](https://nursingjobs.now/jobs/st-elizabeth-healthcare/student-nurse-achievement-program-student-nurses-apply-here?utm_source=github&utm_medium=nurse-externship-list) | Erlanger, KY |  |  | Nov 20 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Orthopedics Neurology - 5th Floor - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-orthopedics-neurology-5th-floor-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Paducah, KY |  |  | Nov 18 |

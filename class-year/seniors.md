@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs for seniors (2027)"
-description: "69 nurse externships and student nurse jobs that take nursing seniors, at Advocate Health, Erlanger Health, Marshall Health Network and others: who can apply, dates and pay."
+description: "67 nurse externships and student nurse jobs that take nursing seniors, at Advocate Health, Erlanger Health, Marshall Health Network and others: who can apply, dates and pay."
 ---
 
 # Nurse externships and student nurse jobs for seniors (2027)
 
-**69 listings at 21 employers. Updated Jan 1, 2027.**
+**67 listings at 21 employers. Updated Jan 1, 2027.**
 
 Your class year now, in the 2026-27 school year. Hospitals say it in many ways ("completed two clinical semesters", "graduating in May 2028"), so we read each posting whole and put it under the years it leaves open. Read the posting before you count on it.
 
@@ -71,8 +71,6 @@ Your class year now, in the 2026-27 school year. Hospitals say it in many ways (
 - **[Nurse Extern II - MedSurg4 - Spring 2027 - Aurora Baycare](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg4-spring-2027-aurora-baycare?utm_source=github&utm_medium=nurse-externship-list)**, Advocate Health, Green Bay, WI. Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology. $21.85 to $32.80/hr.
 - **[Nurse Extern II - MedSurg Ortho- Spring 2027 Grads - Aurora Baycare](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg-ortho-spring-2027-grads-aurora-baycare?utm_source=github&utm_medium=nurse-externship-list)**, Advocate Health, Green Bay, WI. Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology. $21.85 to $32.80/hr.
 - **[Nurse Extern II - ICU - Spring 2027 Grads - St. Luke's South Shore](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-icu-spring-2027-grads-st-luke-s-south-shore?utm_source=github&utm_medium=nurse-externship-list)**, Advocate Health, Cudahy, WI. Students in the final year of an accredited nursing program, or graduates, who have finished a Medical Surgical course with pharmacology. $21.85 to $32.80/hr.
-- **[Nurse Extern - Tele/Observation](https://nursingjobs.now/jobs/advocate-health/nurse-extern-tele-observation?utm_source=github&utm_medium=nurse-externship-list)**, Advocate Health, Chicago, IL. Nursing students in their final year, graduating in May 2027. $21.85 to $32.80/hr.
-- **[Nurse Extern - Medical/Surgical (9 Stone)](https://nursingjobs.now/jobs/advocate-health/nurse-extern-medical-surgical-9-stone?utm_source=github&utm_medium=nurse-externship-list)**, Advocate Health, Chicago, IL. Nursing students graduating in May 2027. $21.85 to $32.80/hr.
 - **[Nurse Extern II - Med Surg Ortho May 2027 Grads - Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-med-surg-ortho-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list)**, Advocate Health, Milwaukee, WI. Nursing students who have completed Med Surg and pharmacology courses and can work 8 hours a week, for the May 2027 grads program. $21.85 to $32.80/hr.
 - **[Nurse Extern II - May 2027 Grads - ACE/Stroke/Obs](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-may-2027-grads-ace-stroke-obs?utm_source=github&utm_medium=nurse-externship-list)**, Advocate Health, Milwaukee, WI. Nursing students who have completed Med Surg and pharmacology courses and can work 8 hours a week, for May 2027 grads. $21.85 to $32.80/hr.
 - **[Nurse Extern II - Cardiac Surgical - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-surgical-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list)**, Advocate Health, Milwaukee, WI. Nursing students who have completed Med Surg and pharmacology and can start in January 2027 for 8 hours a week. $21.85 to $32.80/hr.

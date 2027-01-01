@@ -5,6 +5,148 @@
  "note": "\"Posted on\" is the publication date. \"Apply by\" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.",
  "jobs": [
   {
+   "hospital": "Western Missouri Medical Center",
+   "job_site_down": false,
+   "title": "Nurse Extern",
+   "places": [
+    "Warrensburg, MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "who_can_apply": "Student in good standing in an accredited RN program, having finished nursing fundamentals",
+   "class_years": [],
+   "runs": "June 7 to July 31, 2027",
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/western-missouri-medical-center/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "WellSpan Health",
+   "job_site_down": false,
+   "title": "Nurse Extern - Summer 2027 - Adult Psychiatric Inpatient",
+   "places": [
+    "York, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Psych and Behavioral Health"
+   ],
+   "start": "Summer 2027",
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-adult-psychiatric-inpatient?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "University Hospitals",
+   "job_site_down": false,
+   "title": "Student Nurse - Pediatric Pulmonary",
+   "places": [
+    "Cleveland, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Pediatric"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/university-hospitals/student-nurse-pediatric-pulmonary?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "The MetroHealth System",
+   "job_site_down": false,
+   "title": "Nurse Intern-PM&R/Stroke 5N OBC - Cleveland, OH",
+   "places": [
+    "Cleveland, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Neuro"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-pm-r-stroke-5n-obc-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "The MetroHealth System",
+   "job_site_down": false,
+   "title": "Nurse Intern-Glick - 7 West - Cleveland, OH",
+   "places": [
+    "Cleveland, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-glick-7-west-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Memorial Hermann Health System",
+   "job_site_down": false,
+   "title": "Supplemental Professional Student Nurse, Ortho Trauma Acute Care (OTAC) – Days/Nights at TMC",
+   "places": [
+    "Houston, TX"
+   ],
+   "states": [
+    "TX"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Ortho"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/memorial-hermann/supplemental-professional-student-nurse-ortho-trauma-acute-care-otac-days-nights-at-tmc?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "McLeod Health",
+   "job_site_down": false,
+   "title": "Nurse Extern - Medical Surgical",
+   "places": [
+    "Little River, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Med-Surg"
+   ],
+   "start": null,
+   "apply_by": null,
+   "who_can_apply": "Nursing students who have completed a Nursing Fundamentals course",
+   "class_years": [],
+   "runs": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
    "hospital": "Marshall Health Network",
    "job_site_down": false,
    "title": "Nurse Extern - Mother Baby Unit",
@@ -23,6 +165,257 @@
    "apply_by": null,
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-mother-baby-unit?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Jefferson Health",
+   "job_site_down": false,
+   "title": "Nurse Extern - Part Time Days - Jefferson Einstein Montgomery",
+   "places": [
+    "Montgomery County, PA"
+   ],
+   "states": [
+    "PA"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/jefferson-health/nurse-extern-part-time-days-jefferson-einstein-montgomery?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Intermountain Health",
+   "job_site_down": false,
+   "title": "Student Nurse Extern Intensive Care Unit",
+   "places": [
+    "Intermountain Health St Vincent Regional Hospital"
+   ],
+   "states": [
+    "MT"
+   ],
+   "pay_per_hour": {
+    "low": 17.5,
+    "high": 17.5
+   },
+   "specialty": null,
+   "units": [
+    "ICU"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/intermountain-health/student-nurse-extern-intensive-care-unit?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Cleveland Clinic",
+   "job_site_down": false,
+   "title": "Student Nurse PRN Nursing Support - Euclid",
+   "places": [
+    "Euclid, OH"
+   ],
+   "states": [
+    "OH"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/cleveland-clinic/student-nurse-prn-nursing-support-euclid?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Broward Health",
+   "job_site_down": false,
+   "title": "Nurse Extern",
+   "places": [
+    "Fort Lauderdale, FL",
+    "Coral Springs, FL",
+    "Deerfield Beach, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/broward-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Boston Medical Center",
+   "job_site_down": false,
+   "title": "Student Nursing Assistant - MedSurg 2C (Per Diem)",
+   "places": [
+    "Brockton, MA"
+   ],
+   "states": [
+    "MA"
+   ],
+   "pay_per_hour": {
+    "low": 17.16,
+    "high": 25.51
+   },
+   "specialty": null,
+   "units": [
+    "Med-Surg"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/boston-medical-center/student-nursing-assistant-medsurg-2c-per-diem?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Boston Medical Center",
+   "job_site_down": false,
+   "title": "Student Nursing Assistant - Cardiac Telemetry 2A (Per Diem)",
+   "places": [
+    "Boston; Brockton, MA",
+    "Brockton, MA; Boston"
+   ],
+   "states": [
+    "MA"
+   ],
+   "pay_per_hour": {
+    "low": 17.16,
+    "high": 25.51
+   },
+   "specialty": null,
+   "units": [
+    "Telemetry",
+    "Cardiac"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/boston-medical-center/student-nursing-assistant-cardiac-telemetry-2a-per-diem?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Bon Secours",
+   "job_site_down": false,
+   "title": "Clinical Nursing Student - St. Francis Downtown - PRN",
+   "places": [
+    "Greenville, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/bon-secours/clinical-nursing-student-st-francis-downtown-prn?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Baptist Health Montgomery",
+   "job_site_down": false,
+   "title": "Wound Care Adv Nurse Extern PRN",
+   "places": [
+    "Baptist Medical Center South"
+   ],
+   "states": [
+    "AL"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/baptist-health-montgomery/wound-care-adv-nurse-extern-prn?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Baptist Health (Arkansas)",
+   "job_site_down": false,
+   "title": "PCT RN Student",
+   "places": [
+    "Little Rock, AR"
+   ],
+   "states": [
+    "AR"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "who_can_apply": "Actively enrolled in an accredited RN program with one semester done, and a 2.0 GPA",
+   "class_years": [],
+   "runs": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Ballad Health",
+   "job_site_down": false,
+   "title": "CNA/Nursing Assistant/Nurse Intern",
+   "places": [
+    "Kingsport, TN",
+    "Elizabethton, TN",
+    "Rogersville, TN",
+    "Bristol, TN",
+    "Abingdon, VA",
+    "Johnson City, TN",
+    "Greeneville, TN",
+    "Pennington Gap, VA"
+   ],
+   "states": [
+    "TN",
+    "VA"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "who_can_apply": "Nursing students in an ADN, BSN or LPN program who finished fundamentals in nursing and stay enrolled",
+   "class_years": [],
+   "runs": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "AdventHealth",
+   "job_site_down": false,
+   "title": "Student Nurse Tech",
+   "places": [
+    "Hinsdale, IL",
+    "Ottawa, KS",
+    "Lenexa, KS",
+    "La Grange, IL",
+    "Overland Park, KS",
+    "Glendale Heights, IL",
+    "Bolingbrook, IL",
+    "Shawnee Mission, KS",
+    "Parker, CO",
+    "Louisville, CO",
+    "Castle Rock, CO",
+    "Denver, CO",
+    "Littleton, CO"
+   ],
+   "states": [
+    "IL",
+    "KS",
+    "CO"
+   ],
+   "pay_per_hour": {
+    "low": 16.42,
+    "high": 31.01
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "who_can_apply": "Enrolled in nursing school past the first semester of Nursing Fundamentals, or graduated within a year and unlicensed",
+   "class_years": [],
+   "runs": null,
+   "posted_on": "2026-12-31",
+   "url": "https://nursingjobs.now/jobs/adventhealth/student-nurse-tech?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "WVU Medicine",
@@ -83,6 +476,44 @@
    "apply_by": null,
    "posted_on": "2026-12-30",
    "url": "https://nursingjobs.now/jobs/texas-health-resources/nurse-extern-pt-days-float-pool?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Saint Luke's Health System",
+   "job_site_down": false,
+   "title": "Nursing Intern - Orthopedics",
+   "places": [
+    "Saint Luke's Hospital | 4401 Wornall Rd | Kansas City | MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Ortho"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-orthopedics?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Saint Luke's Health System",
+   "job_site_down": false,
+   "title": "Nursing Intern - Medical Intermediate",
+   "places": [
+    "Saint Luke's Hospital | 4401 Wornall Rd | Kansas City | MO"
+   ],
+   "states": [
+    "MO"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2026-12-30",
+   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-medical-intermediate?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Penn State Health",
@@ -347,35 +778,6 @@
    "url": "https://nursingjobs.now/jobs/banner-health/nurse-extern-pcu-oncology?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Ballad Health",
-   "job_site_down": false,
-   "title": "CNA/Nursing Assistant/Nurse Intern",
-   "places": [
-    "Elizabethton, TN",
-    "Rogersville, TN",
-    "Bristol, TN",
-    "Abingdon, VA",
-    "Kingsport, TN",
-    "Johnson City, TN",
-    "Greeneville, TN",
-    "Pennington Gap, VA"
-   ],
-   "states": [
-    "TN",
-    "VA"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Nursing students in an ADN, BSN or LPN program who finished fundamentals in nursing and stay enrolled",
-   "class_years": [],
-   "runs": null,
-   "posted_on": "2026-12-30",
-   "url": "https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Trinity Health",
    "job_site_down": false,
    "title": "Temporary Nurse Apprentice Trauma Gen Surg (Nights)",
@@ -517,26 +919,6 @@
    "apply_by": null,
    "posted_on": "2026-12-29",
    "url": "https://nursingjobs.now/jobs/jefferson-health/nurse-extern-part-time-days-northeast-jefferson?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "FMOL Health",
-   "job_site_down": false,
-   "title": "Nurse Technician RN Student - Medical ICU",
-   "places": [
-    "Baton Rouge, LA"
-   ],
-   "states": [
-    "LA"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "ICU"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-29",
-   "url": "https://nursingjobs.now/jobs/fmol-health/nurse-technician-rn-student-medical-icu?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "FMOL Health",
@@ -1061,27 +1443,6 @@
    "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-emergency-department-pt-7p-4-30a?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Western Missouri Medical Center",
-   "job_site_down": false,
-   "title": "Nurse Extern",
-   "places": [
-    "Warrensburg, MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Student in good standing in an accredited RN program, having finished nursing fundamentals",
-   "class_years": [],
-   "runs": "June 7 to July 31, 2027",
-   "posted_on": "2026-12-23",
-   "url": "https://nursingjobs.now/jobs/western-missouri-medical-center/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Trinity Health",
    "job_site_down": false,
    "title": "Nurse Apprentice Neuro Surgical Trauma (Days)",
@@ -1587,29 +1948,6 @@
   {
    "hospital": "McLeod Health",
    "job_site_down": false,
-   "title": "Nurse Extern - Medical Surgical",
-   "places": [
-    "Little River, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "Med-Surg"
-   ],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Nursing students who have completed a Nursing Fundamentals course",
-   "class_years": [],
-   "runs": null,
-   "posted_on": "2026-12-22",
-   "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "McLeod Health",
-   "job_site_down": false,
    "title": "Nurse Extern - Medical",
    "places": [
     "Little River, SC"
@@ -1871,32 +2209,6 @@
    "apply_by": null,
    "posted_on": "2026-12-21",
    "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-i?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Ascension",
-   "job_site_down": false,
-   "title": "Nurse Intern Medical ICU",
-   "places": [
-    "Wichita, KS"
-   ],
-   "states": [
-    "KS"
-   ],
-   "pay_per_hour": {
-    "low": 16.95,
-    "high": 20.23
-   },
-   "specialty": null,
-   "units": [
-    "ICU"
-   ],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Accepted into or enrolled in a nursing program, starting classes within 90 days of hire; high school diploma or GED",
-   "class_years": [],
-   "runs": null,
-   "posted_on": "2026-12-21",
-   "url": "https://nursingjobs.now/jobs/ascension/nurse-intern-medical-icu?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Advocate Health",
@@ -2654,29 +2966,6 @@
    "url": "https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-casual-6015?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Jefferson Health",
-   "job_site_down": false,
-   "title": "Nurse Extern - Telemetry - FT - Day - Jefferson Einstein Philly",
-   "places": [
-    "Philadelphia, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "Telemetry"
-   ],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Nursing students enrolled in an accredited college of nursing, with fundamentals and a medical surgical clinical rotation done",
-   "class_years": [],
-   "runs": "8 weeks",
-   "posted_on": "2026-12-17",
-   "url": "https://nursingjobs.now/jobs/jefferson-health/nurse-extern-telemetry-ft-day-jefferson-einstein-philly?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Deaconess Health System",
    "job_site_down": false,
    "title": "LPN Opportunity for RN Students | PRN",
@@ -3010,29 +3299,6 @@
    "url": "https://nursingjobs.now/jobs/beloit-health-system/student-nurse-cardiac-icu?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Baptist Health (Kentucky)",
-   "job_site_down": false,
-   "title": "Summer 2027 SPICEE (Nurse Extern I) Program",
-   "places": [
-    "Lexington, KY"
-   ],
-   "states": [
-    "KY"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": "Summer 2027",
-   "apply_by": null,
-   "who_can_apply": "Senior-level nursing students from any accredited nursing school",
-   "class_years": [
-    "junior"
-   ],
-   "runs": "Starts May 17, 2027, for 10 weeks",
-   "posted_on": "2026-12-15",
-   "url": "https://nursingjobs.now/jobs/baptist-health-kentucky/summer-2027-spicee-nurse-extern-i-program?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "University of Maryland Medical System",
    "job_site_down": false,
    "title": "Student Nurse, Neurotrauma IMC",
@@ -3338,30 +3604,6 @@
    "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-med-surg-9t?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "NewYork-Presbyterian",
-   "job_site_down": false,
-   "title": "Summer Nurse Extern Full-Time | Summer Program | Rotating Shifts",
-   "places": [
-    "White Plains, NY"
-   ],
-   "states": [
-    "NY"
-   ],
-   "pay_per_hour": {
-    "low": 22,
-    "high": 26.4
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Nursing students within two semesters of finishing a BSN, with BLS",
-   "class_years": [],
-   "runs": "Starts June 7, 2027, for 9 weeks",
-   "posted_on": "2026-12-13",
-   "url": "https://nursingjobs.now/jobs/newyork-presbyterian/summer-nurse-extern-full-time-summer-program-rotating-shifts?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "WellSpan Health",
    "job_site_down": false,
    "title": "Nurse Extern - Summer 2027 - York Hospital",
@@ -3610,33 +3852,6 @@
   {
    "hospital": "Ascension",
    "job_site_down": false,
-   "title": "Nurse Intern Ortho Neuro",
-   "places": [
-    "Wichita, KS"
-   ],
-   "states": [
-    "KS"
-   ],
-   "pay_per_hour": {
-    "low": 16.95,
-    "high": 20.23
-   },
-   "specialty": null,
-   "units": [
-    "Neuro",
-    "Ortho"
-   ],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "High school graduates accepted or enrolled in a nursing program, starting classes within 90 days of hire",
-   "class_years": [],
-   "runs": null,
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/ascension/nurse-intern-ortho-neuro?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Ascension",
-   "job_site_down": false,
    "title": "Nurse Intern Observation Telemetry",
    "places": [
     "Wichita, KS"
@@ -3707,44 +3922,6 @@
    "runs": "May 17 to July 23, 2027 (10 weeks)",
    "posted_on": "2026-12-11",
    "url": "https://nursingjobs.now/jobs/advocate-health/summer-nurse-extern-2027?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "AdventHealth",
-   "job_site_down": false,
-   "title": "Student Nurse Tech",
-   "places": [
-    "Parker, CO",
-    "Louisville, CO",
-    "Castle Rock, CO",
-    "Denver, CO",
-    "Littleton, CO",
-    "La Grange, IL",
-    "Bolingbrook, IL",
-    "Hinsdale, IL",
-    "Glendale Heights, IL",
-    "Overland Park, KS",
-    "Shawnee Mission, KS",
-    "Ottawa, KS",
-    "Lenexa, KS"
-   ],
-   "states": [
-    "CO",
-    "IL",
-    "KS"
-   ],
-   "pay_per_hour": {
-    "low": 16.42,
-    "high": 31.01
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Enrolled in nursing school past the first semester of Nursing Fundamentals, or graduated within a year and unlicensed",
-   "class_years": [],
-   "runs": null,
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/adventhealth/student-nurse-tech?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Universal Health Services",
@@ -3850,34 +4027,6 @@
    "url": "https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-medical-unit-prn?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Baptist Health South Florida",
-   "job_site_down": false,
-   "title": "Nurse Intern, 4-Hope Neuro Cardiac Progressive Care, Per Diem, 7P-7A",
-   "places": [
-    "Miami, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": {
-    "low": 23.5,
-    "high": 23.5
-   },
-   "specialty": null,
-   "units": [
-    "Step-Down and PCU",
-    "Cardiac",
-    "Neuro"
-   ],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Enrolled in an ADN or BSN program in good standing, one medical-surgical clinical done, within 15 months of completing the degree",
-   "class_years": [],
-   "runs": null,
-   "posted_on": "2026-12-10",
-   "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-4-hope-neuro-cardiac-progressive-care-per-diem-7p-7a?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Aspirus Health",
    "job_site_down": false,
    "title": "Nurse Intern",
@@ -3912,29 +4061,6 @@
    "runs": "10 weeks",
    "posted_on": "2026-12-10",
    "url": "https://nursingjobs.now/jobs/aspirus/nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "WellSpan Health",
-   "job_site_down": false,
-   "title": "Summer 2027 Nurse Extern - Adult Psychiatric Inpatient",
-   "places": [
-    "York, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "Psych and Behavioral Health"
-   ],
-   "start": "Summer 2027",
-   "apply_by": null,
-   "who_can_apply": "Enrolled BSN students with two clinical semesters done and a medical-surgical rotation completed",
-   "class_years": [],
-   "runs": "May 17 to July 10, 2027 (8 weeks)",
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/wellspan-health/summer-2027-nurse-extern-adult-psychiatric-inpatient?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "UPMC",
@@ -3982,24 +4108,6 @@
    "runs": null,
    "posted_on": "2026-12-09",
    "url": "https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-program-sanford-watertown?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Saint Luke's Health System",
-   "job_site_down": false,
-   "title": "Nurse Intern - CVRU",
-   "places": [
-    "Saint Luke's East Hospital | 100 NE Saint Lukes Blvd | Lees Summit | MO"
-   ],
-   "states": [
-    "MO"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-09",
-   "url": "https://nursingjobs.now/jobs/saint-lukes-health-system/nurse-intern-cvru?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "ProMedica",
@@ -4400,32 +4508,6 @@
    "url": "https://nursingjobs.now/jobs/baptist-health-montgomery/advanced-nursing-extern-prn-neuroscience?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "University of Maryland Medical System",
-   "job_site_down": false,
-   "title": "Student Nurse, Cardiac Surgery ICU 2028 Graduate",
-   "places": [
-    "Baltimore, MD"
-   ],
-   "states": [
-    "MD"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "ICU",
-    "Cardiac"
-   ],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Currently enrolled in an accredited pre-licensure MSN, BSN or ADN program, in good standing",
-   "class_years": [
-    "junior"
-   ],
-   "runs": null,
-   "posted_on": "2026-12-07",
-   "url": "https://nursingjobs.now/jobs/university-of-maryland-medical-system/student-nurse-cardiac-surgery-icu-2028-graduate?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Orlando Health",
    "job_site_down": true,
    "title": "Summer Senior Nurse Extern Program: Orlando Health Hospitals",
@@ -4811,25 +4893,6 @@
    "runs": null,
    "posted_on": "2026-12-04",
    "url": "https://nursingjobs.now/jobs/citizens-memorial/student-nurse-apprentice?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Broward Health",
-   "job_site_down": false,
-   "title": "Nurse Extern",
-   "places": [
-    "Fort Lauderdale, FL",
-    "Deerfield Beach, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-04",
-   "url": "https://nursingjobs.now/jobs/broward-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Ascension",
@@ -6176,32 +6239,6 @@
    "url": "https://nursingjobs.now/jobs/geisinger/nursing-student-summer-externship-apply-here-for-interventional-radiology?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Atlantic Health",
-   "job_site_down": false,
-   "title": "Atlantic Health Newton & Hackettstown Medical Center 2027 Summer Nurse Externship Program",
-   "places": [
-    "Morristown, NJ"
-   ],
-   "states": [
-    "NJ"
-   ],
-   "pay_per_hour": {
-    "low": 18.5,
-    "high": 18.5
-   },
-   "specialty": null,
-   "units": [],
-   "start": "Summer 2027",
-   "apply_by": null,
-   "who_can_apply": "Junior students in a BSN program (preferred) or ADN program, with a 3.0 GPA or better",
-   "class_years": [
-    "junior"
-   ],
-   "runs": "June 8 to July 30, 2027 (8 weeks)",
-   "posted_on": "2026-11-20",
-   "url": "https://nursingjobs.now/jobs/atlantic-health/atlantic-health-newton-hackettstown-medical-center-2027-summer-nurse-externship-program?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Guthrie",
    "job_site_down": false,
    "title": "PD Student Nurse Care Partner - 5 Main - Per Diem",
@@ -6901,63 +6938,6 @@
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-icu-spring-2027-grads-st-luke-s-south-shore?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Advocate Health",
-   "job_site_down": false,
-   "title": "Nurse Extern - Tele/Observation",
-   "places": [
-    "Chicago, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay_per_hour": {
-    "low": 21.85,
-    "high": 32.8
-   },
-   "specialty": null,
-   "units": [
-    "Telemetry",
-    "Observation Unit"
-   ],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Nursing students in their final year, graduating in May 2027",
-   "class_years": [
-    "senior"
-   ],
-   "runs": null,
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-tele-observation?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Advocate Health",
-   "job_site_down": false,
-   "title": "Nurse Extern - Medical/Surgical (9 Stone)",
-   "places": [
-    "Chicago, IL"
-   ],
-   "states": [
-    "IL"
-   ],
-   "pay_per_hour": {
-    "low": 21.85,
-    "high": 32.8
-   },
-   "specialty": null,
-   "units": [
-    "Med-Surg"
-   ],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Nursing students graduating in May 2027",
-   "class_years": [
-    "senior"
-   ],
-   "runs": null,
-   "posted_on": "2026-11-17",
-   "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-medical-surgical-9-stone?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Unity Health",
    "job_site_down": false,
    "title": "Nurse Intern R, Float Pool, PRN, 6a-6p",
@@ -7299,6 +7279,29 @@
    "runs": null,
    "posted_on": "2026-11-12",
    "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-may-2027-grads-ace-stroke-obs?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Advocate Health",
+   "job_site_down": false,
+   "title": "Nurse Extern II - ICU - May 2027 Grads - Sinai",
+   "places": [
+    "Milwaukee, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "pay_per_hour": {
+    "low": 21.85,
+    "high": 32.8
+   },
+   "specialty": null,
+   "units": [
+    "ICU"
+   ],
+   "start": "May 2027",
+   "apply_by": null,
+   "posted_on": "2026-11-12",
+   "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-icu-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Advocate Health",
@@ -7989,29 +7992,6 @@
    "runs": null,
    "posted_on": "2026-11-04",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/2027-summer-student-nursing-program-st-rita-s-medical-center?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Jackson Health System",
-   "job_site_down": false,
-   "title": "Nurse Extern, Emergency Department, Per Diem, Day shift",
-   "places": [
-    "Miami, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "ER"
-   ],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Currently enrolled and in good standing in an accredited school of nursing",
-   "class_years": [],
-   "runs": null,
-   "posted_on": "2026-11-04",
-   "url": "https://nursingjobs.now/jobs/jackson-health-system/nurse-extern-emergency-department-per-diem-day-shift?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Baptist Memorial Health Care",
@@ -11009,24 +10989,6 @@
    "url": "https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-central-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "UPMC",
-   "job_site_down": false,
-   "title": "Student Nurse Internship (SNI) Program: Southwestern PA Hospitals",
-   "places": [
-    "Pittsburgh, PA"
-   ],
-   "states": [
-    "PA"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-08-12",
-   "url": "https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-southwestern-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "MUSC Health",
    "job_site_down": false,
    "title": "RN Extern (PRN) - Cardiac Observation",
@@ -11410,26 +11372,6 @@
    "runs": null,
    "posted_on": "2026-05-26",
    "url": "https://nursingjobs.now/jobs/genesis-healthcare-system/student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "The MetroHealth System",
-   "job_site_down": false,
-   "title": "Nurse Intern- Neuro Trauma Recovery Stroke 5N OBC - Cleveland, OH",
-   "places": [
-    "Cleveland, OH"
-   ],
-   "states": [
-    "OH"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "Neuro"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-05-22",
-   "url": "https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-neuro-trauma-recovery-stroke-5n-obc-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Ardent Health",

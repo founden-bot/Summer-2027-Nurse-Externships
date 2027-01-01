@@ -1,15 +1,15 @@
 ---
 title: "Nurse externships and student nurse jobs: Neuro (2027)"
-description: "21 nurse extern, nurse intern and student nurse jobs whose title names Neuro, at Advocate Health, MUSC Health, CHS (Community Health Systems) and others. Updated every day."
+description: "19 nurse extern, nurse intern and student nurse jobs whose title names Neuro, at Advocate Health, MUSC Health, CHS (Community Health Systems) and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Neuro (2027)
 
-**21 listings at 14 employers in 12 states, newest first. Updated Jan 1, 2027.**
+**19 listings at 12 employers in 11 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Neuro nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/neuro?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 29 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -17,6 +17,7 @@ Where you could work next: **[New grad Neuro nurse jobs and residencies](https:/
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| The MetroHealth System | [Nurse Intern-PM&R/Stroke 5N OBC - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-pm-r-stroke-5n-obc-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Dec 31 |
 | MUSC Health | [Nurse Scholar (Nurse Extern) - 8W Neuro Acute Care](https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-8w-neuro-acute-care?utm_source=github&utm_medium=nurse-externship-list) | UNIVERSITY HOSPITAL, SC |  |  | Dec 30 |
 | Penn State Health | [Nurse Externship Neuro/Trauma - Med Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-neuro-trauma-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp Hill, PA |  |  | Dec 28 |
 | Trinity Health | [Nurse Apprentice Neuro Surgical Trauma (Days)](https://nursingjobs.now/jobs/trinity-health/nurse-apprentice-neuro-surgical-trauma-days?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Dec 23 |
@@ -27,8 +28,6 @@ Where you could work next: **[New grad Neuro nurse jobs and residencies](https:/
 | Marshall Health Network | [Nurse Extern - 4 North Neuro](https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-4-north-neuro?utm_source=github&utm_medium=nurse-externship-list) | Huntington, WV |  |  | Dec 17 |
 | The MetroHealth System | [Nurse Intern - Neuroscience Center 6W - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-neuroscience-center-6w-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Dec 15 |
 | University of Maryland Medical System | [Student Nurse, Neurotrauma IMC](https://nursingjobs.now/jobs/university-of-maryland-medical-system/student-nurse-neurotrauma-imc?utm_source=github&utm_medium=nurse-externship-list) | Baltimore, MD |  |  | Dec 14 |
-| Ascension | [Nurse Intern Ortho Neuro](https://nursingjobs.now/jobs/ascension/nurse-intern-ortho-neuro?utm_source=github&utm_medium=nurse-externship-list) | Wichita, KS | $16.95 to $20.23/hr |  | Dec 11 |
-| Baptist Health South Florida | [Nurse Intern, 4-Hope Neuro Cardiac Progressive Care, Per Diem, 7P-7A](https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-4-hope-neuro-cardiac-progressive-care-per-diem-7p-7a?utm_source=github&utm_medium=nurse-externship-list) | Miami, FL | $23.50/hr |  | Dec 10 |
 | Baptist Health Montgomery | [Advanced Nursing Extern PRN Neuroscience](https://nursingjobs.now/jobs/baptist-health-montgomery/advanced-nursing-extern-prn-neuroscience?utm_source=github&utm_medium=nurse-externship-list) | Montgomery, AL |  |  | Dec 8 |
 | Advocate Health | [Nurse Extern II - Stroke/ACE MedSurg - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-stroke-ace-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Orthopedics Neurology - 5th Floor - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-orthopedics-neurology-5th-floor-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Paducah, KY |  |  | Nov 18 |
@@ -37,4 +36,3 @@ Where you could work next: **[New grad Neuro nurse jobs and residencies](https:/
 | Advocate Health | [Nurse Extern II - Cardiac/Neuro Med/Surg Unit - May 2027 Grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-neuro-med-surg-unit-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Grafton, WI | $21.85 to $32.80/hr |  | Nov 9 |
 | MUSC Health | [RN Extern MUSC Florence Orthopedics/Neurology/Stroke Unit - PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-orthopedics-neurology-stroke-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence, SC |  |  | Oct 20 |
 | Baptist Memorial Health Care | [Intern-Nurse II: Ortho/Neuro](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-ortho-neuro?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Oct 15 |
-| The MetroHealth System | [Nurse Intern- Neuro Trauma Recovery Stroke 5N OBC - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-neuro-trauma-recovery-stroke-5n-obc-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | May 22 |

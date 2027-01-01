@@ -1,15 +1,15 @@
 ---
 title: "Nurse externships and student nurse jobs in Ohio (2027)"
-description: "38 nurse extern, nurse intern and student nurse jobs in Ohio, at Mercy Health (Ohio and Kentucky), The MetroHealth System, Cleveland Clinic and others. Updated every day."
+description: "41 nurse extern, nurse intern and student nurse jobs in Ohio, at Mercy Health (Ohio and Kentucky), The MetroHealth System, Cleveland Clinic and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Ohio (2027)
 
-**38 listings at 12 employers, newest first. Updated Jan 1, 2027.**
+**41 listings at 12 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/ohio?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-**Open to relocating after graduation?** [Find first RN jobs by state](https://nursingjobs.now/new-grad-nurse-jobs?utm_campaign=student-to-rn&utm_content=state-OH&utm_source=github&utm_medium=nurse-externship-list#applications) and check when you need your license.
+**Graduating soon?** [Find new grad RN jobs in Ohio](https://nursingjobs.now/new-grad-nurse-jobs/ohio?firstState=OH&utm_campaign=student-to-rn&utm_content=state-OH&utm_source=github&utm_medium=nurse-externship-list#applications) and check when each employer requires a license.
 
 [Get student nurse jobs in Ohio by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=OH&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
@@ -31,6 +31,10 @@ Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursin
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| University Hospitals | [Student Nurse - Pediatric Pulmonary](https://nursingjobs.now/jobs/university-hospitals/student-nurse-pediatric-pulmonary?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Dec 31 |
+| The MetroHealth System | [Nurse Intern-PM&R/Stroke 5N OBC - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-pm-r-stroke-5n-obc-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Dec 31 |
+| The MetroHealth System | [Nurse Intern-Glick - 7 West - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-glick-7-west-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Dec 31 |
+| Cleveland Clinic | [Student Nurse PRN Nursing Support - Euclid](https://nursingjobs.now/jobs/cleveland-clinic/student-nurse-prn-nursing-support-euclid?utm_source=github&utm_medium=nurse-externship-list) | Euclid, OH |  |  | Dec 31 |
 | TriHealth | [Nurse Extern – Emergency Department](https://nursingjobs.now/jobs/trihealth/nurse-extern-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Dec 30 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Assistant (PCA) - Clinical Nursing Student - Progressive Care Unit (PCU) - West Hospital](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-assistant-pca-clinical-nursing-student-progressive-care-unit-pcu-west?utm_source=github&utm_medium=nurse-externship-list) | Green Township, OH; Cincinnati, OH |  |  | Dec 28 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Site Float Pool - The Jewish Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-site-float-pool-the-jewish-hospital?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Dec 22 |
@@ -66,6 +70,5 @@ Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursin
 | Cleveland Clinic | [Student Nurse PRN Nursing Support](https://nursingjobs.now/jobs/cleveland-clinic/student-nurse-prn-nursing-support?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Oct 1 |
 | Trinity Health | [Mount Carmel College of Nursing Student](https://nursingjobs.now/jobs/trinity-health/mount-carmel-college-of-nursing-student?utm_source=github&utm_medium=nurse-externship-list) | Columbus, OH |  |  | Jul 17 |
 | Genesis HealthCare System | [Student Nurse Intern](https://nursingjobs.now/jobs/genesis-healthcare-system/student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Zanesville, OH |  |  | May 26 |
-| The MetroHealth System | [Nurse Intern- Neuro Trauma Recovery Stroke 5N OBC - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-neuro-trauma-recovery-stroke-5n-obc-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | May 22 |
 | University Hospitals | [Registered Nurse Apprentice - Inquiry to Practice](https://nursingjobs.now/jobs/university-hospitals/registered-nurse-apprentice-inquiry-to-practice?utm_source=github&utm_medium=nurse-externship-list) | Willoughby, OH |  |  | Apr 7 |
 | Avita Health System | [PCA - Student Nurse Intern](https://nursingjobs.now/jobs/avita-health-system/pca-student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Galion, OH |  |  | Feb 6, 2026 |

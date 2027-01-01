@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Arkansas (2027)"
-description: "7 nurse extern, nurse intern and student nurse jobs in Arkansas, at Baptist Health (Arkansas), Unity Health, Arkansas Children's and others. Updated every day."
+description: "8 nurse extern, nurse intern and student nurse jobs in Arkansas, at Baptist Health (Arkansas), Unity Health, Arkansas Children's and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Arkansas (2027)
 
-**7 listings at 5 employers, newest first. Updated Jan 1, 2027.**
+**8 listings at 5 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Arkansas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/arkansas?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -19,6 +19,7 @@ Read from the hospitals' own job sites. [Arkansas on NursingJobs.Now](https://nu
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Baptist Health (Arkansas) | [PCT RN Student](https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student?utm_source=github&utm_medium=nurse-externship-list) | Little Rock, AR |  |  | Dec 31 |
 | Baptist Health (Arkansas) | [PCT RN Student IHA - LRPCT Resource Team](https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student-iha-lrpct-resource-team?utm_source=github&utm_medium=nurse-externship-list) | Little Rock, AR |  |  | Dec 28 |
 | Unity Health | [Nurse Intern L, 6p-6a, PRN, Float Pool](https://nursingjobs.now/jobs/unity-health/nurse-intern-l-6p-6a-prn-float-pool?utm_source=github&utm_medium=nurse-externship-list) | AR |  |  | Dec 21 |
 | Encompass Health | [Nurse Extern](https://nursingjobs.now/jobs/encompass-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Fayetteville, AR; Hot Springs, AR |  |  | Dec 21 |

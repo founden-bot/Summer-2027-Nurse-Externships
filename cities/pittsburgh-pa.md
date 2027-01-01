@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Pittsburgh, PA (2027)"
-description: "8 nurse extern, nurse intern and student nurse jobs in Pittsburgh, Pennsylvania, at UPMC. Updated every day."
+description: "7 nurse extern, nurse intern and student nurse jobs in Pittsburgh, Pennsylvania, at UPMC. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Pittsburgh, PA (2027)
 
-**8 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**7 listings at 1 employer, newest first. Updated Jan 1, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -24,4 +24,3 @@ description: "8 nurse extern, nurse intern and student nurse jobs in Pittsburgh,
 | UPMC | [Student Nurse Internship (SNI) Program: West Central PA Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-west-central-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | **Mar 15** | Aug 14 |
 | UPMC | [Student Nurse Internship (SNI) Program: Northwestern PA & Western NY Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-northwestern-pa-western-ny-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | **Mar 15** | Aug 14 |
 | UPMC | [Student Nurse Internship (SNI) Program: Central PA Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-central-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | **Mar 15** | Aug 14 |
-| UPMC | [Student Nurse Internship (SNI) Program: Southwestern PA Hospitals](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-southwestern-pa-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  |  | Aug 12 |

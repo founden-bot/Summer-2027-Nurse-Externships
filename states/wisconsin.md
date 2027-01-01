@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Wisconsin (2027)"
-description: "54 nurse extern, nurse intern and student nurse jobs in Wisconsin, at Advocate Health, Froedtert South, Ascension and others. Updated every day."
+description: "55 nurse extern, nurse intern and student nurse jobs in Wisconsin, at Advocate Health, Froedtert South, Ascension and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Wisconsin (2027)
 
-**54 listings at 14 employers, newest first. Updated Jan 1, 2027.**
+**55 listings at 14 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -19,7 +19,6 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 
 [Wisconsin deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list) · [Save Wisconsin dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=WI&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[Mayo Clinic Health System](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#mayo-clinic-wisconsin-externship-2026-11-02)**, La Crosse and Eau Claire, WI. Open now, apply by Dec 31, 2026. Starts June 2, 2027.
 - **[UW Health](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#uw-health-externship-2026-11-23)**, Madison, WI. Open now, apply by Jan 4, 2027. Starts June 1, 2027.
 - **[UnityPoint Health - Meriter](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#unitypoint-health-externship-2026-11-09)**, Madison, WI. Scheduled for Nov 9, 2026 to Jan 10, 2027. Check application availability. Starts May 25, 2027.
 - **[VA Milwaukee](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#va-milwaukee-externship-2027-02-14)**, Milwaukee, WI. Apply by Feb 14, 2027. Starts early June 2027.
@@ -68,6 +67,7 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 | Ascension | [Nurse Intern ICU](https://nursingjobs.now/jobs/ascension/nurse-intern-icu?utm_source=github&utm_medium=nurse-externship-list) | Mequon, WI | $17.84 to $21.29/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Med Surg Ortho May 2027 Grads - Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-med-surg-ortho-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - May 2027 Grads - ACE/Stroke/Obs](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-may-2027-grads-ace-stroke-obs?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
+| Advocate Health | [Nurse Extern II - ICU - May 2027 Grads - Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-icu-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Cardiac Surgical - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-surgical-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Cardiac Medical Telemetry - May 2027 Grads - Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-medical-telemetry-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Cardiac - Advanced Heart Failure - May 2027 Grads - St . Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-advanced-heart-failure-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |

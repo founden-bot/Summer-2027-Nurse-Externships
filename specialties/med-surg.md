@@ -5,7 +5,7 @@ description: "54 nurse extern, nurse intern and student nurse jobs whose title n
 
 # Nurse externships and student nurse jobs: Med-Surg (2027)
 
-**54 listings at 22 employers in 19 states, newest first. Updated Jan 1, 2027.**
+**54 listings at 23 employers in 19 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
@@ -17,12 +17,13 @@ Where you could work next: **[New grad Med-Surg nurse jobs and residencies](http
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| McLeod Health | [Nurse Extern - Medical Surgical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 31 |
+| Boston Medical Center | [Student Nursing Assistant - MedSurg 2C (Per Diem)](https://nursingjobs.now/jobs/boston-medical-center/student-nursing-assistant-medsurg-2c-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Brockton, MA | $17.16 to $25.51/hr |  | Dec 31 |
 | Penn State Health | [Nurse Externship - Inpatient Nursing MED/SURG 1](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-inpatient-nursing-med-surg-1?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
 | Penn State Health | [Nurse Externship - IP Nurs Med/Surg 2](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-ip-nurs-med-surg-2?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
 | Penn State Health | [Nurse Externship Surgical Telemetry - Med/Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-surgical-telemetry-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp Hill, PA |  |  | Dec 28 |
 | Penn State Health | [Nurse Externship Neuro/Trauma - Med Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-neuro-trauma-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp Hill, PA |  |  | Dec 28 |
 | Denver Health | [Nursing Extern 1 (NE1) - Acute Care - Med/Surg/Tele](https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-acute-care-med-surg-tele?utm_source=github&utm_medium=nurse-externship-list) | Denver, CO | $26/hr |  | Dec 24 |
-| McLeod Health | [Nurse Extern - Medical Surgical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 22 |
 | CHS (Community Health Systems) | [Nurse Intern Neuro Med/Surg Nights](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-nights?utm_source=github&utm_medium=nurse-externship-list) | Naples, FL |  |  | Dec 18 |
 | CHS (Community Health Systems) | [Nurse Intern Neuro Med/Surg Days](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-days?utm_source=github&utm_medium=nurse-externship-list) | Naples, FL |  |  | Dec 18 |
 | Mercyhealth | [Student Nurse Intern, Med-Surg - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | Freeport, IL | $17.34/hr |  | Dec 14 |
@@ -49,7 +50,6 @@ Where you could work next: **[New grad Med-Surg nurse jobs and residencies](http
 | Advocate Health | [Nurse Extern II - 11LM Med/Surg Tele - Spring 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-11lm-med-surg-tele-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - MedSurg4 - Spring 2027 - Aurora Baycare](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg4-spring-2027-aurora-baycare?utm_source=github&utm_medium=nurse-externship-list) | Green Bay, WI | $21.85 to $32.80/hr |  | Nov 17 |
 | Advocate Health | [Nurse Extern II - MedSurg Ortho- Spring 2027 Grads - Aurora Baycare](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg-ortho-spring-2027-grads-aurora-baycare?utm_source=github&utm_medium=nurse-externship-list) | Green Bay, WI | $21.85 to $32.80/hr |  | Nov 17 |
-| Advocate Health | [Nurse Extern - Medical/Surgical (9 Stone)](https://nursingjobs.now/jobs/advocate-health/nurse-extern-medical-surgical-9-stone?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $21.85 to $32.80/hr |  | Nov 17 |
 | Advocate Health | [Nurse Extern II - Med Surg Ortho May 2027 Grads - Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-med-surg-ortho-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Universal Health Services (Check availability) | [Student Nurse Med-Surg 4NT Per Diem Nights MMH](https://nursingjobs.now/jobs/universal-health-services/student-nurse-med-surg-4nt-per-diem-nights-mmh?utm_source=github&utm_medium=nurse-externship-list) | Bradenton, FL |  |  | Nov 11 |
 | Care New England (Check availability) | [Student Nurse Intern, Medical Surgical Unit](https://nursingjobs.now/jobs/care-new-england/student-nurse-intern-medical-surgical-unit?utm_source=github&utm_medium=nurse-externship-list) | Warwick, RI |  |  | Nov 11 |

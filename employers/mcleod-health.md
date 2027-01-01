@@ -15,8 +15,8 @@ Read from its own job site. [McLeod Health on NursingJobs.Now](https://nursingjo
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| McLeod Health | [Nurse Extern - Medical Surgical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 31 |
 | McLeod Health | [Nurse Extern - Intermediate Intensive Care Unit (INCU) - PRN](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-intermediate-intensive-care-unit-incu-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence, SC |  |  | Dec 23 |
-| McLeod Health | [Nurse Extern - Medical Surgical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 22 |
 | McLeod Health | [Nurse Extern - Medical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 22 |
 | McLeod Health | [Nurse Extern (PRN) 4th Nursing/Routine](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-prn-4th-nursing-routine?utm_source=github&utm_medium=nurse-externship-list) | Loris, SC |  |  | Dec 18 |
 | McLeod Health | [Nurse Extern (FT) Medical Intensive Care Unit (MICU)](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-ft-medical-intensive-care-unit-micu?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 8 |

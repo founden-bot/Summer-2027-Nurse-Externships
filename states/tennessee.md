@@ -29,7 +29,7 @@ Before you sign: [what Tennessee law lets an employer ask back from a nurse who 
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Ballad Health | [CNA/Nursing Assistant/Nurse Intern](https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Elizabethton, TN; Rogersville, TN; Bristol, TN; Kingsport, TN; Johnson City, TN; Greeneville, TN |  |  | Dec 30 |
+| Ballad Health | [CNA/Nursing Assistant/Nurse Intern](https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Kingsport, TN; Elizabethton, TN; Rogersville, TN; Bristol, TN; Johnson City, TN; Greeneville, TN |  |  | Dec 31 |
 | Baptist Memorial Health Care | [Intern-Nurse II 3 East](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-3-east?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Dec 29 |
 | LifePoint Health | [Nurse Extern (RN) PRN](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern-rn-prn?utm_source=github&utm_medium=nurse-externship-list) | Lawrenceburg, TN |  |  | Dec 28 |
 | Erlanger Health | [Nurse Tech East Wing 3 PRN \* Nursing Student in the last year of Nursing School\*](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-east-wing-3-prn-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list) | Erlanger East Chattanooga, TN |  |  | Dec 24 |

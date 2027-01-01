@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs: Ortho (2027)"
-description: "20 nurse extern, nurse intern and student nurse jobs whose title names Ortho, at Advocate Health, MUSC Health, Universal Health Services and others. Updated every day."
+description: "21 nurse extern, nurse intern and student nurse jobs whose title names Ortho, at Advocate Health, MUSC Health, Universal Health Services and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Ortho (2027)
 
-**20 listings at 11 employers in 10 states, newest first. Updated Jan 1, 2027.**
+**21 listings at 13 employers in 11 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
@@ -17,11 +17,12 @@ Where you could work next: **[New grad Ortho nurse jobs and residencies](https:/
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Memorial Hermann Health System | [Supplemental Professional Student Nurse, Ortho Trauma Acute Care (OTAC) – Days/Nights at TMC](https://nursingjobs.now/jobs/memorial-hermann/supplemental-professional-student-nurse-ortho-trauma-acute-care-otac-days-nights-at-tmc?utm_source=github&utm_medium=nurse-externship-list) | Houston, TX |  |  | Dec 31 |
+| Saint Luke's Health System | [Nursing Intern - Orthopedics](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-orthopedics?utm_source=github&utm_medium=nurse-externship-list) | Kansas City, MO |  |  | Dec 30 |
 | UPMC | [Casual Patient Care Technician/Nursing Student - Ortho Trauma (UPMC Presbyterian/9N)](https://nursingjobs.now/jobs/upmc/casual-patient-care-technician-nursing-student-ortho-trauma-upmc-presbyterian-9n?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA | $20.80 to $31.94/hr |  | Dec 28 |
 | Erlanger Health | [Nurse Tech 1 NW6 Ortho/Trauma Neurosurgical PRN Nights Nursing Student in the last year of Nursing School](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-nw6-ortho-trauma-neurosurgical-prn-nights-nursing-student-in-the-last-year?utm_source=github&utm_medium=nurse-externship-list) | Chattanooga, TN |  |  | Dec 23 |
 | MUSC Health | [Nurse Scholar (Nurse Extern) - 10E Orthopedics](https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-10e-orthopedics?utm_source=github&utm_medium=nurse-externship-list) | UNIVERSITY HOSPITAL, SC |  |  | Dec 18 |
 | CHS (Community Health Systems) | [Nurse Intern Ortho](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-ortho?utm_source=github&utm_medium=nurse-externship-list) | Gadsden, AL |  |  | Dec 18 |
-| Ascension | [Nurse Intern Ortho Neuro](https://nursingjobs.now/jobs/ascension/nurse-intern-ortho-neuro?utm_source=github&utm_medium=nurse-externship-list) | Wichita, KS | $16.95 to $20.23/hr |  | Dec 11 |
 | Advocate Health | [Nurse Extern II: 11ST Ortho Spine Joint Surgical - Spring 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-11st-ortho-spine-joint-surgical-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - Ortho MedSurg - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-ortho-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Universal Health Services (Check availability) | [Student Nurse (SNAP) Orthopedics and General Surgery Part Time Nights](https://nursingjobs.now/jobs/universal-health-services/student-nurse-snap-orthopedics-and-general-surgery-part-time-nights?utm_source=github&utm_medium=nurse-externship-list) | Bradenton, FL |  |  | Nov 18 |

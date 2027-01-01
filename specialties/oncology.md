@@ -9,7 +9,7 @@ description: "13 nurse extern, nurse intern and student nurse jobs whose title n
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Oncology nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/oncology?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 26 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Oncology nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/oncology?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 25 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

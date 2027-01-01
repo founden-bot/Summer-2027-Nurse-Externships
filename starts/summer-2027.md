@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs starting Summer 2027"
-description: "41 nurse extern, nurse intern and student nurse jobs whose title names Summer 2027, at WellSpan Health, Advocate Health, Bon Secours and others. Updated every day."
+description: "39 nurse extern, nurse intern and student nurse jobs whose title names Summer 2027, at WellSpan Health, Advocate Health, Bon Secours and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs starting Summer 2027
 
-**41 listings at 26 employers, newest first. Updated Jan 1, 2027.**
+**39 listings at 24 employers, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names this start are here. Many postings leave the date out of the title.
 
@@ -15,25 +15,23 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| WellSpan Health | [Nurse Extern - Summer 2027 - Adult Psychiatric Inpatient](https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-adult-psychiatric-inpatient?utm_source=github&utm_medium=nurse-externship-list) | York, PA |  |  | Dec 31 |
 | Mount Sinai Health System | [2027 Summer Student Nurse Intern - Mount Sinai Health System](https://nursingjobs.now/jobs/mount-sinai-health-system/2027-summer-student-nurse-intern-mount-sinai-health-system?utm_source=github&utm_medium=nurse-externship-list) | NY |  |  | Dec 28 |
 | Scottish Rite for Children | [2027 Summer Nurse Extern Program](https://nursingjobs.now/jobs/scottish-rite-for-children/2027-summer-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | Dallas, TX |  | **Feb 10** | Dec 23 |
 | WVU Medicine | [Nurse Extern-Summer 2027](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Parkersburg, WV; Oakland, MD; Keyser, WV |  |  | Dec 22 |
 | WVU Medicine | [UHC-Nurse Externship Summer of 2027](https://nursingjobs.now/jobs/wvu-medicine/uhc-nurse-externship-summer-of-2027?utm_source=github&utm_medium=nurse-externship-list) | Bridgeport, WV |  |  | Dec 21 |
 | The University of Kansas Health System | [Nursing Extern - Summer 2027](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/nursing-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Kansas City, KS |  |  | Dec 20 |
 | ThedaCare | [Summer 2027 Nurse Externship](https://nursingjobs.now/jobs/thedacare/summer-2027-nurse-externship?utm_source=github&utm_medium=nurse-externship-list) | WI |  |  | Dec 17 |
-| Baptist Health (Kentucky) | [Summer 2027 SPICEE (Nurse Extern I) Program](https://nursingjobs.now/jobs/baptist-health-kentucky/summer-2027-spicee-nurse-extern-i-program?utm_source=github&utm_medium=nurse-externship-list) | Lexington, KY |  |  | Dec 15 |
 | Mercy | [Mercy Hospital Springfield Nurse Externship Summer 2027](https://nursingjobs.now/jobs/mercy/mercy-hospital-springfield-nurse-externship-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Springfield, MO |  | **Feb 15** | Dec 14 |
 | Hospital Sisters Health System | [RN Residency and Nurse Extern II - Summer 2027 Grads](https://nursingjobs.now/jobs/hospital-sisters-health-system/rn-residency-and-nurse-extern-ii-summer-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Decatur, IL; Springfield, IL; Shelbyville, IL; Effingham, IL; Litchfield, IL; Breese, IL; O'Fallon, IL; Highland, IL; Greenville, IL | $19 to $51/hr |  | Dec 14 |
 | WellSpan Health | [Nurse Extern - Summer 2027 - York Hospital](https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-york-hospital?utm_source=github&utm_medium=nurse-externship-list) | York, PA |  |  | Dec 11 |
 | Northwestern Medicine | [Student Nurse Intern Program - Summer 2027](https://nursingjobs.now/jobs/northwestern-medicine/student-nurse-intern-program-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL |  | **Jan 15** | Dec 11 |
 | Northwestern Medicine | [Student Nurse Extern Program - Summer 2027](https://nursingjobs.now/jobs/northwestern-medicine/student-nurse-extern-program-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL |  | **Jan 15** | Dec 11 |
-| WellSpan Health | [Summer 2027 Nurse Extern - Adult Psychiatric Inpatient](https://nursingjobs.now/jobs/wellspan-health/summer-2027-nurse-extern-adult-psychiatric-inpatient?utm_source=github&utm_medium=nurse-externship-list) | York, PA |  |  | Dec 9 |
 | Sanford Health | [Student Nurse Internship, Summer 2027: Minocqua, WI](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-summer-2027-minocqua-wi?utm_source=github&utm_medium=nurse-externship-list) | Minocqua, WI |  |  | Dec 3 |
 | Bon Secours | [2027 Summer Student Nursing Program - Hampton Roads](https://nursingjobs.now/jobs/bon-secours/2027-summer-student-nursing-program-hampton-roads?utm_source=github&utm_medium=nurse-externship-list) | Portsmouth, VA | $17.25 to $25.87/hr |  | Dec 2 |
 | AtlantiCare | [Nurse Extern - Summer 2027](https://nursingjobs.now/jobs/atlanticare/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Galloway Township, NJ; Atlantic City, NJ | $20/hr |  | Nov 30 |
 | VCU Health | [Nurse Extern - Summer 2027 - Community Memorial Hospital (CMH)](https://nursingjobs.now/jobs/vcu-health/nurse-extern-summer-2027-community-memorial-hospital-cmh?utm_source=github&utm_medium=nurse-externship-list) | South Hill, VA |  |  | Nov 20 |
 | Northeast Georgia Health System | [Patient Care Tech - PCT Scholar Summer 2027- Nursing Students at Georgia Gwinnett College GGC](https://nursingjobs.now/jobs/northeast-georgia-health-system/patient-care-tech-pct-scholar-summer-2027-nursing-students-at-georgia-gwinnett-college-ggc?utm_source=github&utm_medium=nurse-externship-list) | GA |  |  | Nov 20 |
-| Atlantic Health | [Atlantic Health Newton & Hackettstown Medical Center 2027 Summer Nurse Externship Program](https://nursingjobs.now/jobs/atlantic-health/atlantic-health-newton-hackettstown-medical-center-2027-summer-nurse-externship-program?utm_source=github&utm_medium=nurse-externship-list) | Morristown, NJ | $18.50/hr |  | Nov 20 |
 | Mercy Health (Ohio and Kentucky) | [2027 Summer Student Nursing Program - Cincinnati Market](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/2027-summer-student-nursing-program-cincinnati-market?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Nov 17 |
 | Hospital Sisters Health System | [Registered Nurse (RN)/Nurse Extern II - Spring/Summer 2027 New Graduates](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-nurse-extern-ii-spring-summer-2027-new-graduates?utm_source=github&utm_medium=nurse-externship-list) | Green Bay, WI; Sheboygan, WI | $37.50 to $56.50/hr |  | Nov 12 |
 | Bon Secours | [2027 Summer Student Nursing Program - Greenville Market](https://nursingjobs.now/jobs/bon-secours/2027-summer-student-nursing-program-greenville-market?utm_source=github&utm_medium=nurse-externship-list) | Greenville, SC |  |  | Nov 9 |

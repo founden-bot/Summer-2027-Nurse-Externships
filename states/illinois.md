@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Illinois (2027)"
-description: "29 nurse extern, nurse intern and student nurse jobs in Illinois, at Mercyhealth, Hospital Sisters Health System, Advocate Health and others. Updated every day."
+description: "27 nurse extern, nurse intern and student nurse jobs in Illinois, at Mercyhealth, Hospital Sisters Health System, Ascension and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Illinois (2027)
 
-**29 listings at 17 employers, newest first. Updated Jan 1, 2027.**
+**27 listings at 16 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -34,6 +34,7 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| AdventHealth | [Student Nurse Tech](https://nursingjobs.now/jobs/adventhealth/student-nurse-tech?utm_source=github&utm_medium=nurse-externship-list) | Hinsdale, IL; La Grange, IL; Glendale Heights, IL; Bolingbrook, IL | $16.42 to $31.01/hr |  | Dec 31 |
 | SSM Health | [Nurse Extern - Cardiac Stepdown Unit](https://nursingjobs.now/jobs/ssm-health/nurse-extern-cardiac-stepdown-unit?utm_source=github&utm_medium=nurse-externship-list) | Mount Vernon, IL | $18/hr |  | Dec 23 |
 | Blessing Hospital | [Certified Nursing Assistant (CNA)/ Student Nursing Assistant (SNA)](https://nursingjobs.now/jobs/blessing-hospital/certified-nursing-assistant-cna-student-nursing-assistant-sna?utm_source=github&utm_medium=nurse-externship-list) | Quincy, IL | $18.16 to $24.52/hr |  | Dec 23 |
 | Silver Cross Hospital | [Student Nurse Assistant](https://nursingjobs.now/jobs/silver-cross-hospital/student-nurse-assistant?utm_source=github&utm_medium=nurse-externship-list) | New Lenox, IL | $20/hr |  | Dec 21 |
@@ -46,7 +47,6 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 | Hospital Sisters Health System | [Nurse Extern I](https://nursingjobs.now/jobs/hospital-sisters-health-system/nurse-extern-i?utm_source=github&utm_medium=nurse-externship-list) | Springfield, IL; Effingham, IL; Litchfield, IL; Decatur, IL; Highland, IL; Greenville, IL; Breese, IL; O'Fallon, IL | $18 to $25.20/hr |  | Dec 14 |
 | Northwestern Medicine | [Student Nurse Intern Program - Summer 2027](https://nursingjobs.now/jobs/northwestern-medicine/student-nurse-intern-program-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL |  | **Jan 15** | Dec 11 |
 | Northwestern Medicine | [Student Nurse Extern Program - Summer 2027](https://nursingjobs.now/jobs/northwestern-medicine/student-nurse-extern-program-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL |  | **Jan 15** | Dec 11 |
-| AdventHealth | [Student Nurse Tech](https://nursingjobs.now/jobs/adventhealth/student-nurse-tech?utm_source=github&utm_medium=nurse-externship-list) | La Grange, IL; Bolingbrook, IL; Hinsdale, IL; Glendale Heights, IL | $16.42 to $31.01/hr |  | Dec 11 |
 | Mercyhealth | [Student Nurse Intern, Telemetry - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-telemetry-prn?utm_source=github&utm_medium=nurse-externship-list) | Freeport, IL | $17.34/hr |  | Dec 9 |
 | Shirley Ryan AbilityLab | [Nursing Student/PCT - Nursing Flex Staff, Registry](https://nursingjobs.now/jobs/shirley-ryan-abilitylab/nursing-student-pct-nursing-flex-staff-registry?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $25/hr |  | Dec 8 |
 | Mercyhealth | [Student Nurse Intern, ICU - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-icu-prn?utm_source=github&utm_medium=nurse-externship-list) | Freeport, IL | $17.34/hr |  | Dec 7 |
@@ -56,8 +56,6 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 | SSM Health | [Nurse Extern - Telemetry](https://nursingjobs.now/jobs/ssm-health/nurse-extern-telemetry?utm_source=github&utm_medium=nurse-externship-list) | Centralia, IL | $18/hr |  | Nov 30 |
 | Saint Anthony Hospital | [Student Nurse Extern I](https://nursingjobs.now/jobs/saint-anthony-hospital/student-nurse-extern-i?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL |  |  | Nov 25 |
 | Shirley Ryan AbilityLab | [Summer Nurse Intern](https://nursingjobs.now/jobs/shirley-ryan-abilitylab/summer-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL |  |  | Nov 23 |
-| Advocate Health | [Nurse Extern - Tele/Observation](https://nursingjobs.now/jobs/advocate-health/nurse-extern-tele-observation?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $21.85 to $32.80/hr |  | Nov 17 |
-| Advocate Health | [Nurse Extern - Medical/Surgical (9 Stone)](https://nursingjobs.now/jobs/advocate-health/nurse-extern-medical-surgical-9-stone?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $21.85 to $32.80/hr |  | Nov 17 |
 | UW Health | [Professional Student Nurse Intern](https://nursingjobs.now/jobs/uw-health/professional-student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Rockford, IL | $18/hr |  | Nov 1 |
 | OSF HealthCare (Check availability) | [Summer Nurse Intern](https://nursingjobs.now/jobs/osf-healthcare/summer-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Peoria, IL; Dixon, IL; Mendota, IL; Bloomington, IL; Danville, IL; Rockford, IL; Kewanee, IL; Ottawa, IL; Galesburg, IL; Peru, IL; Monmouth, IL; Princeton, IL | $20/hr |  | Oct 19 |
 | Blessing Hospital | [Nurse Intern](https://nursingjobs.now/jobs/blessing-hospital/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Quincy, IL |  | **Mar 1** | Sep 24 |

@@ -1,15 +1,15 @@
 ---
 title: "Nurse externships and student nurse jobs in Alabama (2027)"
-description: "11 nurse extern, nurse intern and student nurse jobs in Alabama, at Baptist Health Montgomery, CHS (Community Health Systems), UAB Medicine and others. Updated every day."
+description: "12 nurse extern, nurse intern and student nurse jobs in Alabama, at Baptist Health Montgomery, CHS (Community Health Systems), UAB Medicine and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Alabama (2027)
 
-**11 listings at 4 employers, newest first. Updated Jan 1, 2027.**
+**12 listings at 4 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Alabama on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/alabama?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-**Open to relocating after graduation?** [Find first RN jobs by state](https://nursingjobs.now/new-grad-nurse-jobs?utm_campaign=student-to-rn&utm_content=state-AL&utm_source=github&utm_medium=nurse-externship-list#applications) and check when you need your license.
+**Graduating soon?** [Find new grad RN jobs in Alabama](https://nursingjobs.now/new-grad-nurse-jobs/alabama?firstState=AL&utm_campaign=student-to-rn&utm_content=state-AL&utm_source=github&utm_medium=nurse-externship-list#applications) and check when each employer requires a license.
 
 [Get student nurse jobs in Alabama by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=AL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
@@ -19,6 +19,7 @@ Read from the hospitals' own job sites. [Alabama on NursingJobs.Now](https://nur
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Baptist Health Montgomery | [Wound Care Adv Nurse Extern PRN](https://nursingjobs.now/jobs/baptist-health-montgomery/wound-care-adv-nurse-extern-prn?utm_source=github&utm_medium=nurse-externship-list) | Montgomery, AL |  |  | Dec 31 |
 | CHS (Community Health Systems) | [Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL |  |  | Dec 23 |
 | CHS (Community Health Systems) | [PT Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/pt-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Foley, AL |  |  | Dec 18 |
 | CHS (Community Health Systems) | [Nurse Intern Ortho](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-ortho?utm_source=github&utm_medium=nurse-externship-list) | Gadsden, AL |  |  | Dec 18 |

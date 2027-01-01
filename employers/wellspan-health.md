@@ -15,8 +15,8 @@ Read from its own job site. [WellSpan Health on NursingJobs.Now](https://nursing
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| WellSpan Health | [Nurse Extern - Summer 2027 - Adult Psychiatric Inpatient](https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-adult-psychiatric-inpatient?utm_source=github&utm_medium=nurse-externship-list) | York, PA |  |  | Dec 31 |
 | WellSpan Health | [Nurse Extern - Summer 2027 - York Hospital](https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-york-hospital?utm_source=github&utm_medium=nurse-externship-list) | York, PA |  |  | Dec 11 |
-| WellSpan Health | [Summer 2027 Nurse Extern - Adult Psychiatric Inpatient](https://nursingjobs.now/jobs/wellspan-health/summer-2027-nurse-extern-adult-psychiatric-inpatient?utm_source=github&utm_medium=nurse-externship-list) | York, PA |  |  | Dec 9 |
 | WellSpan Health | [Nurse Extern - Summer 2027 - Surgery & Rehabilitation Hospital](https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-surgery-rehabilitation-hospital?utm_source=github&utm_medium=nurse-externship-list) | Ephrata, PA |  |  | Oct 12 |
 | WellSpan Health | [Nurse Extern - Summer 2027 - Evangelical Community Hospital](https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-evangelical-community-hospital?utm_source=github&utm_medium=nurse-externship-list) | Lewisburg, PA |  |  | Oct 12 |
 | WellSpan Health | [Summer 2027 Nurse Extern - Behavioral Health](https://nursingjobs.now/jobs/wellspan-health/summer-2027-nurse-extern-behavioral-health?utm_source=github&utm_medium=nurse-externship-list) | Lebanon, PA |  |  | Oct 8 |

@@ -7,7 +7,7 @@ description: "10 nurse extern, nurse intern and student nurse jobs at Marshall H
 
 **10 listings, newest first. Updated Jan 1, 2027.**
 
-Read from its own job site. [Marshall Health Network on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/marshall-health-network?utm_source=github&utm_medium=nurse-externship-list).
+Read from its own job site. [Marshall Health Network on NursingJobs.Now](https://nursingjobs.now/employers/marshall-health-network?utm_source=github&utm_medium=nurse-externship-list).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

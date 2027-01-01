@@ -1,15 +1,15 @@
 ---
 title: "Nurse externships and student nurse jobs: ER (2027)"
-description: "17 nurse extern, nurse intern and student nurse jobs whose title names ER, at GBMC HealthCare, Baptist Health Montgomery, Baptist Health South Florida and others. Updated every day."
+description: "16 nurse extern, nurse intern and student nurse jobs whose title names ER, at GBMC HealthCare, Baptist Health Montgomery, Baptist Health South Florida and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: ER (2027)
 
-**17 listings at 15 employers in 9 states, newest first. Updated Jan 1, 2027.**
+**16 listings at 14 employers in 9 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad ER nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/emergency?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 32 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad ER nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/emergency?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 33 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -28,7 +28,6 @@ Where you could work next: **[New grad ER nurse jobs and residencies](https://nu
 | UF Health (Check availability) | [Nurse Intern II / ED / PRN](https://nursingjobs.now/jobs/uf-health/nurse-intern-ii-ed-prn?utm_source=github&utm_medium=nurse-externship-list) | Jacksonville, FL |  |  | Nov 25 |
 | GBMC HealthCare | [Emergency Department Nursing Student PRN 1p-1a](https://nursingjobs.now/jobs/gbmc-healthcare/emergency-department-nursing-student-prn-1p-1a?utm_source=github&utm_medium=nurse-externship-list) | Baltimore, MD | $16.57 to $23.67/hr |  | Nov 25 |
 | University Hospitals | [Student Nurse - TPMC ED](https://nursingjobs.now/jobs/university-hospitals/student-nurse-tpmc-ed?utm_source=github&utm_medium=nurse-externship-list) | Concord Township, OH |  |  | Nov 10 |
-| Jackson Health System | [Nurse Extern, Emergency Department, Per Diem, Day shift](https://nursingjobs.now/jobs/jackson-health-system/nurse-extern-emergency-department-per-diem-day-shift?utm_source=github&utm_medium=nurse-externship-list) | Miami, FL |  |  | Nov 4 |
 | UVA Health | [Nurse Extern- Emergency Department](https://nursingjobs.now/jobs/uva-health/nurse-extern-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Culpeper, VA; Manassas, VA; Haymarket, VA | $17.28/hr | **Jan 15** | Nov 2 |
 | Baptist Health Montgomery | [Advanced Nursing Extern PRN (As Needed) Emergency Department](https://nursingjobs.now/jobs/baptist-health-montgomery/advanced-nursing-extern-prn-as-needed-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Prattville, AL |  |  | Oct 7 |
 | ScionHealth | [Nurse Extern - ER PRN Nights](https://nursingjobs.now/jobs/scionhealth/nurse-extern-er-prn-nights?utm_source=github&utm_medium=nurse-externship-list) | Hartsville, SC |  |  | Sep 17 |
