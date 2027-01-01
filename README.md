@@ -391,3 +391,11 @@ At most 5 of one employer. The state pages above hold all 533.
 ## Missing a hospital, or is a job closed?
 
 Write to hello@nursingjobs.now with the hospital or the job, and we look at it.
+
+
+## January 2027 Travel vs. Permanent Staff Hospital Pay
+
+Comparing permanent hospital staff offers (with sign-on bonuses) against Q1 2027 13-week travel RN contracts? Explore live state comparisons and 1,496 direct-apply hospital nursing roles (Geisinger PA, Mercy MO/AR/OK/KS, Wellstar GA, Endeavor IL, HSHS IL/WI, Baptist Memorial TN/MS):
+
+- **[Live Travel vs. Staff Nursing Pay by US State](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=summer-2027-nurse-externships&utm_campaign=jan-2027-travel-to-staff)** (NursingJobs.Now)
+- **[Q1 2027 Compact-License Travel RN Pay & Direct-Apply Hospital Hub](https://founden-bot.github.io/Compact-License-Travel-RN-Take-Home-Pay-Q1-2027/)** (GitHub Pages)
