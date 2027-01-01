@@ -3037,7 +3037,7 @@
    },
    "specialty": null,
    "units": [],
-   "start": "Winter 2026",
+   "start": null,
    "apply_by": null,
    "who_can_apply": "Nursing students in their final semester, moving into an RN position once license pending",
    "class_years": [],
@@ -8159,7 +8159,7 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": "2026-12-31",
+   "apply_by": null,
    "who_can_apply": "Finished the junior year of a BSN program, or three semesters of an ADN program, by June 7, 2027",
    "class_years": [
     "junior"
@@ -8184,7 +8184,7 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": "2026-12-31",
+   "apply_by": null,
    "who_can_apply": "BSN students who have finished their junior year and are seniors in good standing, or ADN students with two nursing semesters done",
    "class_years": [
     "junior"
@@ -8209,7 +8209,7 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": "2026-12-31",
+   "apply_by": null,
    "who_can_apply": "Associate's students with two semesters done, or BSN students who finished junior year, graduating Dec 2027 to June 2028",
    "class_years": [
     "junior"
@@ -8235,7 +8235,7 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": "2026-12-31",
+   "apply_by": null,
    "who_can_apply": "Associate's students with two semesters done, or BSN students who finished junior year, graduating Dec 2027 to June 2028",
    "class_years": [
     "junior"
@@ -8260,7 +8260,7 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": "2026-12-31",
+   "apply_by": null,
    "who_can_apply": "BSN students who have finished their junior year and are seniors in good standing, or ADN students with two nursing semesters done",
    "class_years": [
     "junior"

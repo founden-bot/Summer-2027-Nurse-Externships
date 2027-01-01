@@ -81,7 +81,7 @@ The nearest 12 of 48. [Every date, with what each program asks](application-date
 - [216 dosage calculation practice problems, solved step by step](https://nursingjobs.now/dosage-calculation-practice?utm_source=github&utm_medium=nurse-externship-list)
 - [Nursing note examples for clinical paperwork, with blank versions](https://nursingjobs.now/nursing-note-examples?utm_source=github&utm_medium=nurse-externship-list)
 
-## The newest 298 jobs
+## The newest 299 jobs
 
 At most 5 of one employer. The state pages above hold all 533.
 
@@ -358,11 +358,11 @@ At most 5 of one employer. The state pages above hold all 533.
 | Tenet Healthcare | [Nurse Extern Program](https://nursingjobs.now/jobs/tenet-healthcare/nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | Rock Hill, SC; Fort Mill, SC |  |  | Nov 2 |
 | Southwest Health System | [Nurse Intern](https://nursingjobs.now/jobs/southwest-health-system/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Cortez, CO | $18 to $22.63/hr |  | Nov 2 |
 | Mercy | [Nurse Intern (Non-Exempt)](https://nursingjobs.now/jobs/mercy/nurse-intern-non-exempt?utm_source=github&utm_medium=nurse-externship-list) | Mercy Hospital Oklahoma City |  |  | Nov 2 |
-| Mayo Clinic | [Summer III Student Nurse Internship](https://nursingjobs.now/jobs/mayo-clinic/summer-iii-student-nurse-internship?utm_source=github&utm_medium=nurse-externship-list) | Rochester, MN | $23.30/hr | **Dec 31** | Nov 2 |
-| Mayo Clinic | [SWWI - Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/swwi-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | La Crosse, WI | $22.05/hr | **Dec 31** | Nov 2 |
-| Mayo Clinic | [SWMN Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/swmn-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | Mankato, MN | $23.30/hr | **Dec 31** | Nov 2 |
-| Mayo Clinic | [SEMN Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/semn-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | Austin, MN and 1 more place | $23.30/hr | **Dec 31** | Nov 2 |
-| Mayo Clinic | [NWWI Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/nwwi-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | Eau Claire, WI | $22.05/hr | **Dec 31** | Nov 2 |
+| Mayo Clinic | [Summer III Student Nurse Internship](https://nursingjobs.now/jobs/mayo-clinic/summer-iii-student-nurse-internship?utm_source=github&utm_medium=nurse-externship-list) | Rochester, MN | $23.30/hr |  | Nov 2 |
+| Mayo Clinic | [SWWI - Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/swwi-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | La Crosse, WI | $22.05/hr |  | Nov 2 |
+| Mayo Clinic | [SWMN Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/swmn-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | Mankato, MN | $23.30/hr |  | Nov 2 |
+| Mayo Clinic | [SEMN Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/semn-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | Austin, MN and 1 more place | $23.30/hr |  | Nov 2 |
+| Mayo Clinic | [NWWI Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/nwwi-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | Eau Claire, WI | $22.05/hr |  | Nov 2 |
 | Guthrie | [Student Nurse Extern - Full Time Summer 2027](https://nursingjobs.now/jobs/guthrie/student-nurse-extern-full-time-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Binghamton, NY | $17.34 to $24.32/hr | **Jan 17** | Nov 2 |
 | Great Plains Health | [Intern - Student Nurses](https://nursingjobs.now/jobs/great-plains-health/intern-student-nurses?utm_source=github&utm_medium=nurse-externship-list) | North Platte, NE |  |  | Nov 2 |
 | FirstHealth of the Carolinas | [Nurse Extern](https://nursingjobs.now/jobs/firsthealth-of-the-carolinas/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Troy, NC |  |  | Nov 2 |
@@ -385,6 +385,7 @@ At most 5 of one employer. The state pages above hold all 533.
 | CHRISTUS Health | [Medical Assistant Non Certified - Nursing Externship Program - Sulphur Springs, TX](https://nursingjobs.now/jobs/christus-health/medical-assistant-non-certified-nursing-externship-program-sulphur-springs-tx?utm_source=github&utm_medium=nurse-externship-list) | Sulphur Springs, TX |  |  | Oct 27 |
 | VCU Health | [Nurse Extern - Summer 2027 - Tappahannock Hospital](https://nursingjobs.now/jobs/vcu-health/nurse-extern-summer-2027-tappahannock-hospital?utm_source=github&utm_medium=nurse-externship-list) | Tappahannock, VA |  |  | Oct 23 |
 | UPMC | [Student Nurse Internship (SNI) Program: UPMC Hillman Cancer Center / Flynn Foundation Oncology Nursing Fellowship Program](https://nursingjobs.now/jobs/upmc/student-nurse-internship-sni-program-upmc-hillman-cancer-center-flynn-foundation-oncology?utm_source=github&utm_medium=nurse-externship-list) | Pittsburgh, PA |  | **Mar 15** | Oct 23 |
+| UK King's Daughters | [Nurse Extern (PRN)](https://nursingjobs.now/jobs/uk-kings-daughters/nurse-extern-prn?utm_source=github&utm_medium=nurse-externship-list) | UKKD - Main Campus |  |  | Oct 23 |
 
 ## Missing a hospital, or is a job closed?
 
