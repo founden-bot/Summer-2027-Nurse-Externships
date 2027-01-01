@@ -166,19 +166,22 @@ def main():
         return f"{base}{'&' if '?' in base else '?'}{me['tag']}{'#' + section if section else ''}"
 
     def job_alert(code=None):
-        # The alert is for RN openings at any experience level. The calendar
-        # above each job table has its own, separate deadline subscription.
+        # Publish only choices supported by the website serving this snapshot.
+        target = (doc.get("job_alerts") or {}).get(me["rows"])
         rn = kind == "residencies"
-        title = "Get RN jobs" if rn else "Get nursing jobs"
-        params = [f"state={code}"] if code else []
+        if target:
+            title = "Get new graduate nurse jobs" if rn else "Get student nurse jobs"
+        else:
+            title = "Get RN jobs" if rn else "Get nursing jobs"
+            target = "/job-alerts?alert=registered-nurse%2Frole" if rn else "/job-alerts"
         if code:
             title += f" in {states[code]['name']}"
+            target += ("&" if "?" in target else "?") + f"state={code}"
         title += " by email"
-        if rn:
-            params.append("alert=registered-nurse%2Frole")
+        if rn and not (doc.get("job_alerts") or {}).get(me["rows"]):
             title += " (all experience levels)"
-        params.append("utm_campaign=job-alerts")
-        return f"[{title}]({link('/job-alerts?' + '&'.join(params))})"
+        target += ("&" if "?" in target else "?") + "utm_campaign=job-alerts"
+        return f"[{title}]({link(target)})"
 
     if SOURCE.startswith("http"):
         req = urllib.request.Request(SOURCE, headers={"User-Agent": "nursingjobsnow-public-list/1.0", "Accept": "application/json"})
