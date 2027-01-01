@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [New Jersey on NursingJobs.Now](https://
 
 [New Jersey deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=NJ&utm_source=github&utm_medium=nurse-externship-list) · [Save New Jersey dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=NJ&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[Hunterdon Health](https://nursingjobs.now/nurse-externship-deadlines?state=NJ&utm_source=github&utm_medium=nurse-externship-list#hunterdon-health-care-system-externship-2026-12-11)**, Flemington, NJ. Open now, apply by Jan 15, 2027. Starts May 25, 2027.
+- **[Hunterdon Health](https://nursingjobs.now/nurse-externship-deadlines?state=NJ&utm_source=github&utm_medium=nurse-externship-list#hunterdon-health-care-system-externship-2026-12-11)**, Flemington, NJ. Scheduled for Dec 11, 2026 to Jan 15, 2027. Check application availability. Starts May 25, 2027.
 
 ## Jobs
 

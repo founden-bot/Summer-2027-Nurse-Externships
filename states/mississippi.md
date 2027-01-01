@@ -15,7 +15,7 @@ Read from the hospitals' own job sites. [Mississippi on NursingJobs.Now](https:/
 
 [Mississippi deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=MS&utm_source=github&utm_medium=nurse-externship-list) · [Save Mississippi dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=MS&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[Magnolia Regional Health Center](https://nursingjobs.now/nurse-externship-deadlines?state=MS&utm_source=github&utm_medium=nurse-externship-list#magnolia-regional-health-center-externship-by-2027-02-14)**, Corinth, MS. Apply by Feb 14, 2027.
+- **[Magnolia Regional Health Center](https://nursingjobs.now/nurse-externship-deadlines?state=MS&utm_source=github&utm_medium=nurse-externship-list#magnolia-regional-health-center-externship-by-2027-02-14)**, Corinth, MS. Published deadline Feb 14, 2027. Check application availability.
 
 ## Jobs
 

@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nu
 
 - **[UVA Community Health](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list#uva-health-externship-2026-11-01)**, Culpeper, Haymarket and Manassas, VA. Open now, apply by Jan 15, 2027. Starts June 14, 2027.
 - **[Centra Health](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list#centra-health-externship-2026-12-14)**, Lynchburg, VA. Open now, apply by Feb 1, 2027. Starts June 14, 2027.
-- **[Carilion Clinic](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list#carilion-clinic-externship-by-2027-02-13)**, Roanoke, VA. Apply by Feb 13, 2027.
+- **[Carilion Clinic](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list#carilion-clinic-externship-by-2027-02-13)**, Roanoke, VA. Published deadline Feb 13, 2027. Check application availability.
 
 ## Jobs
 

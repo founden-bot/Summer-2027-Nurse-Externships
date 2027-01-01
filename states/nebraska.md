@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nu
 
 [Nebraska deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=NE&utm_source=github&utm_medium=nurse-externship-list) · [Save Nebraska dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=NE&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[VA Omaha](https://nursingjobs.now/nurse-externship-deadlines?state=NE&utm_source=github&utm_medium=nurse-externship-list#va-nebraska-western-iowa-externship-2027-03-15)**, Omaha, NE. Apply by Mar 15, 2027. Starts summer 2027.
+- **[VA Omaha](https://nursingjobs.now/nurse-externship-deadlines?state=NE&utm_source=github&utm_medium=nurse-externship-list#va-nebraska-western-iowa-externship-2027-03-15)**, Omaha, NE. Published deadline Mar 15, 2027. Check application availability. Starts summer 2027.
 
 ## Jobs
 

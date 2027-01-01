@@ -15,7 +15,7 @@ Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nu
 
 [Oklahoma deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=OK&utm_source=github&utm_medium=nurse-externship-list) · [Save Oklahoma dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=OK&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[VA Oklahoma City](https://nursingjobs.now/nurse-externship-deadlines?state=OK&utm_source=github&utm_medium=nurse-externship-list#va-oklahoma-city-externship-2027-02-22)**, Oklahoma City. Apply by Feb 22, 2027. Starts June 2027.
+- **[VA Oklahoma City](https://nursingjobs.now/nurse-externship-deadlines?state=OK&utm_source=github&utm_medium=nurse-externship-list#va-oklahoma-city-externship-2027-02-22)**, Oklahoma City. Published deadline Feb 22, 2027. Check application availability. Starts June 2027.
 
 ## Jobs
 

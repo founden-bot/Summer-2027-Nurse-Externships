@@ -17,8 +17,8 @@ Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nu
 
 [Illinois deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list) · [Save Illinois dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=IL&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[Northwestern Medicine](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#northwestern-medicine-externship-2026-12-11)**, Chicago, IL. Open now, apply by Jan 15, 2027. Starts May 26, 2027.
-- **[Blessing Health](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#blessing-hospital-externship-2027-03-01)**, Quincy, IL. Apply by Mar 1, 2027. Starts June 7, 2027.
+- **[Northwestern Medicine](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#northwestern-medicine-externship-2026-12-11)**, Chicago, IL. Scheduled for Dec 11, 2026 to Jan 15, 2027. Check application availability. Starts May 26, 2027.
+- **[Blessing Health](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#blessing-hospital-externship-2027-03-01)**, Quincy, IL. Published deadline Mar 1, 2027. Check application availability. Starts June 7, 2027.
 - **[Lurie Children's Hospital](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#lurie-childrens-externship-2027-01-04)**, Chicago, IL. Apply Jan 4, 2027 to Jan 11, 2027 at 9 am CT. Starts May 17, 2027.
 - **[Advocate Health Care](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#advocate-health-illinois-externship-2027-01-11)**, Chicago area, IL. Applications open Jan 11, 2027, no deadline given. Starts June 2027.
 

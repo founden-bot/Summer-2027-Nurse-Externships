@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](http
 
 [South Carolina deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=SC&utm_source=github&utm_medium=nurse-externship-list) · [Save South Carolina dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=SC&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[AnMed](https://nursingjobs.now/nurse-externship-deadlines?state=SC&utm_source=github&utm_medium=nurse-externship-list#anmed-externship-by-2027-01-08)**, Anderson, SC. Apply by Jan 8, 2027.
+- **[AnMed](https://nursingjobs.now/nurse-externship-deadlines?state=SC&utm_source=github&utm_medium=nurse-externship-list#anmed-externship-by-2027-01-08)**, Anderson, SC. Published deadline Jan 8, 2027. Check application availability.
 
 ## Jobs
 
