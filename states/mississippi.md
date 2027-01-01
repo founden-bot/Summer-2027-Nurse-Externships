@@ -5,17 +5,17 @@ description: "11 nurse extern, nurse intern and student nurse jobs in Mississipp
 
 # Nurse externships and student nurse jobs in Mississippi (2027)
 
-**11 listings at 4 employers, newest first. Updated Dec 31, 2026.**
+**11 listings at 4 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Mississippi on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/mississippi?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Mississippi by email](https://nursingjobs.now/job-alerts?state=MS&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Mississippi by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=MS&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 ## When to apply in Mississippi
 
 [Mississippi deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=MS&utm_source=github&utm_medium=nurse-externship-list) · [Save Mississippi dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=MS&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[Magnolia Regional Health Center](https://nursingjobs.now/nurse-externship-deadlines?state=MS&utm_source=github&utm_medium=nurse-externship-list#magnolia-regional-health-center-externship-by-2027-02-14)**, Corinth, MS. Published deadline Feb 14, 2027. Check application availability.
+- **[Magnolia Regional Health Center](https://nursingjobs.now/nurse-externship-deadlines?state=MS&utm_source=github&utm_medium=nurse-externship-list#magnolia-regional-health-center-externship-by-2027-02-14)**, Corinth, MS. Apply by Feb 14, 2027.
 
 ## Jobs
 
@@ -27,8 +27,8 @@ Read from the hospitals' own job sites. [Mississippi on NursingJobs.Now](https:/
 |---|---|---|---|---|---|
 | Baptist Memorial Health Care | [Intern-Nurse II- ICU Stepdown](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-icu-stepdown?utm_source=github&utm_medium=nurse-externship-list) | Southaven, MS |  |  | Dec 29 |
 | University of Mississippi Medical Center | [Student Nurse Tech I - Adult Hospital – Trauma/Surgery - Part Time](https://nursingjobs.now/jobs/university-of-mississippi-medical-center/student-nurse-tech-i-adult-hospital-trauma-surgery-part-time?utm_source=github&utm_medium=nurse-externship-list) | Jackson, MS |  |  | Dec 28 |
-| Baptist Memorial Health Care | [Intern-Nurse II](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii?utm_source=github&utm_medium=nurse-externship-list) | Covington, TN and 2 more places |  |  | Dec 22 |
-| Baptist Memorial Health Care | [Intern-Nurse I](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-i?utm_source=github&utm_medium=nurse-externship-list) | Meridian, MS and 4 more places |  |  | Dec 21 |
+| Baptist Memorial Health Care | [Intern-Nurse II](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii?utm_source=github&utm_medium=nurse-externship-list) | Yazoo City, MS; Oxford, MS |  |  | Dec 22 |
+| Baptist Memorial Health Care | [Intern-Nurse I](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-i?utm_source=github&utm_medium=nurse-externship-list) | Meridian, MS; Southaven, MS |  |  | Dec 21 |
 | Baptist Memorial Health Care | [Intern-Nurse II- Med/Surg- 8T](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-med-surg-8t?utm_source=github&utm_medium=nurse-externship-list) | Southaven, MS |  |  | Dec 14 |
 | Baptist Memorial Health Care | [Intern-Nurse II- Med/Surg- 7T](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-med-surg-7t?utm_source=github&utm_medium=nurse-externship-list) | Southaven, MS |  |  | Dec 14 |
 | Baptist Memorial Health Care | [Intern-Nurse II- Med/Surg 9T](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-med-surg-9t?utm_source=github&utm_medium=nurse-externship-list) | Southaven, MS |  |  | Dec 14 |

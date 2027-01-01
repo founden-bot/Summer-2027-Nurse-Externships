@@ -5,7 +5,7 @@ description: "37 nurse extern, nurse intern and student nurse jobs at Advocate H
 
 # Advocate Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**37 listings, newest first. Updated Dec 31, 2026.**
+**37 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Advocate Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/advocate-health?utm_source=github&utm_medium=nurse-externship-list).
 

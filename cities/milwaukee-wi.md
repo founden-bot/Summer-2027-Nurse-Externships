@@ -5,19 +5,19 @@ description: "14 nurse extern, nurse intern and student nurse jobs in Milwaukee,
 
 # Nurse externships and student nurse jobs in Milwaukee, WI (2027)
 
-**14 listings at 2 employers, newest first. Updated Dec 31, 2026.**
+**14 listings at 2 employers, newest first. Updated Jan 1, 2027.**
 
 **[Nurse externships and student nurse jobs in the Milwaukee, WI area](https://nursingjobs.now/nurse-externship-programs/in/milwaukee-wi?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 2 employers side by side, with their units, start dates and pay.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
-[Get nursing jobs in Wisconsin by email](https://nursingjobs.now/job-alerts?state=WI&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Wisconsin by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=WI&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Wisconsin](../states/wisconsin.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Ascension | [Nursing Intern](https://nursingjobs.now/jobs/ascension/nursing-intern?utm_source=github&utm_medium=nurse-externship-list) | Oshkosh, WI and 2 more places | $17.84 to $21.29/hr |  | Dec 18 |
+| Ascension | [Nursing Intern](https://nursingjobs.now/jobs/ascension/nursing-intern?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $17.84 to $21.29/hr |  | Dec 18 |
 | Advocate Health | [Nurse Extern II: 11ST Ortho Spine Joint Surgical - Spring 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-11st-ortho-spine-joint-surgical-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - MedSurg Cardiac Heart Failure - Spring 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg-cardiac-heart-failure-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - 9LM Medical and Telemetry - Spring 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-9lm-medical-and-telemetry-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 19 |

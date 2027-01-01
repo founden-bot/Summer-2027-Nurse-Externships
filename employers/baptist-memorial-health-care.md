@@ -5,7 +5,7 @@ description: "16 nurse extern, nurse intern and student nurse jobs at Baptist Me
 
 # Baptist Memorial Health Care: nurse extern, nurse intern and student nurse jobs (2027)
 
-**16 listings, newest first. Updated Dec 31, 2026.**
+**16 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Baptist Memorial Health Care on NursingJobs.Now](https://nursingjobs.now/employers/baptist-memorial-health-care?utm_source=github&utm_medium=nurse-externship-list).
 

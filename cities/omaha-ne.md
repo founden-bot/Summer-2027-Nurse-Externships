@@ -5,13 +5,11 @@ description: "5 nurse extern, nurse intern and student nurse jobs in Omaha, Nebr
 
 # Nurse externships and student nurse jobs in Omaha, NE (2027)
 
-**5 listings at 2 employers, newest first. Updated Dec 31, 2026.**
-
-**[Nurse externships and student nurse jobs in the Omaha, NE area](https://nursingjobs.now/nurse-externship-programs/in/omaha-ne?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 2 employers side by side, with their units, start dates and pay.
+**5 listings at 2 employers, newest first. Updated Jan 1, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
-[Get nursing jobs in Nebraska by email](https://nursingjobs.now/job-alerts?state=NE&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Nebraska by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=NE&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Nebraska](../states/nebraska.md) · [Other cities](../README.md#by-city)
 

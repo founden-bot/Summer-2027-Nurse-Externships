@@ -1,7 +1,7 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "\"Posted on\" is the publication date. \"Apply by\" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.",
  "jobs": [
   {
@@ -5877,7 +5877,7 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": "2026-12-31",
+   "apply_by": null,
    "who_can_apply": "Rising seniors in a BSN, ADN or accelerated nursing program, graduating Winter 2027 or Spring 2028",
    "class_years": [
     "junior"
@@ -5903,7 +5903,7 @@
    "specialty": null,
    "units": [],
    "start": null,
-   "apply_by": "2026-12-31",
+   "apply_by": null,
    "who_can_apply": "Students entering the final year of a nationally accredited ADN or BSN program, enrolled full-time",
    "class_years": [
     "junior"

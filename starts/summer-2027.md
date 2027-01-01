@@ -5,7 +5,7 @@ description: "41 nurse extern, nurse intern and student nurse jobs whose title n
 
 # Nurse externships and student nurse jobs starting Summer 2027
 
-**41 listings at 26 employers, newest first. Updated Dec 31, 2026.**
+**41 listings at 26 employers, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names this start are here. Many postings leave the date out of the title.
 

@@ -5,18 +5,18 @@ description: "8 nurse extern, nurse intern and student nurse jobs in Minnesota, 
 
 # Nurse externships and student nurse jobs in Minnesota (2027)
 
-**8 listings at 4 employers, newest first. Updated Dec 31, 2026.**
+**8 listings at 4 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Minnesota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/minnesota?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Minnesota by email](https://nursingjobs.now/job-alerts?state=MN&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Minnesota by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=MN&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 ## When to apply in Minnesota
 
 [Minnesota deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=MN&utm_source=github&utm_medium=nurse-externship-list) · [Save Minnesota dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=MN&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[Mayo Clinic Health System](https://nursingjobs.now/nurse-externship-deadlines?state=MN&utm_source=github&utm_medium=nurse-externship-list#mayo-clinic-minnesota-externship-2026-11-02)**, Austin, Cannon Falls and Mankato, MN. Scheduled for Nov 2, 2026 to Dec 31, 2026. Check application availability. Starts June 7, 2027.
-- **[Mayo Clinic Rochester](https://nursingjobs.now/nurse-externship-deadlines?state=MN&utm_source=github&utm_medium=nurse-externship-list#mayo-clinic-rochester-externship-2026-11-02)**, Rochester, MN. Scheduled for Nov 2, 2026 to Dec 31, 2026. Check application availability. Starts June 7, 2027.
+- **[Mayo Clinic Health System](https://nursingjobs.now/nurse-externship-deadlines?state=MN&utm_source=github&utm_medium=nurse-externship-list#mayo-clinic-minnesota-externship-2026-11-02)**, Austin, Cannon Falls and Mankato, MN. Open now, apply by Dec 31, 2026. Starts June 7, 2027.
+- **[Mayo Clinic Rochester](https://nursingjobs.now/nurse-externship-deadlines?state=MN&utm_source=github&utm_medium=nurse-externship-list#mayo-clinic-rochester-externship-2026-11-02)**, Rochester, MN. Open now, apply by Dec 31, 2026. Starts June 7, 2027.
 
 ## Jobs
 

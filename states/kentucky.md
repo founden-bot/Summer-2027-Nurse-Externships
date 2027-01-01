@@ -5,11 +5,11 @@ description: "13 nurse extern, nurse intern and student nurse jobs in Kentucky, 
 
 # Nurse externships and student nurse jobs in Kentucky (2027)
 
-**13 listings at 8 employers, newest first. Updated Dec 31, 2026.**
+**13 listings at 8 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kentucky?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Kentucky by email](https://nursingjobs.now/job-alerts?state=KY&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Kentucky by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=KY&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [Cincinnati, OH](https://nursingjobs.now/nurse-externship-programs/in/cincinnati-oh?utm_source=github&utm_medium=nurse-externship-list), [Louisville, KY](https://nursingjobs.now/nurse-externship-programs/in/louisville-ky?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nu
 
 [Kentucky deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=KY&utm_source=github&utm_medium=nurse-externship-list) · [Save Kentucky dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=KY&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[UofL Health](https://nursingjobs.now/nurse-externship-deadlines?state=KY&utm_source=github&utm_medium=nurse-externship-list#uofl-health-externship-2026-08-01)**, Louisville, KY. Scheduled for Aug 1, 2026 to Mar 1, 2027. Check application availability. Starts May 10, 2027.
+- **[UofL Health](https://nursingjobs.now/nurse-externship-deadlines?state=KY&utm_source=github&utm_medium=nurse-externship-list#uofl-health-externship-2026-08-01)**, Louisville, KY. Open now, apply by Mar 1, 2027. Starts May 10, 2027.
 - **[Owensboro Health](https://nursingjobs.now/nurse-externship-deadlines?state=KY&utm_source=github&utm_medium=nurse-externship-list#owensboro-health-externship-2027-01-11)**, Owensboro, KY. Apply Jan 11, 2027 to Feb 26, 2027. Starts May 17, 2027.
 
 ## Jobs
@@ -30,7 +30,7 @@ Before you sign: [what Kentucky law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| LifePoint Health | [Nurse Extern](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Maysville, KY and 2 more places |  |  | Dec 29 |
+| LifePoint Health | [Nurse Extern](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Maysville, KY; Lebanon, KY |  |  | Dec 29 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Progressive Care - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-progressive-care-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Paducah, KY |  |  | Dec 16 |
 | Baptist Health (Kentucky) | [Summer 2027 SPICEE (Nurse Extern I) Program](https://nursingjobs.now/jobs/baptist-health-kentucky/summer-2027-spicee-nurse-extern-i-program?utm_source=github&utm_medium=nurse-externship-list) | Lexington, KY |  |  | Dec 15 |
 | Owensboro Health | [Nurse Extern - Integrated Care](https://nursingjobs.now/jobs/owensboro-health/nurse-extern-integrated-care?utm_source=github&utm_medium=nurse-externship-list) | Owensboro Health Twin Lakes Medical Center - Leitchfield, KY |  |  | Dec 4 |

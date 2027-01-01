@@ -5,17 +5,17 @@ description: "4 nurse extern, nurse intern and student nurse jobs in Arizona, at
 
 # Nurse externships and student nurse jobs in Arizona (2027)
 
-**4 listings at 3 employers, newest first. Updated Dec 31, 2026.**
+**4 listings at 3 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/arizona?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Arizona by email](https://nursingjobs.now/job-alerts?state=AZ&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Arizona by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=AZ&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 ## When to apply in Arizona
 
 [Arizona deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=AZ&utm_source=github&utm_medium=nurse-externship-list) · [Save Arizona dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=AZ&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[VA Southern Arizona](https://nursingjobs.now/nurse-externship-deadlines?state=AZ&utm_source=github&utm_medium=nurse-externship-list#va-southern-arizona-externship-2027-02-01)**, Tucson, AZ. Published deadline Feb 1, 2027. Check application availability. Starts late May 2027.
+- **[VA Southern Arizona](https://nursingjobs.now/nurse-externship-deadlines?state=AZ&utm_source=github&utm_medium=nurse-externship-list#va-southern-arizona-externship-2027-02-01)**, Tucson, AZ. Apply by Feb 1, 2027. Starts late May 2027.
 - **[Mayo Clinic Arizona](https://nursingjobs.now/nurse-externship-deadlines?state=AZ&utm_source=github&utm_medium=nurse-externship-list#mayo-clinic-externship-2027-01-25)**, Phoenix and Scottsdale, AZ. Apply Jan 25, 2027 to Jan 29, 2027 at 5 pm Arizona time. Starts May 24, 2027.
 
 ## Jobs

@@ -5,11 +5,11 @@ description: "4 nurse extern, nurse intern and student nurse jobs in New Mexico,
 
 # Nurse externships and student nurse jobs in New Mexico (2027)
 
-**4 listings at 4 employers, newest first. Updated Dec 31, 2026.**
+**4 listings at 4 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [New Mexico on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-mexico?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in New Mexico by email](https://nursingjobs.now/job-alerts?state=NM&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in New Mexico by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=NM&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 ## When to apply in New Mexico
 
@@ -26,7 +26,7 @@ Read from the hospitals' own job sites. [New Mexico on NursingJobs.Now](https://
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| CHS (Community Health Systems) | [Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL and 1 more place |  |  | Dec 23 |
+| CHS (Community Health Systems) | [Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Carlsbad, NM |  |  | Dec 23 |
 | Presbyterian Healthcare Services | [Nurse Intern - Santa Fe](https://nursingjobs.now/jobs/presbyterian-healthcare-services/nurse-intern-santa-fe?utm_source=github&utm_medium=nurse-externship-list) | Presbyterian Santa Fe Medical Center |  |  | Nov 25 |
 | Ardent Health (Check availability) | [Nurse Extern](https://nursingjobs.now/jobs/ardent-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Roswell, NM |  |  | Oct 2 |
 | CHRISTUS Health | [Nurse Extern II - Nursing Internship - Alamogordo, NM](https://nursingjobs.now/jobs/christus-health/nurse-extern-ii-nursing-internship-alamogordo-nm?utm_source=github&utm_medium=nurse-externship-list) | Alamogordo, NM |  |  | Aug 7 |

@@ -5,11 +5,11 @@ description: "11 nurse extern, nurse intern and student nurse jobs in Maryland, 
 
 # Nurse externships and student nurse jobs in Maryland (2027)
 
-**11 listings at 5 employers, newest first. Updated Dec 31, 2026.**
+**11 listings at 5 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/maryland?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Maryland by email](https://nursingjobs.now/job-alerts?state=MD&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Maryland by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=MD&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [Baltimore, MD](https://nursingjobs.now/nurse-externship-programs/in/baltimore-md?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -19,7 +19,7 @@ Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nu
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| WVU Medicine | [Nurse Extern-Summer 2027](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Camden Clark Medical Center (CCMC) and 2 more places |  |  | Dec 22 |
+| WVU Medicine | [Nurse Extern-Summer 2027](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Oakland, MD |  |  | Dec 22 |
 | GBMC HealthCare | [Emergency Department Nursing Student PRN 7a-7p](https://nursingjobs.now/jobs/gbmc-healthcare/emergency-department-nursing-student-prn-7a-7p?utm_source=github&utm_medium=nurse-externship-list) | GBMC Hospital | $16.57 to $23.67/hr |  | Dec 18 |
 | University of Maryland Medical System | [Student Nurse, Neurotrauma IMC](https://nursingjobs.now/jobs/university-of-maryland-medical-system/student-nurse-neurotrauma-imc?utm_source=github&utm_medium=nurse-externship-list) | Baltimore, MD |  |  | Dec 14 |
 | University of Maryland Medical System | [Student Nurse, Cardiac Surgery ICU 2028 Graduate](https://nursingjobs.now/jobs/university-of-maryland-medical-system/student-nurse-cardiac-surgery-icu-2028-graduate?utm_source=github&utm_medium=nurse-externship-list) | Baltimore, MD |  |  | Dec 7 |

@@ -5,7 +5,7 @@ description: "3 nurse externships and student nurse jobs that take nursing sopho
 
 # Nurse externships and student nurse jobs for sophomores (2027)
 
-**3 listings at 2 employers. Updated Dec 31, 2026.**
+**3 listings at 2 employers. Updated Jan 1, 2027.**
 
 Your class year now, in the 2026-27 school year. Hospitals say it in many ways ("completed two clinical semesters", "graduating in May 2028"), so we read each posting whole and put it under the years it leaves open. The ones with a last day to apply come first. Read the posting before you count on it.
 

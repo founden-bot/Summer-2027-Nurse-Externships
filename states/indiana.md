@@ -5,18 +5,18 @@ description: "11 nurse extern, nurse intern and student nurse jobs in Indiana, a
 
 # Nurse externships and student nurse jobs in Indiana (2027)
 
-**11 listings at 5 employers, newest first. Updated Dec 31, 2026.**
+**11 listings at 5 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/indiana?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Indiana by email](https://nursingjobs.now/job-alerts?state=IN&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Indiana by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=IN&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 ## When to apply in Indiana
 
 [Indiana deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list) · [Save Indiana dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=IN&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[Franciscan Health](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list#franciscan-health-externship-by-2027-01-25)**, Indianapolis. Apply by Jan 25, 2027.
-- **[Eskenazi Health](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list#eskenazi-health-externship-2027-01-01)**, Indianapolis. Apply Jan 1, 2027 to Jan 31, 2027 at 11:59 pm ET. Starts 2027.
+- **[Eskenazi Health](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list#eskenazi-health-externship-2027-01-01)**, Indianapolis. Open now, apply by Jan 31, 2027 at 11:59 pm ET. Starts 2027.
 - **[Deaconess](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list#deaconess-health-system-externship-2027-02-01)**, Evansville, IN. Apply Feb 1, 2027 to Apr 1, 2027. Starts mid-May 2027.
 - **[Deaconess](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list#deaconess-health-system-externship-2027-06-01)**, Evansville, IN. Apply Jun 1, 2027 to Jul 1, 2027. Starts early August 2027.
 

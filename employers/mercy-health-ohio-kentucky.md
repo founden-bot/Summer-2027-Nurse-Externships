@@ -5,7 +5,7 @@ description: "16 nurse extern, nurse intern and student nurse jobs at Mercy Heal
 
 # Mercy Health (Ohio and Kentucky): nurse extern, nurse intern and student nurse jobs (2027)
 
-**16 listings, newest first. Updated Dec 31, 2026.**
+**16 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Mercy Health (Ohio and Kentucky) on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/mercy-health-ohio-kentucky?utm_source=github&utm_medium=nurse-externship-list).
 

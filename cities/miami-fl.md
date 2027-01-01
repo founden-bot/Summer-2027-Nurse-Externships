@@ -5,13 +5,13 @@ description: "5 nurse extern, nurse intern and student nurse jobs in Miami, Flor
 
 # Nurse externships and student nurse jobs in Miami, FL (2027)
 
-**5 listings at 2 employers, newest first. Updated Dec 31, 2026.**
+**5 listings at 2 employers, newest first. Updated Jan 1, 2027.**
 
-**[Nurse externships and student nurse jobs in the Miami-Fort Lauderdale, FL area](https://nursingjobs.now/nurse-externship-programs/in/miami-fort-lauderdale-fl?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 5 employers side by side, with their units, start dates and pay.
+**[Nurse externships and student nurse jobs in the Miami-Fort Lauderdale, FL area](https://nursingjobs.now/nurse-externship-programs/in/miami-fort-lauderdale-fl?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
-[Get nursing jobs in Florida by email](https://nursingjobs.now/job-alerts?state=FL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Florida by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=FL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Florida](../states/florida.md) · [Other cities](../README.md#by-city)
 

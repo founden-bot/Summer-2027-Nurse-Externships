@@ -5,11 +5,11 @@ description: "11 nurse extern, nurse intern and student nurse jobs in Alabama, a
 
 # Nurse externships and student nurse jobs in Alabama (2027)
 
-**11 listings at 4 employers, newest first. Updated Dec 31, 2026.**
+**11 listings at 4 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Alabama on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/alabama?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Alabama by email](https://nursingjobs.now/job-alerts?state=AL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Alabama by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=AL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Alabama on NursingJobs.Now](https://nur
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| CHS (Community Health Systems) | [Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL and 1 more place |  |  | Dec 23 |
+| CHS (Community Health Systems) | [Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Birmingham, AL |  |  | Dec 23 |
 | CHS (Community Health Systems) | [PT Nurse Intern](https://nursingjobs.now/jobs/chs-community-health-systems/pt-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Foley, AL |  |  | Dec 18 |
 | CHS (Community Health Systems) | [Nurse Intern Ortho](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-ortho?utm_source=github&utm_medium=nurse-externship-list) | Gadsden, AL |  |  | Dec 18 |
 | CHS (Community Health Systems) | [Nurse Intern Float Pool](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-float-pool?utm_source=github&utm_medium=nurse-externship-list) | Gadsden, AL |  |  | Dec 9 |

@@ -5,11 +5,11 @@ description: "29 nurse extern, nurse intern and student nurse jobs in Illinois, 
 
 # Nurse externships and student nurse jobs in Illinois (2027)
 
-**29 listings at 17 employers, newest first. Updated Dec 31, 2026.**
+**29 listings at 17 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Illinois by email](https://nursingjobs.now/job-alerts?state=IL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Illinois by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=IL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [Chicago, IL](https://nursingjobs.now/nurse-externship-programs/in/chicago-il?utm_source=github&utm_medium=nurse-externship-list), [St. Louis, MO](https://nursingjobs.now/nurse-externship-programs/in/st-louis-mo?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -17,8 +17,8 @@ Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nu
 
 [Illinois deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list) · [Save Illinois dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=IL&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[Northwestern Medicine](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#northwestern-medicine-externship-2026-12-11)**, Chicago, IL. Scheduled for Dec 11, 2026 to Jan 15, 2027. Check application availability. Starts May 26, 2027.
-- **[Blessing Health](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#blessing-hospital-externship-2027-03-01)**, Quincy, IL. Published deadline Mar 1, 2027. Check application availability. Starts June 7, 2027.
+- **[Northwestern Medicine](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#northwestern-medicine-externship-2026-12-11)**, Chicago, IL. Open now, apply by Jan 15, 2027. Starts May 26, 2027.
+- **[Blessing Health](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#blessing-hospital-externship-2027-03-01)**, Quincy, IL. Apply by Mar 1, 2027. Starts June 7, 2027.
 - **[Lurie Children's Hospital](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#lurie-childrens-externship-2027-01-04)**, Chicago, IL. Apply Jan 4, 2027 to Jan 11, 2027 at 9 am CT. Starts May 17, 2027.
 - **[Advocate Health Care](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#advocate-health-illinois-externship-2027-01-11)**, Chicago area, IL. Applications open Jan 11, 2027, no deadline given. Starts June 2027.
 
@@ -35,16 +35,16 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 | SSM Health | [Nurse Extern - Cardiac Stepdown Unit](https://nursingjobs.now/jobs/ssm-health/nurse-extern-cardiac-stepdown-unit?utm_source=github&utm_medium=nurse-externship-list) | Mount Vernon, IL | $18/hr |  | Dec 23 |
 | Blessing Hospital | [Certified Nursing Assistant (CNA)/ Student Nursing Assistant (SNA)](https://nursingjobs.now/jobs/blessing-hospital/certified-nursing-assistant-cna-student-nursing-assistant-sna?utm_source=github&utm_medium=nurse-externship-list) | Quincy, IL | $18.16 to $24.52/hr |  | Dec 23 |
 | Silver Cross Hospital | [Student Nurse Assistant](https://nursingjobs.now/jobs/silver-cross-hospital/student-nurse-assistant?utm_source=github&utm_medium=nurse-externship-list) | New Lenox, Illinois | $20/hr |  | Dec 21 |
-| Encompass Health | [Nurse Extern](https://nursingjobs.now/jobs/encompass-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Town and Country, MO and 7 more places |  |  | Dec 21 |
+| Encompass Health | [Nurse Extern](https://nursingjobs.now/jobs/encompass-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Moline, IL; Rockford, IL |  |  | Dec 21 |
 | Deaconess Health System | [LPN Opportunity for RN Students / PRN](https://nursingjobs.now/jobs/deaconess-health-system/lpn-opportunity-for-rn-students-prn?utm_source=github&utm_medium=nurse-externship-list) | Anna, IL | $23 to $34.50/hr |  | Dec 17 |
 | Mercyhealth | [Student Nurse Intern, Med-Surg - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | Mercyhealth Freeport Hospital - Freeport, IL | $17.34/hr |  | Dec 14 |
 | Mercyhealth | [Student Nurse Intern, Emergency Department - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-emergency-department-prn?utm_source=github&utm_medium=nurse-externship-list) | Mercyhealth Freeport Hospital - Freeport, IL | $17.34/hr |  | Dec 14 |
 | Hospital Sisters Health System | [RN Residency and Nurse Extern II - Winter 2026 grads](https://nursingjobs.now/jobs/hospital-sisters-health-system/rn-residency-and-nurse-extern-ii-winter-2026-grads?utm_source=github&utm_medium=nurse-externship-list) | Shelbyville, IL and 8 more places | $30.50 to $55.50/hr |  | Dec 14 |
 | Hospital Sisters Health System | [RN Residency and Nurse Extern II - Summer 2027 Grads](https://nursingjobs.now/jobs/hospital-sisters-health-system/rn-residency-and-nurse-extern-ii-summer-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Decatur, IL and 8 more places | $19 to $51/hr |  | Dec 14 |
-| Hospital Sisters Health System | [Nurse Extern I](https://nursingjobs.now/jobs/hospital-sisters-health-system/nurse-extern-i?utm_source=github&utm_medium=nurse-externship-list) | Springfield, IL and 8 more places | $18 to $25.20/hr |  | Dec 14 |
+| Hospital Sisters Health System | [Nurse Extern I](https://nursingjobs.now/jobs/hospital-sisters-health-system/nurse-extern-i?utm_source=github&utm_medium=nurse-externship-list) | Springfield, IL; Effingham, IL; Litchfield, IL; Decatur, IL; Highland, IL; Greenville, IL; Breese, IL; O'Fallon, IL | $18 to $25.20/hr |  | Dec 14 |
 | Northwestern Medicine | [Student Nurse Intern Program - Summer 2027](https://nursingjobs.now/jobs/northwestern-medicine/student-nurse-intern-program-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL |  | **Jan 15** | Dec 11 |
 | Northwestern Medicine | [Student Nurse Extern Program - Summer 2027](https://nursingjobs.now/jobs/northwestern-medicine/student-nurse-extern-program-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL |  | **Jan 15** | Dec 11 |
-| AdventHealth | [Student Nurse Tech](https://nursingjobs.now/jobs/adventhealth/student-nurse-tech?utm_source=github&utm_medium=nurse-externship-list) | Parker, CO and 12 more places | $16.42 to $31.01/hr |  | Dec 11 |
+| AdventHealth | [Student Nurse Tech](https://nursingjobs.now/jobs/adventhealth/student-nurse-tech?utm_source=github&utm_medium=nurse-externship-list) | La Grange, IL; Bolingbrook, IL; Hinsdale, IL; Glendale Heights, IL | $16.42 to $31.01/hr |  | Dec 11 |
 | Mercyhealth | [Student Nurse Intern, Telemetry - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-telemetry-prn?utm_source=github&utm_medium=nurse-externship-list) | Mercyhealth Freeport Hospital - Freeport, IL | $17.34/hr |  | Dec 9 |
 | Shirley Ryan AbilityLab | [Nursing Student/PCT - Nursing Flex Staff, Registry](https://nursingjobs.now/jobs/shirley-ryan-abilitylab/nursing-student-pct-nursing-flex-staff-registry?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $25/hr |  | Dec 8 |
 | Mercyhealth | [Student Nurse Intern, ICU - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-icu-prn?utm_source=github&utm_medium=nurse-externship-list) | Mercyhealth Freeport Hospital - Freeport, IL | $17.34/hr |  | Dec 7 |

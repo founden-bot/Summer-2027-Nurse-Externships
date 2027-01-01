@@ -5,13 +5,11 @@ description: "11 nurse extern, nurse intern and student nurse jobs in Texas, at 
 
 # Nurse externships and student nurse jobs in Texas (2027)
 
-**11 listings at 9 employers, newest first. Updated Dec 31, 2026.**
+**11 listings at 9 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/texas?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Texas by email](https://nursingjobs.now/job-alerts?state=TX&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
-
-**City by city, with the hospitals, units and pay side by side:** [Austin, TX](https://nursingjobs.now/nurse-externship-programs/in/austin-tx?utm_source=github&utm_medium=nurse-externship-list).
+[Get student nurse jobs in Texas by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=TX&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 ## When to apply in Texas
 
@@ -35,7 +33,7 @@ Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursi
 | Creative Solutions in Healthcare | [Student Nurse Aide $1000 Sign on Bonus](https://nursingjobs.now/jobs/creative-solutions-in-healthcare/student-nurse-aide-1000-sign-on-bonus?utm_source=github&utm_medium=nurse-externship-list) | McLean, TX |  |  | Dec 9 |
 | Universal Health Services (Check availability) | [Nursing Student/Apprentice Austin Community College](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-austin-community-college?utm_source=github&utm_medium=nurse-externship-list) | AUSTIN, TX |  |  | Nov 22 |
 | Universal Health Services (Check availability) | [NURSING STUDENT/APPRENTICE Galen College](https://nursingjobs.now/jobs/universal-health-services/nursing-student-apprentice-galen-college?utm_source=github&utm_medium=nurse-externship-list) | AUSTIN, TX |  |  | Nov 22 |
-| Tenet Healthcare | [Nurse Extern - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/nurse-extern-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Framingham, MA and 2 more places | $18.50/hr |  | Nov 4 |
+| Tenet Healthcare | [Nurse Extern - Med Surg](https://nursingjobs.now/jobs/tenet-healthcare/nurse-extern-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Brownsville, TX; Harlingen, TX | $18.50/hr |  | Nov 4 |
 | CHRISTUS Health | [Medical Assistant Non Certified - Nursing Externship Program - Sulphur Springs, TX](https://nursingjobs.now/jobs/christus-health/medical-assistant-non-certified-nursing-externship-program-sulphur-springs-tx?utm_source=github&utm_medium=nurse-externship-list) | Sulphur Springs, TX |  |  | Oct 27 |
 | Hunt Regional Healthcare | [PRN Nursing Extern](https://nursingjobs.now/jobs/hunt-regional-healthcare/prn-nursing-extern?utm_source=github&utm_medium=nurse-externship-list) | Greenville, TX |  |  | Sep 29 |
 | Ardent Health (Check availability) | [BSA Clinical Nurse Intern Fall 2026](https://nursingjobs.now/jobs/ardent-health/bsa-clinical-nurse-intern-fall-2026?utm_source=github&utm_medium=nurse-externship-list) | Amarillo, TX |  |  | May 21 |

@@ -5,11 +5,11 @@ description: "20 nurse extern, nurse intern and student nurse jobs in West Virgi
 
 # Nurse externships and student nurse jobs in West Virginia (2027)
 
-**20 listings at 4 employers, newest first. Updated Dec 31, 2026.**
+**20 listings at 4 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/west-virginia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in West Virginia by email](https://nursingjobs.now/job-alerts?state=WV&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in West Virginia by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=WV&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -22,7 +22,7 @@ Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https
 | Fresenius Medical Care | [Student Nurse Clinical Placement - Fairmont, WV](https://nursingjobs.now/jobs/fresenius-medical-care/student-nurse-clinical-placement-fairmont-wv?utm_source=github&utm_medium=nurse-externship-list) | Fairmont, WV |  |  | Dec 30 |
 | Fresenius Medical Care | [Student Nurse Clinical Placement - Bruceton Mills, WV](https://nursingjobs.now/jobs/fresenius-medical-care/student-nurse-clinical-placement-bruceton-mills-wv?utm_source=github&utm_medium=nurse-externship-list) | Bruceton Mills, WV |  |  | Dec 30 |
 | LifePoint Health | [Nurse Extern (RN)](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern-rn?utm_source=github&utm_medium=nurse-externship-list) | Beckley, WV |  |  | Dec 28 |
-| WVU Medicine | [Nurse Extern-Summer 2027](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Camden Clark Medical Center (CCMC) and 2 more places |  |  | Dec 22 |
+| WVU Medicine | [Nurse Extern-Summer 2027](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Parkersburg, WV; Keyser, WV |  |  | Dec 22 |
 | WVU Medicine | [UHC-Nurse Externship Summer of 2027](https://nursingjobs.now/jobs/wvu-medicine/uhc-nurse-externship-summer-of-2027?utm_source=github&utm_medium=nurse-externship-list) | United Hospital Center (UHC) |  |  | Dec 21 |
 | Marshall Health Network | [Nurse Intern - Telemetry I (Part Time) - 6162](https://nursingjobs.now/jobs/marshall-health-network/nurse-intern-telemetry-i-part-time-6162?utm_source=github&utm_medium=nurse-externship-list) | Huntington, WV |  |  | Dec 17 |
 | Marshall Health Network | [Nurse Intern - IMCU (Part Time) - 6027](https://nursingjobs.now/jobs/marshall-health-network/nurse-intern-imcu-part-time-6027?utm_source=github&utm_medium=nurse-externship-list) | Huntington, WV |  |  | Dec 17 |

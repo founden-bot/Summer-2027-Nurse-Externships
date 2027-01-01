@@ -5,11 +5,11 @@ description: "8 nurse extern, nurse intern and student nurse jobs whose title na
 
 # Nurse externships and student nurse jobs: Observation Unit (2027)
 
-**8 listings at 5 employers in 6 states, newest first. Updated Dec 31, 2026.**
+**8 listings at 5 employers in 6 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Observation Unit nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/observation?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 13 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Observation Unit nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/observation?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 11 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

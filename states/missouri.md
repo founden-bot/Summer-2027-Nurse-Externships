@@ -5,11 +5,11 @@ description: "17 nurse extern, nurse intern and student nurse jobs in Missouri, 
 
 # Nurse externships and student nurse jobs in Missouri (2027)
 
-**17 listings at 10 employers, newest first. Updated Dec 31, 2026.**
+**17 listings at 10 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Missouri on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/missouri?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Missouri by email](https://nursingjobs.now/job-alerts?state=MO&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Missouri by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=MO&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [St. Louis, MO](https://nursingjobs.now/nurse-externship-programs/in/st-louis-mo?utm_source=github&utm_medium=nurse-externship-list), [Kansas City, MO](https://nursingjobs.now/nurse-externship-programs/in/kansas-city-mo?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -24,7 +24,7 @@ Before you sign: [what Missouri law lets an employer ask back from a nurse who l
 | Western Missouri Medical Center | [Nurse Extern](https://nursingjobs.now/jobs/western-missouri-medical-center/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Warrensburg, MO |  |  | Dec 23 |
 | Western Missouri Medical Center | [Student Nurse Tech w/ Stipend (PRN)](https://nursingjobs.now/jobs/western-missouri-medical-center/student-nurse-tech-w-stipend-prn?utm_source=github&utm_medium=nurse-externship-list) | Warrensburg, MO |  |  | Dec 22 |
 | Saint Luke's Health System | [Nursing Intern - Surgical Care](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-surgical-care?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's Hospital / 4401 Wornall Rd / Kansas City / MO |  |  | Dec 22 |
-| Encompass Health | [Nurse Extern](https://nursingjobs.now/jobs/encompass-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Town and Country, MO and 7 more places |  |  | Dec 21 |
+| Encompass Health | [Nurse Extern](https://nursingjobs.now/jobs/encompass-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Town and Country, MO; St. Louis, MO |  |  | Dec 21 |
 | The University of Kansas Health System | [Student Nurse Tech (SNT)](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/student-nurse-tech-snt?utm_source=github&utm_medium=nurse-externship-list) | Liberty, MO |  |  | Dec 20 |
 | Saint Luke's Health System | [Nursing Intern, Medical Specialty](https://nursingjobs.now/jobs/saint-lukes-health-system/nursing-intern-medical-specialty?utm_source=github&utm_medium=nurse-externship-list) | Saint Luke's East Hospital / 100 NE Saint Lukes Blvd / Lees Summit / MO |  |  | Dec 18 |
 | Phelps Health | [Student Nurse Intern - Acute Medical Services / 0.1 IPT](https://nursingjobs.now/jobs/phelps-health/student-nurse-intern-acute-medical-services-0-1-ipt?utm_source=github&utm_medium=nurse-externship-list) | Phelps Health Hospital |  |  | Dec 17 |

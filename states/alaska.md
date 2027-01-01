@@ -5,11 +5,11 @@ description: "1 nurse extern, nurse intern and student nurse jobs in Alaska, at 
 
 # Nurse externships and student nurse jobs in Alaska (2027)
 
-**1 listings at 1 employer, newest first. Updated Dec 31, 2026.**
+**1 listings at 1 employer, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites.
 
-[Get nursing jobs in Alaska by email](https://nursingjobs.now/job-alerts?state=AK&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Alaska by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=AK&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

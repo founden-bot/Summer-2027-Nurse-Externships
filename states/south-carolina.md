@@ -5,11 +5,11 @@ description: "33 nurse extern, nurse intern and student nurse jobs in South Caro
 
 # Nurse externships and student nurse jobs in South Carolina (2027)
 
-**33 listings at 8 employers, newest first. Updated Dec 31, 2026.**
+**33 listings at 8 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-carolina?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in South Carolina by email](https://nursingjobs.now/job-alerts?state=SC&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in South Carolina by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=SC&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [Florence, SC](https://nursingjobs.now/nurse-externship-programs/in/florence-sc?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](http
 
 [South Carolina deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=SC&utm_source=github&utm_medium=nurse-externship-list) · [Save South Carolina dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=SC&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[AnMed](https://nursingjobs.now/nurse-externship-deadlines?state=SC&utm_source=github&utm_medium=nurse-externship-list#anmed-externship-by-2027-01-08)**, Anderson, SC. Published deadline Jan 8, 2027. Check application availability.
+- **[AnMed](https://nursingjobs.now/nurse-externship-deadlines?state=SC&utm_source=github&utm_medium=nurse-externship-list#anmed-externship-by-2027-01-08)**, Anderson, SC. Apply by Jan 8, 2027.
 
 ## Jobs
 

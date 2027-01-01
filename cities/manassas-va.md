@@ -5,11 +5,11 @@ description: "7 nurse extern, nurse intern and student nurse jobs in Manassas, V
 
 # Nurse externships and student nurse jobs in Manassas, VA (2027)
 
-**7 listings at 1 employer, newest first. Updated Dec 31, 2026.**
+**7 listings at 1 employer, newest first. Updated Jan 1, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
-[Get nursing jobs in Virginia by email](https://nursingjobs.now/job-alerts?state=VA&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Virginia by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=VA&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Virginia](../states/virginia.md) · [Other cities](../README.md#by-city)
 
@@ -19,6 +19,6 @@ description: "7 nurse extern, nurse intern and student nurse jobs in Manassas, V
 | UVA Health | [Nurse Extern- Medical Oncology](https://nursingjobs.now/jobs/uva-health/nurse-extern-medical-oncology?utm_source=github&utm_medium=nurse-externship-list) | Manassas, VA | $17.28/hr | **Jan 15** | Nov 2 |
 | UVA Health | [Nurse Extern- Med/Surg](https://nursingjobs.now/jobs/uva-health/nurse-extern-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Manassas, VA | $17.28/hr | **Jan 15** | Nov 2 |
 | UVA Health | [Nurse Extern- Intermediate Critical Care Unit](https://nursingjobs.now/jobs/uva-health/nurse-extern-intermediate-critical-care-unit?utm_source=github&utm_medium=nurse-externship-list) | Manassas, VA | $17.28/hr | **Jan 15** | Nov 2 |
-| UVA Health | [Nurse Extern- Emergency Department](https://nursingjobs.now/jobs/uva-health/nurse-extern-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Culpeper, VA and 2 more places | $17.28/hr | **Jan 15** | Nov 2 |
+| UVA Health | [Nurse Extern- Emergency Department](https://nursingjobs.now/jobs/uva-health/nurse-extern-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Manassas, VA | $17.28/hr | **Jan 15** | Nov 2 |
 | UVA Health | [Nurse Extern- Clinical Decision Unit](https://nursingjobs.now/jobs/uva-health/nurse-extern-clinical-decision-unit?utm_source=github&utm_medium=nurse-externship-list) | Manassas, VA | $17.28/hr | **Jan 15** | Nov 2 |
 | UVA Health | [Nurse Extern - Intensive Critical Care Unit](https://nursingjobs.now/jobs/uva-health/nurse-extern-intensive-critical-care-unit?utm_source=github&utm_medium=nurse-externship-list) | Manassas, VA | $17.28/hr | **Jan 15** | Nov 2 |

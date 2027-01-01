@@ -5,7 +5,7 @@ description: "10 nurse extern, nurse intern and student nurse jobs at UPMC. Upda
 
 # UPMC: nurse extern, nurse intern and student nurse jobs (2027)
 
-**10 listings, newest first. Updated Dec 31, 2026.**
+**10 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [UPMC on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/upmc?utm_source=github&utm_medium=nurse-externship-list).
 

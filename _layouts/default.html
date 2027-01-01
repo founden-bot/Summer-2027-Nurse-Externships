@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="icon" href="{{ '/assets/icon.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/nurses.css' | relative_url }}?v={{ site.github.build_revision }}">
+  <script defer src="{{ '/assets/lists.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
+  {%- comment -%}
+    The same Markdown feeds readers, assistants and this site. Derive a label from each actual
+    heading, once per table shape. Keep every link and the original order, even without JS.
+    A blank Markdown cell renders as one nonbreaking space in Kramdown.
+  {%- endcomment -%}
+  {%- assign parts = content | replace: '> </td>', '></td>' | replace: '>&nbsp;</td>', '></td>' | split: '<table>' -%}
+  {%- assign styles = '' -%}
+  {%- capture lists -%}
+    {%- for part in parts -%}
+      {%- unless forloop.first -%}
+        {%- assign list_index = forloop.index0 -%}
+        {%- assign heading = part | split: '</thead>' | first | split: '<tr>' | last -%}
+        {%- assign shape = heading | strip_html | normalize_whitespace | slugify | prepend: 'fields-' -%}
+        {%- assign fields = heading | split: '</th>' -%}
+        {%- assign card = 1 -%}
+        {%- for field in fields -%}
+          {%- assign title = field | strip_html | strip -%}
+          {%- if title == 'Job' or title == 'Program or job' or title == 'Event' -%}
+            {%- assign card = forloop.index -%}
+            {%- unless first_list -%}
+              {%- assign first_list = list_index -%}
+              {%- assign jump_label = 'View jobs' -%}
+              {%- if title == 'Event' -%}{%- assign jump_label = 'View events' -%}{%- endif -%}
+            {%- endunless -%}
+          {%- endif -%}
+        {%- endfor -%}
+        {%- assign selector = shape | prepend: '.' | append: ' ' -%}
+        {%- unless styles contains selector -%}
+          {%- capture rules -%}
+            {{ selector }}td:nth-child({{ card }}){order:-2;font-size:1.08rem;font-weight:650;color:var(--ink)}
+            {%- for field in fields -%}
+              {%- assign label = field | strip_html | strip -%}
+              {%- unless forloop.index == card or label == '' or label == 'Employer' or label == 'Agency' or label == 'Where' -%}
+                {{ selector }}td:nth-child({{ forloop.index }})::before{content:{{ label | jsonify }} " "}
+              {%- endunless -%}
+            {%- endfor -%}
+          {%- endcapture -%}
+          {%- assign styles = styles | append: rules -%}
+        {%- endunless -%}
+        <table class="{{ shape }}" role="table" id="list-{{ list_index }}">
+      {%- endunless -%}
+      {{ part }}
+    {%- endfor -%}
+  {%- endcapture -%}
+  <style>{{ styles }}</style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <a class="brand" href="https://nursingjobs.now/?utm_source=github&amp;utm_medium=nurse-externship-list"><img src="{{ '/assets/icon.svg' | relative_url }}" alt="" width="34" height="34">NursingJobs.Now</a>
+    {% unless page.url == '/' %}<a href="{{ '/' | relative_url }}">Full list</a>{% endunless %}
+  </header>
+  <main id="main">
+    {%- capture shortcuts -%}
+      <nav aria-label="On this list">
+        {%- if first_list -%}<a href="#list-{{ first_list }}">{{ jump_label }}</a>{%- endif -%}
+        {%- if content contains 'id="by-state"' -%}<a href="#by-state">By state</a>{%- endif -%}
+        {%- if content contains 'id="by-specialty"' -%}<a href="#by-specialty">By specialty</a>{%- endif -%}
+      </nav>
+    {%- endcapture -%}
+    {%- assign after_title = shortcuts | prepend: '</h1>' -%}
+    {{ lists | replace_first: '</h1>', after_title | replace: '<thead>', '<thead role="rowgroup">' | replace: '<tbody>', '<tbody role="rowgroup">' | replace: '<tr>', '<tr role="row">' | replace: '<th>', '<th scope="col" role="columnheader">' | replace: '<td>', '<td role="cell">' }}
+  </main>
+  <footer><a href="#top">Back to top</a></footer>
+</body>
+</html>

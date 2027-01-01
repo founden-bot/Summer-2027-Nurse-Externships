@@ -5,11 +5,11 @@ description: "40 nurse extern, nurse intern and student nurse jobs in Pennsylvan
 
 # Nurse externships and student nurse jobs in Pennsylvania (2027)
 
-**40 listings at 9 employers, newest first. Updated Dec 31, 2026.**
+**40 listings at 9 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/pennsylvania?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Pennsylvania by email](https://nursingjobs.now/job-alerts?state=PA&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Pennsylvania by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=PA&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [Philadelphia, PA](https://nursingjobs.now/nurse-externship-programs/in/philadelphia-pa?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -43,11 +43,11 @@ Before you sign: [what Pennsylvania law lets an employer ask back from a nurse w
 | Penn State Health | [Nurse Externship Neuro/Trauma - Med Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-neuro-trauma-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp HIll, PA |  |  | Dec 28 |
 | Jefferson Health | [Nurse Extern - Telemetry - FT - Day - Jefferson Einstein Philly](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-telemetry-ft-day-jefferson-einstein-philly?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA |  |  | Dec 17 |
 | Guthrie | [Student Nurse Care Partner - 6SW - Per Diem](https://nursingjobs.now/jobs/guthrie/student-nurse-care-partner-6sw-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Sayre, PA |  |  | Dec 16 |
-| Jefferson Health | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA; Camden County, NJ; Montgomery County, PA; Northeast Philadelphia, PA; Bucks County, PA |  |  | Dec 15 |
+| Jefferson Health | [Nurse Extern & New Grad Nurse Open Houses 2027](https://nursingjobs.now/jobs/jefferson-health/nurse-extern-new-grad-nurse-open-houses-2027?utm_source=github&utm_medium=nurse-externship-list) | Philadelphia, PA |  |  | Dec 15 |
 | WellSpan Health | [Nurse Extern - Summer 2027 - York Hospital](https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-york-hospital?utm_source=github&utm_medium=nurse-externship-list) | York, PA |  |  | Dec 11 |
 | WellSpan Health | [Summer 2027 Nurse Extern - Adult Psychiatric Inpatient](https://nursingjobs.now/jobs/wellspan-health/summer-2027-nurse-extern-adult-psychiatric-inpatient?utm_source=github&utm_medium=nurse-externship-list) | York, PA |  |  | Dec 9 |
 | UPMC | [Patient Care Technician, Nursing Student - T14 Surgical Trauma/Oncology](https://nursingjobs.now/jobs/upmc/patient-care-technician-nursing-student-t14-surgical-trauma-oncology?utm_source=github&utm_medium=nurse-externship-list) | Altoona, PA | $19.99 to $29.59/hr |  | Dec 9 |
-| St. Luke's University Health Network | [Patient Care (All Areas) or LPN – St. Luke’s School of Nursing Students](https://nursingjobs.now/jobs/st-lukes-university-health-network/patient-care-all-areas-or-lpn-st-luke-s-school-of-nursing-students?utm_source=github&utm_medium=nurse-externship-list) | Bethlehem, PA - 801 Ostrum St; Coaldale, PA - 360 W Ruddle St; Quakertown, PA - 3000 John Fries Highway; Orwigsburg, PA - 100 Paramount Blvd; Easton, PA - 250 S 21st St; Lehighton, PA - 211 N. 12th St; Allentown, PA - 421 Chew St; Lehighton, PA - 500 St. Luke's Drive; Stroudsburg, PA - 100 St. Lukes Lane; Easton, PA - 1872 St Lukes Blvd; Allentown, PA - 1736 Hamilton St; Phillipsburg, NJ - 185 Roseberry St; Quakertown, PA - 1021 Park Ave; Sellersville, PA - 807 Lawn Avenue; Allentown, PA - 521 Cetronia Rd |  |  | Dec 1 |
+| St. Luke's University Health Network | [Patient Care (All Areas) or LPN – St. Luke’s School of Nursing Students](https://nursingjobs.now/jobs/st-lukes-university-health-network/patient-care-all-areas-or-lpn-st-luke-s-school-of-nursing-students?utm_source=github&utm_medium=nurse-externship-list) | Bethlehem, PA; Coaldale, PA; Quakertown, PA; Orwigsburg, PA; Easton, PA; Lehighton, PA; Allentown, PA; Stroudsburg, PA; Sellersville, PA |  |  | Dec 1 |
 | Geisinger | [Nursing Student Summer Externship - Apply here for Interventional Radiology](https://nursingjobs.now/jobs/geisinger/nursing-student-summer-externship-apply-here-for-interventional-radiology?utm_source=github&utm_medium=nurse-externship-list) | Danville, PA |  |  | Nov 20 |
 | Guthrie | [PD Student Nurse Care Partner - 5 Main - Per Diem](https://nursingjobs.now/jobs/guthrie/pd-student-nurse-care-partner-5-main-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Sayre, PA |  |  | Nov 19 |
 | Geisinger | [Nursing Student Summer Externship - RN Cardiac Studies/Rehab](https://nursingjobs.now/jobs/geisinger/nursing-student-summer-externship-rn-cardiac-studies-rehab?utm_source=github&utm_medium=nurse-externship-list) | Lewistown, PA |  |  | Nov 12 |

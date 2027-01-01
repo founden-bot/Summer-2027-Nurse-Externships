@@ -5,11 +5,11 @@ description: "3 nurse extern, nurse intern and student nurse jobs in Jacksonvill
 
 # Nurse externships and student nurse jobs in Jacksonville, FL (2027)
 
-**3 listings at 2 employers, newest first. Updated Dec 31, 2026.**
+**3 listings at 2 employers, newest first. Updated Jan 1, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
-[Get nursing jobs in Florida by email](https://nursingjobs.now/job-alerts?state=FL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Florida by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=FL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Florida](../states/florida.md) · [Other cities](../README.md#by-city)
 

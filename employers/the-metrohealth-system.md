@@ -5,7 +5,7 @@ description: "5 nurse extern, nurse intern and student nurse jobs at The MetroHe
 
 # The MetroHealth System: nurse extern, nurse intern and student nurse jobs (2027)
 
-**5 listings, newest first. Updated Dec 31, 2026.**
+**5 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [The MetroHealth System on NursingJobs.Now](https://nursingjobs.now/employers/the-metrohealth-system?utm_source=github&utm_medium=nurse-externship-list).
 

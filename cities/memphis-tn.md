@@ -5,18 +5,18 @@ description: "10 nurse extern, nurse intern and student nurse jobs in Memphis, T
 
 # Nurse externships and student nurse jobs in Memphis, TN (2027)
 
-**10 listings at 1 employer, newest first. Updated Dec 31, 2026.**
+**10 listings at 1 employer, newest first. Updated Jan 1, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
-[Get nursing jobs in Tennessee by email](https://nursingjobs.now/job-alerts?state=TN&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Tennessee by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=TN&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Tennessee](../states/tennessee.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
 | Baptist Memorial Health Care | [Intern-Nurse II 3 East](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-3-east?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Dec 29 |
-| Baptist Memorial Health Care | [Intern-Nurse I](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-i?utm_source=github&utm_medium=nurse-externship-list) | Meridian, MS and 4 more places |  |  | Dec 21 |
+| Baptist Memorial Health Care | [Intern-Nurse I](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-i?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Dec 21 |
 | Baptist Memorial Health Care | [Intern-Nurse II-Operating Room](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-operating-room?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Dec 7 |
 | Baptist Memorial Health Care | [Intern-Nurse II 3 South](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-3-south?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Nov 6 |
 | Baptist Memorial Health Care | [Intern-Nurse II 5 West ICU Stepdown](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-5-west-icu-stepdown?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Nov 4 |

@@ -5,7 +5,7 @@ description: "10 nurse extern, nurse intern and student nurse jobs at Penn State
 
 # Penn State Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**10 listings, newest first. Updated Dec 31, 2026.**
+**10 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Penn State Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/penn-state-health?utm_source=github&utm_medium=nurse-externship-list).
 

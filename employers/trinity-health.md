@@ -5,7 +5,7 @@ description: "17 nurse extern, nurse intern and student nurse jobs at Trinity He
 
 # Trinity Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**17 listings, newest first. Updated Dec 31, 2026.**
+**17 listings, newest first. Updated Jan 1, 2027.**
 
 Read from its own job site. [Trinity Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/trinity-health?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -24,8 +24,8 @@ Read from its own job site. [Trinity Health on NursingJobs.Now](https://nursingj
 | Trinity Health | [Grand Rapids - Nurse Extern - Nursing Students Externship](https://nursingjobs.now/jobs/trinity-health/grand-rapids-nurse-extern-nursing-students-externship?utm_source=github&utm_medium=nurse-externship-list) | Grand Rapids, MI |  |  | Nov 29 |
 | Trinity Health | [RN Nurse Externship - Nursing Student](https://nursingjobs.now/jobs/trinity-health/rn-nurse-externship-nursing-student?utm_source=github&utm_medium=nurse-externship-list) | Muskegon, MI |  |  | Nov 24 |
 | Trinity Health | [Commitment Bonus! $7,500 RN Nurse Externship - Nursing Student](https://nursingjobs.now/jobs/trinity-health/commitment-bonus-7-500-rn-nurse-externship-nursing-student?utm_source=github&utm_medium=nurse-externship-list) | Muskegon, MI |  |  | Nov 24 |
-| Trinity Health | [Student Nurse Internship Program](https://nursingjobs.now/jobs/trinity-health/student-nurse-internship-program?utm_source=github&utm_medium=nurse-externship-list) | Hartford, CT | $20/hr | **Dec 31** | Nov 23 |
-| Trinity Health | [Student Nurse Internship](https://nursingjobs.now/jobs/trinity-health/student-nurse-internship?utm_source=github&utm_medium=nurse-externship-list) | Waterbury, CT | $17.50 to $23.80/hr | **Dec 31** | Nov 23 |
+| Trinity Health | [Student Nurse Internship Program](https://nursingjobs.now/jobs/trinity-health/student-nurse-internship-program?utm_source=github&utm_medium=nurse-externship-list) | Hartford, CT | $20/hr |  | Nov 23 |
+| Trinity Health | [Student Nurse Internship](https://nursingjobs.now/jobs/trinity-health/student-nurse-internship?utm_source=github&utm_medium=nurse-externship-list) | Waterbury, CT | $17.50 to $23.80/hr |  | Nov 23 |
 | Trinity Health | [Temporary CNA/Nurse Apprentice-Telemetry (Days)](https://nursingjobs.now/jobs/trinity-health/temporary-cna-nurse-apprentice-telemetry-days?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | Aug 26 |
 | Trinity Health | [Mount Carmel College of Nursing Student](https://nursingjobs.now/jobs/trinity-health/mount-carmel-college-of-nursing-student?utm_source=github&utm_medium=nurse-externship-list) | Columbus, OH |  |  | Jul 17 |
 | Trinity Health | [CNA/Nursing Assistant/Nurse Apprentice Full-Time Night Shift](https://nursingjobs.now/jobs/trinity-health/cna-nursing-assistant-nurse-apprentice-full-time-night-shift?utm_source=github&utm_medium=nurse-externship-list) | Boise, ID |  |  | May 28 |

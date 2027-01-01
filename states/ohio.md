@@ -5,11 +5,11 @@ description: "38 nurse extern, nurse intern and student nurse jobs in Ohio, at M
 
 # Nurse externships and student nurse jobs in Ohio (2027)
 
-**38 listings at 12 employers, newest first. Updated Dec 31, 2026.**
+**38 listings at 12 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/ohio?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Ohio by email](https://nursingjobs.now/job-alerts?state=OH&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Ohio by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=OH&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [Cleveland, OH](https://nursingjobs.now/nurse-externship-programs/in/cleveland-oh?utm_source=github&utm_medium=nurse-externship-list), [Cincinnati, OH](https://nursingjobs.now/nurse-externship-programs/in/cincinnati-oh?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -18,8 +18,8 @@ Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursin
 [Ohio deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=OH&utm_source=github&utm_medium=nurse-externship-list) · [Save Ohio dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=OH&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[Dayton Children's Hospital](https://nursingjobs.now/nurse-externship-deadlines?state=OH&utm_source=github&utm_medium=nurse-externship-list#dayton-childrens-hospital-externship-2027-01-04)**, Dayton, OH. Apply by Jan 4, 2027. Starts May 17, 2027.
-- **[VA Cincinnati](https://nursingjobs.now/nurse-externship-deadlines?state=OH&utm_source=github&utm_medium=nurse-externship-list#va-cincinnati-externship-2027-02-12)**, Cincinnati, OH. Published deadline Feb 12, 2027. Check application availability. Starts June 2027.
-- **[VA Northeast Ohio](https://nursingjobs.now/nurse-externship-deadlines?state=OH&utm_source=github&utm_medium=nurse-externship-list#va-northeast-ohio-externship-2027-01-01)**, Cleveland, OH. Apply Jan 1, 2027 to Jan 31, 2027. Starts June 2027.
+- **[VA Northeast Ohio](https://nursingjobs.now/nurse-externship-deadlines?state=OH&utm_source=github&utm_medium=nurse-externship-list#va-northeast-ohio-externship-2027-01-01)**, Cleveland, OH. Open now, apply by Jan 31, 2027. Starts June 2027.
+- **[VA Cincinnati](https://nursingjobs.now/nurse-externship-deadlines?state=OH&utm_source=github&utm_medium=nurse-externship-list#va-cincinnati-externship-2027-02-12)**, Cincinnati, OH. Apply by Feb 12, 2027. Starts June 2027.
 
 ## Jobs
 

@@ -5,11 +5,11 @@ description: "16 nurse extern, nurse intern and student nurse jobs in Georgia, a
 
 # Nurse externships and student nurse jobs in Georgia (2027)
 
-**16 listings at 9 employers, newest first. Updated Dec 31, 2026.**
+**16 listings at 9 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/georgia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Georgia by email](https://nursingjobs.now/job-alerts?state=GA&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Georgia by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=GA&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [Atlanta, GA](https://nursingjobs.now/nurse-externship-programs/in/atlanta-ga?utm_source=github&utm_medium=nurse-externship-list).
 

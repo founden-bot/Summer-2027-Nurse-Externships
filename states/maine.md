@@ -5,11 +5,11 @@ description: "1 nurse extern, nurse intern and student nurse jobs in Maine, at N
 
 # Nurse externships and student nurse jobs in Maine (2027)
 
-**1 listings at 1 employer, newest first. Updated Dec 31, 2026.**
+**1 listings at 1 employer, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Maine on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/maine?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Maine by email](https://nursingjobs.now/job-alerts?state=ME&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Maine by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=ME&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 ## When to apply in Maine
 

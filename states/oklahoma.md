@@ -5,17 +5,17 @@ description: "4 nurse extern, nurse intern and student nurse jobs in Oklahoma, a
 
 # Nurse externships and student nurse jobs in Oklahoma (2027)
 
-**4 listings at 2 employers, newest first. Updated Dec 31, 2026.**
+**4 listings at 2 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Oklahoma by email](https://nursingjobs.now/job-alerts?state=OK&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Oklahoma by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=OK&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 ## When to apply in Oklahoma
 
 [Oklahoma deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=OK&utm_source=github&utm_medium=nurse-externship-list) · [Save Oklahoma dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=OK&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[VA Oklahoma City](https://nursingjobs.now/nurse-externship-deadlines?state=OK&utm_source=github&utm_medium=nurse-externship-list#va-oklahoma-city-externship-2027-02-22)**, Oklahoma City. Published deadline Feb 22, 2027. Check application availability. Starts June 2027.
+- **[VA Oklahoma City](https://nursingjobs.now/nurse-externship-deadlines?state=OK&utm_source=github&utm_medium=nurse-externship-list#va-oklahoma-city-externship-2027-02-22)**, Oklahoma City. Apply by Feb 22, 2027. Starts June 2027.
 
 ## Jobs
 

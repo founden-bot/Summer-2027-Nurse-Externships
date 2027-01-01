@@ -5,11 +5,11 @@ description: "26 nurse extern, nurse intern and student nurse jobs whose title n
 
 # Nurse externships and student nurse jobs: Cardiac (2027)
 
-**26 listings at 15 employers in 10 states, newest first. Updated Dec 31, 2026.**
+**26 listings at 15 employers in 10 states, newest first. Updated Jan 1, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 24 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 20 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

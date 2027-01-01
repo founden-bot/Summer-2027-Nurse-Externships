@@ -5,11 +5,11 @@ description: "26 nurse extern, nurse intern and student nurse jobs in Tennessee,
 
 # Nurse externships and student nurse jobs in Tennessee (2027)
 
-**26 listings at 5 employers, newest first. Updated Dec 31, 2026.**
+**26 listings at 5 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Tennessee on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/tennessee?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Tennessee by email](https://nursingjobs.now/job-alerts?state=TN&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Tennessee by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=TN&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 ## When to apply in Tennessee
 
@@ -27,7 +27,7 @@ Before you sign: [what Tennessee law lets an employer ask back from a nurse who 
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Ballad Health | [CNA/Nursing Assistant/Nurse Intern](https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Elizabethton, TN and 7 more places |  |  | Dec 30 |
+| Ballad Health | [CNA/Nursing Assistant/Nurse Intern](https://nursingjobs.now/jobs/ballad-health/cna-nursing-assistant-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Elizabethton, TN; Rogersville, TN; Bristol, TN; Kingsport, TN; Johnson City, TN; Greeneville, TN |  |  | Dec 30 |
 | Baptist Memorial Health Care | [Intern-Nurse II 3 East](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-3-east?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Dec 29 |
 | LifePoint Health | [Nurse Extern (RN) PRN](https://nursingjobs.now/jobs/lifepoint-health/nurse-extern-rn-prn?utm_source=github&utm_medium=nurse-externship-list) | Lawrenceburg, TN |  |  | Dec 28 |
 | Erlanger Health | [Nurse Tech East Wing 3 PRN \* Nursing Student in the last year of Nursing School\*](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-east-wing-3-prn-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list) | Erlanger East Chattanooga, TN |  |  | Dec 24 |
@@ -39,13 +39,13 @@ Before you sign: [what Tennessee law lets an employer ask back from a nurse who 
 | Erlanger Health | [Nurse Tech 1 WW3 Renal PRN Nights Nursing Student in the last year of Nursing School](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-ww3-renal-prn-nights-nursing-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list) | Erlanger Baroness Hospital Chattanooga, TN |  |  | Dec 23 |
 | Erlanger Health | [Nurse Tech 1 NW6 Ortho/Trauma Neurosurgical PRN Nights Nursing Student in the last year of Nursing School](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-nw6-ortho-trauma-neurosurgical-prn-nights-nursing-student-in-the-last-year?utm_source=github&utm_medium=nurse-externship-list) | Erlanger Baroness Hospital Chattanooga, TN |  |  | Dec 23 |
 | Erlanger Health | [Nurse Tech 1 Cardiac Stepdown Unit RN Student in the last year of Nursing School](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-1-cardiac-stepdown-unit-rn-student-in-the-last-year-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list) | Erlanger Baroness Hospital Chattanooga, TN |  |  | Dec 23 |
-| Baptist Memorial Health Care | [Intern-Nurse II](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii?utm_source=github&utm_medium=nurse-externship-list) | Covington, TN and 2 more places |  |  | Dec 22 |
-| Baptist Memorial Health Care | [Intern-Nurse I](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-i?utm_source=github&utm_medium=nurse-externship-list) | Meridian, MS and 4 more places |  |  | Dec 21 |
+| Baptist Memorial Health Care | [Intern-Nurse II](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii?utm_source=github&utm_medium=nurse-externship-list) | Covington, TN |  |  | Dec 22 |
+| Baptist Memorial Health Care | [Intern-Nurse I](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-i?utm_source=github&utm_medium=nurse-externship-list) | Covington, TN; Huntingdon, TN; Memphis, TN |  |  | Dec 21 |
 | Williamson Health | [Nurse Extern - Float Pool - Part Time](https://nursingjobs.now/jobs/williamson-health/nurse-extern-float-pool-part-time?utm_source=github&utm_medium=nurse-externship-list) | Franklin, TN |  |  | Dec 20 |
 | Williamson Health | [Nurse Extern - Various Nursing Departments](https://nursingjobs.now/jobs/williamson-health/nurse-extern-various-nursing-departments?utm_source=github&utm_medium=nurse-externship-list) | Franklin, TN |  |  | Dec 17 |
 | Williamson Health | [Nurse Extern - Float Pool - PRN](https://nursingjobs.now/jobs/williamson-health/nurse-extern-float-pool-prn?utm_source=github&utm_medium=nurse-externship-list) | Franklin, TN |  |  | Dec 17 |
 | Baptist Memorial Health Care | [Intern-Nurse II-Operating Room](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-operating-room?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Dec 7 |
-| Ballad Health | [Nurse Intern](https://nursingjobs.now/jobs/ballad-health/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Norton, VA and 1 more place |  |  | Nov 12 |
+| Ballad Health | [Nurse Intern](https://nursingjobs.now/jobs/ballad-health/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Sneedville, TN |  |  | Nov 12 |
 | Baptist Memorial Health Care | [Intern-Nurse II 3 South](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-3-south?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Nov 6 |
 | Baptist Memorial Health Care | [Intern-Nurse II 5 West ICU Stepdown](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-5-west-icu-stepdown?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Nov 4 |
 | Baptist Memorial Health Care | [Intern-Nurse II 3 South Med/Surg](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-3-south-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Nov 2 |

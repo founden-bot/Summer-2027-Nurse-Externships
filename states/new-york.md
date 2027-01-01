@@ -5,11 +5,11 @@ description: "12 nurse extern, nurse intern and student nurse jobs in New York, 
 
 # Nurse externships and student nurse jobs in New York (2027)
 
-**12 listings at 9 employers, newest first. Updated Dec 31, 2026.**
+**12 listings at 9 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in New York by email](https://nursingjobs.now/job-alerts?state=NY&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in New York by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=NY&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [New York City, NY](https://nursingjobs.now/nurse-externship-programs/in/new-york-city-ny?utm_source=github&utm_medium=nurse-externship-list).
 

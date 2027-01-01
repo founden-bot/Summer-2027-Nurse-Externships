@@ -110,13 +110,30 @@ def money(n):
 
 
 def pay(job):
+    terms = job.get("graduate_pay")
     p = job.get("pay")
-    if not p:
-        return ""
-    return f"{money(p['low'])}/hr" if p["low"] == p["high"] else f"{money(p['low'])} to {money(p['high'])}/hr"
+    parts = []
+    if p:
+        rate = f"{money(p['low'])}/hr" if p["low"] == p["high"] else f"{money(p['low'])} to {money(p['high'])}/hr"
+        parts.append(f"Posted pay {rate}" if terms else rate)
+    if terms:
+        if terms.get("minimum"):
+            parts.append(f"{text(terms['minimum'])} minimum hiring rate")
+        parts.append(f"{text(terms['incentive'])} new grad incentive ({text(terms['condition'])})")
+    return ". ".join(parts)
 
 
-def where(job):
+def where(job, state=None, city=None):
+    # State and city pages use the same structured towns that admitted the
+    # opening. The first location on a multistate posting can be elsewhere.
+    if city and state:
+        return text(f"{city}, {state}")
+    if state and len(job["states"]) > 1:
+        here = dict.fromkeys(t["name"] for t in job.get("towns", []) if t["state"] == state)
+        if here:
+            return text("; ".join(f"{name}, {state}" for name in here))
+        # A county-only posting can be in this state without a named town.
+        return text(state)
     places = job.get("places") or []
     if not places:
         return ", ".join(job.get("states") or [])
@@ -209,6 +226,8 @@ def main():
         row["state"]: row["url"] for row in doc.get("graduate_applications", [])
         if kind == "residencies" and row["state"] in states
     }
+    pay_links = {row["state"]: row["pay"] for row in doc.get("graduate_applications", [])
+                 if row["state"] in applications and row.get("pay")}
 
     def compare_applications(codes, source):
         labels = []
@@ -271,11 +290,11 @@ def main():
         name = text(j["employer"])
         return name + (" (Check availability)" if j["employer_slug"] in down else "")
 
-    def rows(some):
+    def rows(some, state=None, city=None):
         out = ["| Employer | Job | Where | Pay in the posting | Apply by | Posted on |", "|---|---|---|---|---|---|"]
         for j in some:
             last = apply_by.get(j["url"])
-            out.append(f"| {hospital_label(j)} | [{text(j['title'])}]({link(j['url'])}) | {where(j)} | {pay(j)} | {'**' + day(last) + '**' if last else ''} | {day(j['posted'])} |")
+            out.append(f"| {hospital_label(j)} | [{text(j['title'])}]({link(j['url'])}) | {where(j, state, city)} | {pay(j)} | {'**' + day(last) + '**' if last else ''} | {day(j['posted'])} |")
         return out
 
     def employers_of(some):
@@ -289,6 +308,51 @@ def main():
     def page(path, title, description, lines):
         head = ["---", f"title: {json.dumps(title)}", f"description: {json.dumps(description)}", "---", "", f"# {title}", ""]
         written[path] = "\n".join(head + lines + [""])
+
+    # Keep one hospital job per link. The general hourly range can include
+    # experienced staff and is never the new graduate's minimum.
+    by_pay = {}
+    pay_intro = []
+    if kind == "residencies":
+        offers = [j for j in jobs if j.get("graduate_pay") and j["employer_slug"] not in down]
+        for j in offers:
+            if len(j["states"]) == 1 and j["states"][0] in states:
+                by_pay.setdefault(j["states"][0], []).append(j)
+        codes = sorted(by_pay, key=lambda c: (not any(j["graduate_pay"].get("minimum") for j in by_pay[c]), states[c]["name"]))
+        lines = [f"Updated {updated}. [All graduate openings](README.md)", "",
+                 "Compare the hiring rate separately from extra shift pay and incentives. Ask which hours qualify, when the bonus pays out and what you would owe if you leave early.", "",
+                 "Only openings with terms stated for new graduates appear here. If no minimum is shown, ask the recruiter which rate applies to a new graduate.", ""]
+        if by_pay:
+            count = sum(map(len, by_pay.values()))
+            pay_intro = [f"**[Compare new grad hiring rates, shift pay and incentives](starting-pay.md)** across {count} openings.", ""]
+            lines += [" · ".join(f"[{states[c]['name']} ({len(by_pay[c])})](#{states[c]['slug']})" for c in codes), ""]
+        else:
+            lines += ["No current openings have confirmed graduate pay details. Check the state lists for posted hourly ranges.", ""]
+        for code in codes:
+            lines += [f"## {states[code]['name']}", ""]
+            routes = pay_links.get(code, {})
+            choices = []
+            for key, label in [("minimum", "Minimum hiring rate"), ("incentive", "New grad incentive")]:
+                if key in routes:
+                    base, _, anchor = routes[key].partition("#")
+                    url = link(f"{base}&utm_campaign=graduate-pay&utm_content={key}#{anchor}")
+                    choices.append(f"[{label}]({url})")
+            if choices:
+                lines += ["Filter applications by " + " or ".join(choices) + ".", ""]
+            for j in by_pay[code]:
+                terms = j["graduate_pay"]
+                url = link(j["url"]) + "&utm_campaign=graduate-pay"
+                lines += [f"### [{text(j['title'])}]({url})", "", f"{hospital_label(j)} · {where(j)}", ""]
+                if terms.get("minimum"):
+                    lines.append(f"- Minimum hiring rate **{text(terms['minimum'])}**")
+                if terms.get("differential"):
+                    lines.append(f"- Shift differential · {text(terms['differential'])}")
+                lines += [f"- New grad incentive **{text(terms['incentive'])}** · {text(terms['condition'])}", ""]
+                if j.get("licensure"):
+                    lines += [text(j["licensure"]["note"]), ""]
+            lines += [f"[All graduate jobs in {states[code]['name']}](states/{states[code]['slug']}.md)", ""]
+        page("starting-pay.md", "New grad RN hiring rates, shift pay and incentives",
+             "Graduate nurse pay terms by opening, including shift restrictions and eligibility for hiring incentives.", lines)
 
     related = [f"[Working as an LPN or LVN while in school? Browse current openings]"
                f"(https://github.com/{OWNER}/LPN-LVN-Jobs-2027)"
@@ -403,7 +467,8 @@ def main():
              f"{n} {me['what']} in {s['name']}, at {names(who, 3)}. Updated every day.",
              [f"**{n} listings at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "",
               f"Read from the hospitals' own job sites.{'' if code in applications else more}", "",
-              *compare_applications([code], "state"), job_alert(code), "", *local_licenses, *near, *local_dates(code, s["name"]), note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some))
+              *([f"[Compare new grad pay and incentives in {s['name']}](../starting-pay.md#{s['slug']})", ""] if code in by_pay else []),
+              *compare_applications([code], "state"), job_alert(code), "", *local_licenses, *near, *local_dates(code, s["name"]), note, "", *sign, f"{back} · [Other states](../README.md#by-state)", ""] + rows(some, code))
     for key, some in big:
         name = some[0]["employer"]
         # Also include states with a published residency application window
@@ -425,7 +490,7 @@ def main():
         page(f"cities/{slug(city)}-{code.lower()}.md", f"{me['group']} in {city}, {code} (2027)",
              f"{len(some)} {me['what']} in {city}, {states[code]['name']}, at {names(who, 3)}. Updated every day.",
              [f"**{len(some)} listings at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "", *whole, note, "",
-              *compare_applications([code], "city"), job_alert(code), "", f"{back} · [All of {states[code]['name']}](../states/{states[code]['slug']}.md) · [Other cities](../README.md#by-city)", ""] + rows(some))
+              *compare_applications([code], "city"), job_alert(code), "", f"{back} · [All of {states[code]['name']}](../states/{states[code]['slug']}.md) · [Other cities](../README.md#by-city)", ""] + rows(some, code, city))
     for (key, name), some in specialties:
         who = employers_of(some)
         u = units.get(key)
@@ -530,12 +595,13 @@ def main():
 
     other_kind, other_words = me["other"]
     other = LISTS[other_kind]
-    with_pay = sum(1 for j in jobs if j.get("pay"))
+    with_pay = sum(1 for j in jobs if j.get("pay") or (j.get("graduate_pay") or {}).get("minimum"))
     readme = [
         f"# {me['title']}", "", me["intro"], "",
         f"**{len(jobs):,} listings at {len(by_hospital)} hospitals and care companies in {len(by_state)} states. Updated {updated}.**", "",
         f"[NursingJobs.Now]({link(me['page'])}) reads the hospitals' own job sites every night and this list updates twice a day. A job is "
-        f"added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it ({with_pay:,} of them do).", "",
+        f"added when the hospital posts it and taken off when the hospital takes it down. {with_pay:,} listings state an hourly rate or hiring minimum.", "",
+        *pay_intro,
         f"> {note}", "", me["before"], "", *compare_applications(applications, "overview"), *soon, *outage, *related,
         f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
         *([f"- When hospitals take applications: [{me['dates_title']}](application-dates.md), {len(dates)} windows"] if dates else []),
@@ -590,6 +656,7 @@ def main():
         "jobs": [{"hospital": j["employer"], "job_site_down": j["employer_slug"] in down, "title": j["title"], "places": j["places"], "states": j["states"], "pay_per_hour": j["pay"], "specialty": (j.get("specialty") or {}).get("name"), "units": [units[u]["name"] for u in j.get("units") or [] if u in units],
                   "start": j["start"]["label"] if j.get("start") else None, "apply_by": apply_by.get(j["url"]),
                   **({"licensure": j["licensure"]} if j.get("licensure") else {}),
+                  **({"graduate_pay": j["graduate_pay"]} if j.get("graduate_pay") else {}),
                   **({k: j["student"][k] for k in ("who_can_apply", "class_years", "runs")} if j.get("student") else {}), "posted_on": j["posted"], "url": link(j["url"])} for j in jobs],
     }, indent=1, ensure_ascii=False) + "\n"
     pages = f"https://{OWNER}.github.io/{me['repo']}/"

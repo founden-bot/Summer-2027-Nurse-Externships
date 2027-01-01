@@ -5,11 +5,11 @@ description: "1 nurse extern, nurse intern and student nurse jobs in North Dakot
 
 # Nurse externships and student nurse jobs in North Dakota (2027)
 
-**1 listings at 1 employer, newest first. Updated Dec 31, 2026.**
+**1 listings at 1 employer, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [North Dakota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/north-dakota?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in North Dakota by email](https://nursingjobs.now/job-alerts?state=ND&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in North Dakota by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=ND&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

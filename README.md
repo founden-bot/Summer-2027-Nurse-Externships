@@ -2,9 +2,9 @@
 
 Paid jobs for nursing students at US hospitals: nurse externships, nurse internships and student nurse positions. You work on a hospital unit beside a registered nurse, most often in the summer before your last year.
 
-**533 listings at 173 hospitals and care companies in 42 states. Updated Dec 31, 2026.**
+**533 listings at 173 hospitals and care companies in 42 states. Updated Jan 1, 2027.**
 
-[NursingJobs.Now](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list) reads the hospitals' own job sites every night and this list updates twice a day. A job is added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it (164 of them do).
+[NursingJobs.Now](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list) reads the hospitals' own job sites every night and this list updates twice a day. A job is added when the hospital posts it and taken off when the hospital takes it down. 164 listings state an hourly rate or hiring minimum.
 
 > "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -15,9 +15,9 @@ At our last check, 13 employers with 49 listings had application sites affected 
 [Working as an LPN or LVN while in school? Browse current openings](https://github.com/founden-bot/LPN-LVN-Jobs-2027) · [Jobs that train you as a nursing assistant](https://github.com/founden-bot/Paid-CNA-Training-by-State-2027)
 
 - Graduating in 2027? New grad RN jobs and nurse residencies have their own list: [New Grad Nurse Jobs and Nurse Residencies, 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
-- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 48 windows
+- When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 47 windows
 - Meet the people who hire: [Nurse hiring events and job fairs](https://github.com/founden-bot/Nurse-Hiring-Events), the days hospitals interview nurses, in person and online
-- [Get nursing jobs by email](https://nursingjobs.now/job-alerts?utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+- [Get student nurse jobs by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 - Practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/founden-bot/nursing-practice-questions)
 - Before you sign: [what a contract can make a nurse pay back, state by state](https://github.com/founden-bot/us-nurse-contract-laws)
 - Trained outside the United States: [recruiters that sponsor you, and nurse jobs that offer a visa](https://github.com/founden-bot/USA-Nurse-Jobs-Visa-Sponsorship)
@@ -55,22 +55,22 @@ Only the jobs whose title names a start are counted here.
 
 ## Application dates ahead
 
-The nearest 12 of 48. [Every date, with what each program asks](application-dates.md).
+The nearest 12 of 47. [Every date, with what each program asks](application-dates.md).
 
 | Hospital | Apply | Starts |
 |---|---|---|
-| [Mayo Clinic Health System](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list), Austin, Cannon Falls and Mankato, MN | Scheduled for Nov 2, 2026 to Dec 31, 2026. Check application availability | June 7, 2027 |
-| [Mayo Clinic Health System](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list), La Crosse and Eau Claire, WI | Scheduled for Nov 2, 2026 to Dec 31, 2026. Check application availability | June 2, 2027 |
-| [Mayo Clinic Rochester](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list), Rochester, MN | Scheduled for Nov 2, 2026 to Dec 31, 2026. Check application availability | June 7, 2027 |
-| [Trinity Health](https://nursingjobs.now/nurse-residency-programs/trinity-health?utm_source=github&utm_medium=nurse-externship-list), Connecticut | Apply by Dec 31, 2026 |  |
+| [Mayo Clinic Health System](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list), Austin, Cannon Falls and Mankato, MN | Open now, apply by Dec 31, 2026 | June 7, 2027 |
+| [Mayo Clinic Health System](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list), La Crosse and Eau Claire, WI | Open now, apply by Dec 31, 2026 | June 2, 2027 |
+| [Mayo Clinic Rochester](https://nursingjobs.now/nurse-residency-programs/mayo-clinic?utm_source=github&utm_medium=nurse-externship-list), Rochester, MN | Open now, apply by Dec 31, 2026 | June 7, 2027 |
 | [Dayton Children's Hospital](https://nursingjobs.now/nurse-residency-programs/dayton-childrens-hospital?utm_source=github&utm_medium=nurse-externship-list), Dayton, OH | Apply by Jan 4, 2027 | May 17, 2027 |
-| [UW Health](https://nursingjobs.now/nurse-residency-programs/uw-health?utm_source=github&utm_medium=nurse-externship-list), Madison, WI | Scheduled for Nov 23, 2026 to Jan 4, 2027. Check application availability | June 1, 2027 |
-| [AnMed](https://nursingjobs.now/nurse-residency-programs/anmed?utm_source=github&utm_medium=nurse-externship-list), Anderson, SC | Published deadline Jan 8, 2027. Check application availability |  |
+| [UW Health](https://nursingjobs.now/nurse-residency-programs/uw-health?utm_source=github&utm_medium=nurse-externship-list), Madison, WI | Open now, apply by Jan 4, 2027 | June 1, 2027 |
+| [AnMed](https://nursingjobs.now/jobs/anmed/summer-nurse-extern-summer-only?utm_source=github&utm_medium=nurse-externship-list), Anderson, SC | Apply by Jan 8, 2027 |  |
 | [UnityPoint Health - Meriter](https://nursingjobs.now/nurse-residency-programs/unitypoint-health?utm_source=github&utm_medium=nurse-externship-list), Madison, WI | Scheduled for Nov 9, 2026 to Jan 10, 2027. Check application availability | May 25, 2027 |
-| [Hunterdon Health](https://nursingjobs.now/nurse-residency-programs/hunterdon-health-care-system?utm_source=github&utm_medium=nurse-externship-list), Flemington, NJ | Scheduled for Dec 11, 2026 to Jan 15, 2027. Check application availability | May 25, 2027 |
-| [Northwestern Medicine](https://nursingjobs.now/nurse-residency-programs/northwestern-medicine?utm_source=github&utm_medium=nurse-externship-list), Chicago, IL | Scheduled for Dec 11, 2026 to Jan 15, 2027. Check application availability | May 26, 2027 |
+| [Hunterdon Health](https://nursingjobs.now/nurse-residency-programs/hunterdon-health-care-system?utm_source=github&utm_medium=nurse-externship-list), Flemington, NJ | Open now, apply by Jan 15, 2027 | May 25, 2027 |
+| [Northwestern Medicine](https://nursingjobs.now/nurse-residency-programs/northwestern-medicine?utm_source=github&utm_medium=nurse-externship-list), Chicago, IL | Open now, apply by Jan 15, 2027 | May 26, 2027 |
 | [United Health Services](https://nursingjobs.now/nurse-residency-programs/united-health-services-new-york?utm_source=github&utm_medium=nurse-externship-list), Binghamton, NY | Apply by Jan 15, 2027 | late May 2027 |
 | [UVA Community Health](https://nursingjobs.now/nurse-residency-programs/uva-health?utm_source=github&utm_medium=nurse-externship-list), Culpeper, Haymarket and Manassas, VA | Open now, apply by Jan 15, 2027 | June 14, 2027 |
+| [Guthrie](https://nursingjobs.now/nurse-residency-programs/guthrie?utm_source=github&utm_medium=nurse-externship-list), Binghamton, NY | Apply by Jan 17, 2027 | May 24, 2027 |
 
 ## Guides
 
@@ -81,7 +81,7 @@ The nearest 12 of 48. [Every date, with what each program asks](application-date
 - [216 dosage calculation practice problems, solved step by step](https://nursingjobs.now/dosage-calculation-practice?utm_source=github&utm_medium=nurse-externship-list)
 - [Nursing note examples for clinical paperwork, with blank versions](https://nursingjobs.now/nursing-note-examples?utm_source=github&utm_medium=nurse-externship-list)
 
-## The newest 296 jobs
+## The newest 297 jobs
 
 At most 5 of one employer. The state pages above hold all 533.
 
@@ -383,6 +383,7 @@ At most 5 of one employer. The state pages above hold all 533.
 | Novant Health (Check availability) | [Student Nurse Apprentice- Medical Surgical](https://nursingjobs.now/jobs/novant-health/student-nurse-apprentice-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Hilton Head, SC |  |  | Oct 27 |
 | Novant Health (Check availability) | [Student Nurse Apprentice](https://nursingjobs.now/jobs/novant-health/student-nurse-apprentice?utm_source=github&utm_medium=nurse-externship-list) | Hilton Head, SC |  |  | Oct 27 |
 | CHRISTUS Health | [Medical Assistant Non Certified - Nursing Externship Program - Sulphur Springs, TX](https://nursingjobs.now/jobs/christus-health/medical-assistant-non-certified-nursing-externship-program-sulphur-springs-tx?utm_source=github&utm_medium=nurse-externship-list) | Sulphur Springs, TX |  |  | Oct 27 |
+| VCU Health | [Nurse Extern - Summer 2027 - Tappahannock Hospital](https://nursingjobs.now/jobs/vcu-health/nurse-extern-summer-2027-tappahannock-hospital?utm_source=github&utm_medium=nurse-externship-list) | Tappahannock, VA |  |  | Oct 23 |
 
 ## Missing a hospital, or is a job closed?
 

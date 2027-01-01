@@ -5,11 +5,11 @@ description: "54 nurse extern, nurse intern and student nurse jobs in Wisconsin,
 
 # Nurse externships and student nurse jobs in Wisconsin (2027)
 
-**54 listings at 14 employers, newest first. Updated Dec 31, 2026.**
+**54 listings at 14 employers, newest first. Updated Jan 1, 2027.**
 
 Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-[Get nursing jobs in Wisconsin by email](https://nursingjobs.now/job-alerts?state=WI&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+[Get student nurse jobs in Wisconsin by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=WI&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [Milwaukee, WI](https://nursingjobs.now/nurse-externship-programs/in/milwaukee-wi?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -17,10 +17,10 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 
 [Wisconsin deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list) · [Save Wisconsin dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=WI&utm_source=github&utm_medium=nurse-externship-list)
 
-- **[Mayo Clinic Health System](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#mayo-clinic-wisconsin-externship-2026-11-02)**, La Crosse and Eau Claire, WI. Scheduled for Nov 2, 2026 to Dec 31, 2026. Check application availability. Starts June 2, 2027.
-- **[UW Health](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#uw-health-externship-2026-11-23)**, Madison, WI. Scheduled for Nov 23, 2026 to Jan 4, 2027. Check application availability. Starts June 1, 2027.
+- **[Mayo Clinic Health System](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#mayo-clinic-wisconsin-externship-2026-11-02)**, La Crosse and Eau Claire, WI. Open now, apply by Dec 31, 2026. Starts June 2, 2027.
+- **[UW Health](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#uw-health-externship-2026-11-23)**, Madison, WI. Open now, apply by Jan 4, 2027. Starts June 1, 2027.
 - **[UnityPoint Health - Meriter](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#unitypoint-health-externship-2026-11-09)**, Madison, WI. Scheduled for Nov 9, 2026 to Jan 10, 2027. Check application availability. Starts May 25, 2027.
-- **[VA Milwaukee](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#va-milwaukee-externship-2027-02-14)**, Milwaukee, WI. Published deadline Feb 14, 2027. Check application availability. Starts early June 2027.
+- **[VA Milwaukee](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#va-milwaukee-externship-2027-02-14)**, Milwaukee, WI. Apply by Feb 14, 2027. Starts early June 2027.
 - **[Aurora Health Care](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#advocate-health-wisconsin-externship-2027-01-11)**, Wisconsin. Applications open Jan 11, 2027, no deadline given. Starts June 2027.
 
 ## Jobs
@@ -36,9 +36,9 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 | ThedaCare | [Summer 2027 Nurse Externship](https://nursingjobs.now/jobs/thedacare/summer-2027-nurse-externship?utm_source=github&utm_medium=nurse-externship-list) | WI |  |  | Dec 17 |
 | Sanford Health | [Sanford Student Nurse Internship Program - Marshfield Medical Center](https://nursingjobs.now/jobs/sanford-health/sanford-student-nurse-internship-program-marshfield-medical-center?utm_source=github&utm_medium=nurse-externship-list) | WI, Marshfield |  |  | Dec 17 |
 | Beloit Health System | [Student Nurse - Cardiac ICU](https://nursingjobs.now/jobs/beloit-health-system/student-nurse-cardiac-icu?utm_source=github&utm_medium=nurse-externship-list) | Beloit, WI | $20/hr |  | Dec 15 |
-| Hospital Sisters Health System | [Nurse Extern I](https://nursingjobs.now/jobs/hospital-sisters-health-system/nurse-extern-i?utm_source=github&utm_medium=nurse-externship-list) | Springfield, IL and 8 more places | $18 to $25.20/hr |  | Dec 14 |
+| Hospital Sisters Health System | [Nurse Extern I](https://nursingjobs.now/jobs/hospital-sisters-health-system/nurse-extern-i?utm_source=github&utm_medium=nurse-externship-list) | Green Bay, WI | $18 to $25.20/hr |  | Dec 14 |
 | Mercyhealth | [Student Nurse Intern, Medical Unit - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-medical-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Mercyhealth Hospital and Trauma Center - Janesville, WI | $17.34/hr |  | Dec 10 |
-| Aspirus Health | [Nurse Intern](https://nursingjobs.now/jobs/aspirus/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Iron River, MI and 12 more places |  |  | Dec 10 |
+| Aspirus Health | [Nurse Intern](https://nursingjobs.now/jobs/aspirus/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Wausau, WI; Portage, WI; Woodruff, WI; Stevens Point, WI; Rhinelander, WI; Tomahawk, WI; Eagle River, WI; Wisconsin Rapids, WI; Medford, WI; Merrill, WI |  |  | Dec 10 |
 | Beloit Health System | [Student Nurse - Acute Care](https://nursingjobs.now/jobs/beloit-health-system/student-nurse-acute-care?utm_source=github&utm_medium=nurse-externship-list) | Beloit, WI | $20/hr |  | Dec 9 |
 | Sanford Health | [Student Nurse Internship, Summer 2027: Minocqua, WI](https://nursingjobs.now/jobs/sanford-health/student-nurse-internship-summer-2027-minocqua-wi?utm_source=github&utm_medium=nurse-externship-list) | WI, Minocqua |  |  | Dec 3 |
 | Mercyhealth | [Student Nurse Intern, Surg/Peds Unit - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-surg-peds-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Mercyhealth Hospital and Trauma Center - Janesville, WI | $17.34/hr |  | Dec 3 |
