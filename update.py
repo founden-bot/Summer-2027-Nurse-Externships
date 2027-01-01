@@ -346,7 +346,20 @@ def main():
         sys.exit("Calendar feed missing state or time details. Keeping the last list.")
     url_of = {e["name"]: e["url"] for e in doc["employers"]}
 
+    # Older snapshots give the availability check on the employer only.
+    availability = {e["url"]: not e["job_site_down"] for e in doc["employers"]}
+    for w in dates:
+        # A calendar alone cannot confirm that a hospital is accepting applications today.
+        available = availability.get(w.get("url") or url_of.get(w["hospital"]))
+        w["check_access"] = w.get("job_site_down", available is False or (available is None and w["open"]))
+        if w["check_access"] and "job_site_down" not in w:
+            span = " to ".join(day(d, year=True) for d in dict.fromkeys((w["opens"], w["closes"])) if d)
+            label = "Published deadline" if not w["opens"] else "Scheduled for"
+            w["apply"] = f"{label} {span}. Check application availability"
+
     def page_of(w):
+        if w["check_access"]:
+            return w.get("url") or url_of.get(w["hospital"]) or f"{me['dates']}#{w['id']}"
         some = w.get("jobs") or []
         return some[0]["url"] if len(some) == 1 else w.get("url") or url_of.get(w["hospital"]) or f"{me['dates']}#{w['id']}"
 
@@ -461,8 +474,9 @@ def main():
     if dates:
         months = {}
         for w in dates:
-            opened = w["open"]
-            months.setdefault("Open now" if opened else dt.date.fromisoformat(w["opens"]).strftime("Opening in %B %Y"), []).append(w)
+            group = ("Check application availability" if w["check_access"] else
+                     "Open now" if w["open"] else dt.date.fromisoformat(w["opens"]).strftime("Opening in %B %Y"))
+            months.setdefault(group, []).append(w)
         often = [w["hospital"] for w in dates]
         lines = [f"**{len(dates)} application windows at {len({w['hospital'] for w in dates})} hospitals and health systems, the first and last day to apply. "
                  f"Read on their own program pages and postings, last checked {day(doc['application_dates']['checked'], year=True)}.**", "",
@@ -479,7 +493,7 @@ def main():
             lines += [f"## {month}", ""]
             for w in some:
                 begins = f" Starts {text(w['start'])}." if w.get("start") else ""
-                words = text(w["apply"])
+                words = text(w["apply"]).rstrip(".")
                 lines.append(f"- **[{text(w['hospital'])}]({link(page_of(w))})**{place_of(w)}: {words}.{begins} {text(w['note'])}")
             lines.append("")
         page("application-dates.md", me["dates_title"],
@@ -496,7 +510,7 @@ def main():
     if kind == "residencies" and dates:
         checked = doc["application_dates"]["checked"]
         through = (dt.date.fromisoformat(checked) + dt.timedelta(days=15)).isoformat()
-        due = sorted((w for w in dates if checked <= (w.get("closes") or "") <= through),
+        due = sorted((w for w in dates if not w["check_access"] and checked <= (w.get("closes") or "") <= through),
                      key=lambda w: (w["closes"], w["hospital"], w["id"]))
         if due:
             soon = [f"## Residency deadlines through {day(through, year=True)}", "",
@@ -517,7 +531,7 @@ def main():
     readme = [
         f"# {me['title']}", "", me["intro"], "",
         f"**{len(jobs):,} listings at {len(by_hospital)} hospitals and care companies in {len(by_state)} states. Updated {updated}.**", "",
-        f"[NursingJobs.Now]({link(me['page'])}) reads the hospitals' own job sites every night and this list follows once a day. A job is "
+        f"[NursingJobs.Now]({link(me['page'])}) reads the hospitals' own job sites every night and this list updates twice a day. A job is "
         f"added when the hospital posts it and taken off when the hospital takes it down. Pay is shown only where the posting states it ({with_pay:,} of them do).", "",
         f"> {note}", "", me["before"], "", *compare_applications(applications, "overview"), *soon, *outage, *related,
         f"- {other_words}: [{other['title']}](https://github.com/{OWNER}/{other['repo']})",
