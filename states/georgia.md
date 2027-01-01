@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Georgia (2027)"
-description: "16 open nurse extern, nurse intern and student nurse jobs in Georgia, at Comfort Keepers, Right at Home Peachtree City, Northeast Georgia Health System and others. Updated every day."
+description: "16 nurse extern, nurse intern and student nurse jobs in Georgia, at Comfort Keepers, Right at Home Peachtree City, Northeast Georgia Health System and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Georgia (2027)
 
-**16 open at 9 employers, newest first. Updated Dec 31, 2026.**
+**16 listings at 9 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/georgia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -21,14 +21,14 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Piedmont Healthcare | [Nurse Extern, PRN, Nights](https://nursingjobs.now/jobs/piedmont-healthcare/nurse-extern-prn-nights?utm_source=github&utm_medium=nurse-externship-list) | Cartersville, GA |  |  | Dec 17 |
-| Piedmont Healthcare | [Nurse Extern, Cardiac/Tele, PRN](https://nursingjobs.now/jobs/piedmont-healthcare/nurse-extern-cardiac-tele-prn?utm_source=github&utm_medium=nurse-externship-list) | Athens, GA |  |  | Dec 17 |
+| Piedmont Healthcare (Check availability) | [Nurse Extern, PRN, Nights](https://nursingjobs.now/jobs/piedmont-healthcare/nurse-extern-prn-nights?utm_source=github&utm_medium=nurse-externship-list) | Cartersville, GA |  |  | Dec 17 |
+| Piedmont Healthcare (Check availability) | [Nurse Extern, Cardiac/Tele, PRN](https://nursingjobs.now/jobs/piedmont-healthcare/nurse-extern-cardiac-tele-prn?utm_source=github&utm_medium=nurse-externship-list) | Athens, GA |  |  | Dec 17 |
 | Advocate Health | [Summer Nurse Extern - 2027](https://nursingjobs.now/jobs/advocate-health/summer-nurse-extern-2027?utm_source=github&utm_medium=nurse-externship-list) | Macon, GA | $19/hr |  | Dec 11 |
 | Children's Healthcare of Atlanta | [Nurse Externship, Nursing Students graduating in May/July 2028](https://nursingjobs.now/jobs/childrens-healthcare-of-atlanta/nurse-externship-nursing-students-graduating-in-may-july-2028?utm_source=github&utm_medium=nurse-externship-list) | Atlanta, GA |  |  | Dec 1 |
 | Right at Home Peachtree City | [Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg](https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-flexible-schedule-same-day-pay-benefit-pkg?utm_source=github&utm_medium=nurse-externship-list) | Fayetteville, GA and 5 more places | $14 to $15/hr |  | Nov 26 |

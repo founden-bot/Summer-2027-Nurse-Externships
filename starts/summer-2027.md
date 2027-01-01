@@ -1,15 +1,15 @@
 ---
 title: "Nurse externships and student nurse jobs starting Summer 2027"
-description: "41 open nurse extern, nurse intern and student nurse jobs whose title names Summer 2027, at WellSpan Health, Advocate Health, Bon Secours and others. Updated every day."
+description: "41 nurse extern, nurse intern and student nurse jobs whose title names Summer 2027, at WellSpan Health, Advocate Health, Bon Secours and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs starting Summer 2027
 
-**41 open at 26 employers, newest first. Updated Dec 31, 2026.**
+**41 listings at 26 employers, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names this start are here. Many postings leave the date out of the title.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other start dates](../README.md#by-start-date)
 
@@ -54,5 +54,5 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 | WellSpan Health | [Summer 2027 Nurse Extern - Behavioral Health](https://nursingjobs.now/jobs/wellspan-health/summer-2027-nurse-extern-behavioral-health?utm_source=github&utm_medium=nurse-externship-list) | Lebanon, PA |  |  | Oct 8 |
 | WellSpan Health | [Nurse Extern - Summer 2027 - Good Samaritan Hospital](https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-good-samaritan-hospital?utm_source=github&utm_medium=nurse-externship-list) | Lebanon, PA |  |  | Oct 7 |
 | Calvert Health System | [Summer 2027 Student Nurse Externship](https://nursingjobs.now/jobs/calvert-health-system/summer-2027-student-nurse-externship?utm_source=github&utm_medium=nurse-externship-list) | Prince Frederick, MD | $22/hr |  | Sep 1 |
-| Bassett Healthcare Network | [Summer 2027 Student Nurse Intern](https://nursingjobs.now/jobs/bassett-healthcare-network/summer-2027-student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Cooperstown, NY | $18.38/hr |  | Aug 19 |
+| Bassett Healthcare Network (Check availability) | [Summer 2027 Student Nurse Intern](https://nursingjobs.now/jobs/bassett-healthcare-network/summer-2027-student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Cooperstown, NY | $18.38/hr |  | Aug 19 |
 | Spartanburg Regional Healthcare System | [Student Nurse Intern (SNI)- Summer 2027](https://nursingjobs.now/jobs/spartanburg-regional-healthcare-system/student-nurse-intern-sni-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Spartanburg, SC |  |  | May 7 |

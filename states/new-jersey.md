@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in New Jersey (2027)"
-description: "6 open nurse extern, nurse intern and student nurse jobs in New Jersey, at Hunterdon Health Care System, AtlantiCare, Atlantic Health and others. Updated every day."
+description: "6 nurse extern, nurse intern and student nurse jobs in New Jersey, at Hunterdon Health Care System, AtlantiCare, Atlantic Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in New Jersey (2027)
 
-**6 open at 5 employers, newest first. Updated Dec 31, 2026.**
+**6 listings at 5 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [New Jersey on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-jersey?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -21,7 +21,7 @@ Read from the hospitals' own job sites. [New Jersey on NursingJobs.Now](https://
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 Before you sign: [what New Jersey law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/new-jersey.html).
 

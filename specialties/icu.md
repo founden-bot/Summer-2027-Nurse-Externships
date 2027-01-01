@@ -1,17 +1,17 @@
 ---
 title: "Nurse externships and student nurse jobs: ICU (2027)"
-description: "30 open nurse extern, nurse intern and student nurse jobs whose title names ICU, at Advocate Health, Penn State Health, Ascension and others. Updated every day."
+description: "30 nurse extern, nurse intern and student nurse jobs whose title names ICU, at Advocate Health, Penn State Health, Ascension and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: ICU (2027)
 
-**30 open at 19 employers in 16 states, newest first. Updated Dec 31, 2026.**
+**30 listings at 19 employers in 16 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
 Where you could work next: **[New grad ICU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/icu?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 31 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -27,7 +27,7 @@ Where you could work next: **[New grad ICU nurse jobs and residencies](https://n
 | Ascension | [Nurse Intern Medical ICU](https://nursingjobs.now/jobs/ascension/nurse-intern-medical-icu?utm_source=github&utm_medium=nurse-externship-list) | Wichita, KS | $16.95 to $20.23/hr |  | Dec 21 |
 | Marshall Health Network | [Nurse Extern - SICU](https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-sicu?utm_source=github&utm_medium=nurse-externship-list) | Huntington, WV |  |  | Dec 17 |
 | Marshall Health Network | [Nurse Extern - ICU](https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-icu?utm_source=github&utm_medium=nurse-externship-list) | Huntington, WV |  |  | Dec 17 |
-| Universal Health Services | [Nurse Apprentice - MICU](https://nursingjobs.now/jobs/universal-health-services/nurse-apprentice-micu?utm_source=github&utm_medium=nurse-externship-list) | LAS VEGAS, NV | $18/hr |  | Dec 15 |
+| Universal Health Services (Check availability) | [Nurse Apprentice - MICU](https://nursingjobs.now/jobs/universal-health-services/nurse-apprentice-micu?utm_source=github&utm_medium=nurse-externship-list) | LAS VEGAS, NV | $18/hr |  | Dec 15 |
 | Beloit Health System | [Student Nurse - Cardiac ICU](https://nursingjobs.now/jobs/beloit-health-system/student-nurse-cardiac-icu?utm_source=github&utm_medium=nurse-externship-list) | Beloit, WI | $20/hr |  | Dec 15 |
 | Arkansas Children's | [Patient Care Technician PRN, CVICU, (Preferred: RN nursing students currently enrolled in nursing program)](https://nursingjobs.now/jobs/arkansas-childrens/patient-care-technician-prn-cvicu-preferred-rn-nursing-students-currently-enrolled-in?utm_source=github&utm_medium=nurse-externship-list) | Little Rock |  |  | Dec 11 |
 | McLeod Health | [Nurse Extern (FT) Medical Intensive Care Unit (MICU)](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-ft-medical-intensive-care-unit-micu?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 8 |

@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Oklahoma (2027)"
-description: "4 open nurse extern, nurse intern and student nurse jobs in Oklahoma, at Mercy, Universal Health Services. Updated every day."
+description: "4 nurse extern, nurse intern and student nurse jobs in Oklahoma, at Mercy, Universal Health Services. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Oklahoma (2027)
 
-**4 open at 2 employers, newest first. Updated Dec 31, 2026.**
+**4 listings at 2 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -19,7 +19,7 @@ Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 Before you sign: [what Oklahoma law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/oklahoma.html).
 
@@ -27,7 +27,7 @@ Before you sign: [what Oklahoma law lets an employer ask back from a nurse who l
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| Universal Health Services | [Nurse Tech - RN Student- Med Surg - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | ENID, OK |  |  | Dec 10 |
-| Universal Health Services | [Nurse Tech - RN Student - Stepdown - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-stepdown-prn?utm_source=github&utm_medium=nurse-externship-list) | ENID, OK |  |  | Dec 10 |
+| Universal Health Services (Check availability) | [Nurse Tech - RN Student- Med Surg - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | ENID, OK |  |  | Dec 10 |
+| Universal Health Services (Check availability) | [Nurse Tech - RN Student - Stepdown - PRN](https://nursingjobs.now/jobs/universal-health-services/nurse-tech-rn-student-stepdown-prn?utm_source=github&utm_medium=nurse-externship-list) | ENID, OK |  |  | Dec 10 |
 | Mercy | [Mercy OKC Summer Externship Program - Open to December 2027 & May 2028 RN Graduates](https://nursingjobs.now/jobs/mercy/mercy-okc-summer-externship-program-open-to-december-2027-may-2028-rn-graduates?utm_source=github&utm_medium=nurse-externship-list) | Mercy Hospital Oklahoma City | $18/hr | **Jan 29** | Dec 8 |
 | Mercy | [Nurse Intern (Non-Exempt)](https://nursingjobs.now/jobs/mercy/nurse-intern-non-exempt?utm_source=github&utm_medium=nurse-externship-list) | Mercy Hospital Oklahoma City |  |  | Nov 2 |

@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs for juniors (2027)"
-description: "84 open nurse externships and student nurse jobs that take nursing juniors, at UVA Health, Advocate Health, Marshall Health Network and others: who can apply, dates and pay."
+description: "84 nurse externships and student nurse jobs that take nursing juniors, at UVA Health, Advocate Health, Marshall Health Network and others: who can apply, dates and pay."
 ---
 
 # Nurse externships and student nurse jobs for juniors (2027)
 
-**84 open at 45 employers. Updated Dec 31, 2026.**
+**84 listings at 45 employers. Updated Dec 31, 2026.**
 
 Your class year now, in the 2026-27 school year. Hospitals say it in many ways ("completed two clinical semesters", "graduating in May 2028"), so we read each posting whole and put it under the years it leaves open. The ones with a last day to apply come first. Read the posting before you count on it.
 

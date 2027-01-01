@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Illinois (2027)"
-description: "29 open nurse extern, nurse intern and student nurse jobs in Illinois, at Mercyhealth, Hospital Sisters Health System, Advocate Health and others. Updated every day."
+description: "29 nurse extern, nurse intern and student nurse jobs in Illinois, at Mercyhealth, Hospital Sisters Health System, Advocate Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Illinois (2027)
 
-**29 open at 17 employers, newest first. Updated Dec 31, 2026.**
+**29 listings at 17 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -24,7 +24,7 @@ Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 Before you sign: [what Illinois law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/illinois.html).
 
@@ -57,7 +57,7 @@ Before you sign: [what Illinois law lets an employer ask back from a nurse who l
 | Advocate Health | [Nurse Extern - Tele/Observation](https://nursingjobs.now/jobs/advocate-health/nurse-extern-tele-observation?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $21.85 to $32.80/hr |  | Nov 17 |
 | Advocate Health | [Nurse Extern - Medical/Surgical (9 Stone)](https://nursingjobs.now/jobs/advocate-health/nurse-extern-medical-surgical-9-stone?utm_source=github&utm_medium=nurse-externship-list) | Chicago, IL | $21.85 to $32.80/hr |  | Nov 17 |
 | UW Health | [Professional Student Nurse Intern](https://nursingjobs.now/jobs/uw-health/professional-student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Rockford, IL | $18/hr |  | Nov 1 |
-| OSF HealthCare | [Summer Nurse Intern](https://nursingjobs.now/jobs/osf-healthcare/summer-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Peoria, IL and 12 more places | $20/hr |  | Oct 19 |
+| OSF HealthCare (Check availability) | [Summer Nurse Intern](https://nursingjobs.now/jobs/osf-healthcare/summer-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Peoria, IL and 12 more places | $20/hr |  | Oct 19 |
 | Blessing Hospital | [Nurse Intern](https://nursingjobs.now/jobs/blessing-hospital/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Quincy, IL |  | **Mar 1** | Sep 24 |
-| OSF HealthCare | [Heartland Community College RN Apprentice May 2027 Nursing Graduates](https://nursingjobs.now/jobs/osf-healthcare/heartland-community-college-rn-apprentice-may-2027-nursing-graduates?utm_source=github&utm_medium=nurse-externship-list) | BLOOMINGTON, IL | $18.50/hr |  | Apr 28 |
+| OSF HealthCare (Check availability) | [Heartland Community College RN Apprentice May 2027 Nursing Graduates](https://nursingjobs.now/jobs/osf-healthcare/heartland-community-college-rn-apprentice-may-2027-nursing-graduates?utm_source=github&utm_medium=nurse-externship-list) | BLOOMINGTON, IL | $18.50/hr |  | Apr 28 |
 | Jersey Community Hospital | [Student Nurse Tech - Per Diem](https://nursingjobs.now/jobs/jersey-community-hospital/student-nurse-tech-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Jerseyville, IL | $16 to $18/hr |  | Feb 11, 2025 |

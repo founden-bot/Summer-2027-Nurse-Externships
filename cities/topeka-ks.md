@@ -1,15 +1,15 @@
 ---
 title: "Nurse externships and student nurse jobs in Topeka, KS (2027)"
-description: "5 open nurse extern, nurse intern and student nurse jobs in Topeka, Kansas, at Stormont Vail Health, Encompass Health, The University of Kansas Health System. Updated every day."
+description: "5 nurse extern, nurse intern and student nurse jobs in Topeka, Kansas, at Stormont Vail Health, Encompass Health, The University of Kansas Health System. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Topeka, KS (2027)
 
-**5 open at 3 employers, newest first. Updated Dec 31, 2026.**
+**5 listings at 3 employers, newest first. Updated Dec 31, 2026.**
 
 **[Nurse externships and student nurse jobs in the Topeka, KS area](https://nursingjobs.now/nurse-externship-programs/in/topeka-ks?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [Get nursing jobs in Kansas by email](https://nursingjobs.now/job-alerts?state=KS&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 

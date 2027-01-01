@@ -1,17 +1,17 @@
 ---
 title: "Nurse externships and student nurse jobs in South Dakota (2027)"
-description: "2 open nurse extern, nurse intern and student nurse jobs in South Dakota, at Sanford Health. Updated every day."
+description: "2 nurse extern, nurse intern and student nurse jobs in South Dakota, at Sanford Health. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in South Dakota (2027)
 
-**2 open at 1 employer, newest first. Updated Dec 31, 2026.**
+**2 listings at 1 employer, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [South Dakota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-dakota?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
 [Get nursing jobs in South Dakota by email](https://nursingjobs.now/job-alerts?state=SD&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 

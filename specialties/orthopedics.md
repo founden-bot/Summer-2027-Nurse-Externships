@@ -1,17 +1,17 @@
 ---
 title: "Nurse externships and student nurse jobs: Ortho (2027)"
-description: "20 open nurse extern, nurse intern and student nurse jobs whose title names Ortho, at Advocate Health, MUSC Health, Universal Health Services and others. Updated every day."
+description: "20 nurse extern, nurse intern and student nurse jobs whose title names Ortho, at Advocate Health, MUSC Health, Universal Health Services and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Ortho (2027)
 
-**20 open at 11 employers in 10 states, newest first. Updated Dec 31, 2026.**
+**20 listings at 11 employers in 10 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
 Where you could work next: **[New grad Ortho nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/orthopedics?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 26 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -24,14 +24,14 @@ Where you could work next: **[New grad Ortho nurse jobs and residencies](https:/
 | Ascension | [Nurse Intern Ortho Neuro](https://nursingjobs.now/jobs/ascension/nurse-intern-ortho-neuro?utm_source=github&utm_medium=nurse-externship-list) | Wichita, KS | $16.95 to $20.23/hr |  | Dec 11 |
 | Advocate Health | [Nurse Extern II: 11ST Ortho Spine Joint Surgical - Spring 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-11st-ortho-spine-joint-surgical-spring-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 19 |
 | Advocate Health | [Nurse Extern II - Ortho MedSurg - Spring 2027 Grads - Aurora West Allis](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-ortho-medsurg-spring-2027-grads-aurora-west-allis?utm_source=github&utm_medium=nurse-externship-list) | West Allis, WI | $21.85 to $32.80/hr |  | Nov 19 |
-| Universal Health Services | [Student Nurse (SNAP) Orthopedics and General Surgery Part Time Nights](https://nursingjobs.now/jobs/universal-health-services/student-nurse-snap-orthopedics-and-general-surgery-part-time-nights?utm_source=github&utm_medium=nurse-externship-list) | BRADENTON, FL |  |  | Nov 18 |
+| Universal Health Services (Check availability) | [Student Nurse (SNAP) Orthopedics and General Surgery Part Time Nights](https://nursingjobs.now/jobs/universal-health-services/student-nurse-snap-orthopedics-and-general-surgery-part-time-nights?utm_source=github&utm_medium=nurse-externship-list) | BRADENTON, FL |  |  | Nov 18 |
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Orthopedics Neurology - 5th Floor - Lourdes Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-orthopedics-neurology-5th-floor-lourdes-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Paducah, KY |  |  | Nov 18 |
 | Advocate Health | [Nurse Extern II - MedSurg Ortho- Spring 2027 Grads - Aurora Baycare](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medsurg-ortho-spring-2027-grads-aurora-baycare?utm_source=github&utm_medium=nurse-externship-list) | Green Bay, WI | $21.85 to $32.80/hr |  | Nov 17 |
 | Advocate Health | [Nurse Extern II - Med Surg Ortho May 2027 Grads - Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-med-surg-ortho-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | MUSC Health | [RN Extern MUSC Florence Orthopedics/Neurology Unit - PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-orthopedics-neurology-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Nov 10 |
 | The MetroHealth System | [Nurse Intern-Ortho/Spine 6N OBC - Cleveland, OH](https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-ortho-spine-6n-obc-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list) | Cleveland, OH |  |  | Nov 5 |
-| Universal Health Services | [Student Nurse Orthopedics Per Diem Nights MMH](https://nursingjobs.now/jobs/universal-health-services/student-nurse-orthopedics-per-diem-nights-mmh?utm_source=github&utm_medium=nurse-externship-list) | BRADENTON, FL |  |  | Nov 2 |
-| Universal Health Services | [Nurse Extern- Ortho Med/Surg](https://nursingjobs.now/jobs/universal-health-services/nurse-extern-ortho-med-surg?utm_source=github&utm_medium=nurse-externship-list) | WEST PALM BEACH, FL |  |  | Nov 2 |
+| Universal Health Services (Check availability) | [Student Nurse Orthopedics Per Diem Nights MMH](https://nursingjobs.now/jobs/universal-health-services/student-nurse-orthopedics-per-diem-nights-mmh?utm_source=github&utm_medium=nurse-externship-list) | BRADENTON, FL |  |  | Nov 2 |
+| Universal Health Services (Check availability) | [Nurse Extern- Ortho Med/Surg](https://nursingjobs.now/jobs/universal-health-services/nurse-extern-ortho-med-surg?utm_source=github&utm_medium=nurse-externship-list) | WEST PALM BEACH, FL |  |  | Nov 2 |
 | MUSC Health | [RN Extern MUSC Florence Orthopedics/Neurology/Stroke Unit - PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-musc-florence-orthopedics-neurology-stroke-unit-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence |  |  | Oct 20 |
 | Nebraska Medicine | [Student Nurse Technician (SNT) - Orthopedic Medical Surgical (Nights)](https://nursingjobs.now/jobs/nebraska-medicine/student-nurse-technician-snt-orthopedic-medical-surgical-nights?utm_source=github&utm_medium=nurse-externship-list) | Omaha, NE |  |  | Oct 16 |
 | Nebraska Medicine | [Student Nurse Technician (SNT) - Orthopedic Medical Surgical](https://nursingjobs.now/jobs/nebraska-medicine/student-nurse-technician-snt-orthopedic-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Omaha, NE |  |  | Oct 16 |

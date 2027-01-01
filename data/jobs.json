@@ -2,10 +2,11 @@
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
  "updated": "2026-12-31",
- "note": "\"Posted on\" is the day a job went up, not a last day to apply. \"Apply by\" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.",
+ "note": "\"Posted on\" is the publication date. \"Apply by\" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.",
  "jobs": [
   {
    "hospital": "Marshall Health Network",
+   "job_site_down": false,
    "title": "Nurse Extern - Mother Baby Unit",
    "places": [
     "Huntington, WV"
@@ -25,6 +26,7 @@
   },
   {
    "hospital": "WVU Medicine",
+   "job_site_down": false,
    "title": "Nurse Extern - Open Heart Recovery",
    "places": [
     "Thomas Memorial Hospital (TMH)"
@@ -44,6 +46,7 @@
   },
   {
    "hospital": "TriHealth",
+   "job_site_down": false,
    "title": "Nurse Extern – Emergency Department",
    "places": [
     "Cincinnati, OH"
@@ -63,6 +66,7 @@
   },
   {
    "hospital": "Texas Health Resources",
+   "job_site_down": false,
    "title": "Nurse Extern, PT, Days, Float Pool",
    "places": [
     "Denton"
@@ -82,6 +86,7 @@
   },
   {
    "hospital": "Penn State Health",
+   "job_site_down": false,
    "title": "Nurse Externship - MEDICAL IMC 1",
    "places": [
     "Enola, PA"
@@ -101,6 +106,7 @@
   },
   {
    "hospital": "Penn State Health",
+   "job_site_down": false,
    "title": "Nurse Externship - Inpatient Nursing Womens Health 1",
    "places": [
     "Enola, PA"
@@ -120,6 +126,7 @@
   },
   {
    "hospital": "Penn State Health",
+   "job_site_down": false,
    "title": "Nurse Externship - Inpatient Nursing MED/SURG 1",
    "places": [
     "Enola, PA"
@@ -139,6 +146,7 @@
   },
   {
    "hospital": "Penn State Health",
+   "job_site_down": false,
    "title": "Nurse Externship - IP Nurs Med/Surg 2",
    "places": [
     "Enola, PA"
@@ -158,6 +166,7 @@
   },
   {
    "hospital": "Penn State Health",
+   "job_site_down": false,
    "title": "Nurse Externship - IP Nurs - MICU 1",
    "places": [
     "Enola, PA"
@@ -177,6 +186,7 @@
   },
   {
    "hospital": "Penn State Health",
+   "job_site_down": false,
    "title": "Nurse Externship - Emergency Services",
    "places": [
     "Enola, PA"
@@ -196,6 +206,7 @@
   },
   {
    "hospital": "Mount Sinai Medical Center (Miami Beach)",
+   "job_site_down": false,
    "title": "Registered Nurse Intern Acute Care",
    "places": [
     "Miami Beach, FL"
@@ -213,6 +224,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "Nurse Scholar (Nurse Extern) - 8W Neuro Acute Care",
    "places": [
     "UNIVERSITY HOSPITAL"
@@ -235,6 +247,7 @@
   },
   {
    "hospital": "Intermountain Health",
+   "job_site_down": false,
    "title": "Student Nurse Extern",
    "places": [
     "Good Samaritan Hospital"
@@ -258,6 +271,7 @@
   },
   {
    "hospital": "Fresenius Medical Care",
+   "job_site_down": false,
    "title": "Student Nurse Clinical Placement - Fairmont, WV",
    "places": [
     "Fairmont, WV"
@@ -275,6 +289,7 @@
   },
   {
    "hospital": "Fresenius Medical Care",
+   "job_site_down": false,
    "title": "Student Nurse Clinical Placement - Bruceton Mills, WV",
    "places": [
     "Bruceton Mills, WV"
@@ -292,6 +307,7 @@
   },
   {
    "hospital": "CHS (Community Health Systems)",
+   "job_site_down": false,
    "title": "Nurse Intern Telemetry",
    "places": [
     "Bullhead City, AZ"
@@ -311,6 +327,7 @@
   },
   {
    "hospital": "Banner Health",
+   "job_site_down": false,
    "title": "Nurse Extern PCU Oncology",
    "places": [
     "BUMC Tucson (1625 N Campbell Ave)"
@@ -331,6 +348,7 @@
   },
   {
    "hospital": "Ballad Health",
+   "job_site_down": false,
    "title": "CNA/Nursing Assistant/Nurse Intern",
    "places": [
     "Elizabethton, TN",
@@ -359,6 +377,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Temporary Nurse Apprentice Trauma Gen Surg (Nights)",
    "places": [
     "Boise, ID"
@@ -376,6 +395,7 @@
   },
   {
    "hospital": "SSM Health",
+   "job_site_down": false,
    "title": "Nurse Extern",
    "places": [
     "Baraboo, WI",
@@ -394,6 +414,7 @@
   },
   {
    "hospital": "Reid Health",
+   "job_site_down": false,
    "title": "Student Nurse Technician",
    "places": [
     "Reid Health Main Campus"
@@ -414,6 +435,7 @@
   },
   {
    "hospital": "Penn State Health",
+   "job_site_down": false,
    "title": "Nurse Externship - Adult Intensive Care Unit",
    "places": [
     "Camp HIll, PA"
@@ -433,6 +455,7 @@
   },
   {
    "hospital": "Penn State Health",
+   "job_site_down": false,
    "title": "Nurse Externship - Adult ICU",
    "places": [
     "Camp HIll, PA"
@@ -452,6 +475,7 @@
   },
   {
    "hospital": "LifePoint Health",
+   "job_site_down": false,
    "title": "Nurse Extern",
    "places": [
     "Maysville, KY",
@@ -478,6 +502,7 @@
   },
   {
    "hospital": "Jefferson Health",
+   "job_site_down": false,
    "title": "Nurse Extern (Part Time, Days) Northeast-Jefferson",
    "places": [
     "Northeast Philadelphia, PA"
@@ -495,6 +520,7 @@
   },
   {
    "hospital": "FMOL Health",
+   "job_site_down": false,
    "title": "Nurse Technician RN Student - Medical ICU",
    "places": [
     "Baton Rouge, LA"
@@ -514,6 +540,7 @@
   },
   {
    "hospital": "FMOL Health",
+   "job_site_down": false,
    "title": "Nurse Technician (RN Student) - Med 6",
    "places": [
     "Baton Rouge, LA"
@@ -531,6 +558,7 @@
   },
   {
    "hospital": "Corewell Health",
+   "job_site_down": false,
    "title": "Cardiac Progressive PRN Student Nurse",
    "places": [
     "St Joseph, MI"
@@ -550,6 +578,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II- ICU Stepdown",
    "places": [
     "Southaven, MS"
@@ -570,6 +599,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II 3 East",
    "places": [
     "Memphis, TN"
@@ -587,6 +617,7 @@
   },
   {
    "hospital": "University of Mississippi Medical Center",
+   "job_site_down": false,
    "title": "Student Nurse Tech I - Adult Hospital – Trauma/Surgery - Part Time",
    "places": [
     "Jackson, MS"
@@ -604,6 +635,7 @@
   },
   {
    "hospital": "UPMC",
+   "job_site_down": false,
    "title": "Casual Patient Care Technician/Nursing Student - Ortho Trauma (UPMC Presbyterian/9N)",
    "places": [
     "Pittsburgh, PA"
@@ -626,6 +658,7 @@
   },
   {
    "hospital": "Penn State Health",
+   "job_site_down": false,
    "title": "Nurse Externship Surgical Telemetry - Med/Surg",
    "places": [
     "Camp HIll, PA"
@@ -649,6 +682,7 @@
   },
   {
    "hospital": "Penn State Health",
+   "job_site_down": false,
    "title": "Nurse Externship Neuro/Trauma - Med Surg",
    "places": [
     "Camp HIll, PA"
@@ -672,6 +706,7 @@
   },
   {
    "hospital": "Mount Sinai Health System",
+   "job_site_down": false,
    "title": "2027 Summer Student Nurse Intern - Mount Sinai Health System",
    "places": [
     "NY"
@@ -692,6 +727,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Patient Care Assistant (PCA) - Clinical Nursing Student - Progressive Care Unit (PCU) - West Hospital",
    "places": [
     "GreenTwp, OH",
@@ -715,6 +751,7 @@
   },
   {
    "hospital": "LifePoint Health",
+   "job_site_down": false,
    "title": "Nurse Extern (RN) PRN",
    "places": [
     "Lawrenceburg, TN"
@@ -738,6 +775,7 @@
   },
   {
    "hospital": "LifePoint Health",
+   "job_site_down": false,
    "title": "Nurse Extern (RN)",
    "places": [
     "Beckley, WV"
@@ -761,6 +799,7 @@
   },
   {
    "hospital": "Hartford HealthCare",
+   "job_site_down": false,
    "title": "Student Nursing Technician",
    "places": [
     "Connecticut, CT",
@@ -782,6 +821,7 @@
   },
   {
    "hospital": "Baptist Health (Arkansas)",
+   "job_site_down": false,
    "title": "PCT RN Student IHA - LRPCT Resource Team",
    "places": [
     "Little Rock, AR"
@@ -804,6 +844,7 @@
   },
   {
    "hospital": "PIH Health",
+   "job_site_down": false,
    "title": "Student Nurse, DOU, Per Diem, Days",
    "places": [
     "Los Angeles, CA"
@@ -821,6 +862,7 @@
   },
   {
    "hospital": "Erlanger Health",
+   "job_site_down": false,
    "title": "Nurse Tech East Wing 3 PRN * Nursing Student in the last year of Nursing School*",
    "places": [
     "Erlanger East Chattanooga, TN"
@@ -843,6 +885,7 @@
   },
   {
    "hospital": "Erlanger Health",
+   "job_site_down": false,
    "title": "Nurse Tech 1 Estar/Surgical Admit Unit * Nursing Student in last year of Nursing School* PRN",
    "places": [
     "Erlanger Baroness Hospital Chattanooga, TN"
@@ -865,6 +908,7 @@
   },
   {
    "hospital": "Erlanger Health",
+   "job_site_down": false,
    "title": "Nurse Tech 1 East Wing 2 Nursing Student in the last year of Nursing School",
    "places": [
     "Erlanger East Chattanooga, TN"
@@ -887,6 +931,7 @@
   },
   {
    "hospital": "Denver Health",
+   "job_site_down": false,
    "title": "Nursing Extern 1 (NE1) - Surgical ICU (SICU)",
    "places": [
     "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204"
@@ -912,6 +957,7 @@
   },
   {
    "hospital": "Denver Health",
+   "job_site_down": false,
    "title": "Nursing Extern 1 (NE1) - Acute Care - Medical/Oncology",
    "places": [
     "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204"
@@ -937,6 +983,7 @@
   },
   {
    "hospital": "Denver Health",
+   "job_site_down": false,
    "title": "Nursing Extern 1 (NE1) - Acute Care - Med/Surg/Tele",
    "places": [
     "Main Campus - Pavilion A - 777 Bannock Street, Denver, CO 80204"
@@ -963,6 +1010,7 @@
   },
   {
    "hospital": "Baptist Health South Florida",
+   "job_site_down": false,
    "title": "Nurse Intern, Observation, Per Diem, 07A-7:30P",
    "places": [
     "Miami, FL"
@@ -988,6 +1036,7 @@
   },
   {
    "hospital": "Baptist Health South Florida",
+   "job_site_down": false,
    "title": "Nurse Intern, Emergency Department, PT, 7P-4:30A",
    "places": [
     "Miami, FL"
@@ -1013,6 +1062,7 @@
   },
   {
    "hospital": "Western Missouri Medical Center",
+   "job_site_down": false,
    "title": "Nurse Extern",
    "places": [
     "Warrensburg, MO"
@@ -1033,6 +1083,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Nurse Apprentice Neuro Surgical Trauma (Days)",
    "places": [
     "Boise, ID"
@@ -1052,6 +1103,7 @@
   },
   {
    "hospital": "Scottish Rite for Children",
+   "job_site_down": false,
    "title": "2027 Summer Nurse Extern Program",
    "places": [
     "Dallas, TX"
@@ -1074,6 +1126,7 @@
   },
   {
    "hospital": "SSM Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Cardiac Stepdown Unit",
    "places": [
     "Mount Vernon, IL"
@@ -1100,6 +1153,7 @@
   },
   {
    "hospital": "PIH Health",
+   "job_site_down": false,
    "title": "Student Nurse, Float Pool, Nursing Administration, Per Diem, Days",
    "places": [
     "Downey, CA"
@@ -1119,6 +1173,7 @@
   },
   {
    "hospital": "McLeod Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Intermediate Intensive Care Unit (INCU) - PRN",
    "places": [
     "Florence, SC"
@@ -1141,6 +1196,7 @@
   },
   {
    "hospital": "Erlanger Health",
+   "job_site_down": false,
    "title": "Nurse Tech 2 PRN Cardiac Short Stay RN student in the last semester of nursing school",
    "places": [
     "Erlanger Baroness Hospital Chattanooga, TN"
@@ -1166,6 +1222,7 @@
   },
   {
    "hospital": "Erlanger Health",
+   "job_site_down": false,
    "title": "Nurse Tech 2 NW9s Trauma/Surgical PRN Nursing Student in the last year of Nursing School",
    "places": [
     "Erlanger Baroness Hospital Chattanooga, TN"
@@ -1188,6 +1245,7 @@
   },
   {
    "hospital": "Erlanger Health",
+   "job_site_down": false,
    "title": "Nurse Tech 2 NW7 Neuro/Stroke PRN * Nursing Student in the last year of Nursing School*",
    "places": [
     "Erlanger Baroness Hospital Chattanooga, TN"
@@ -1212,6 +1270,7 @@
   },
   {
    "hospital": "Erlanger Health",
+   "job_site_down": false,
    "title": "Nurse Tech 1 WW3 Renal PRN Nights Nursing Student in the last year of Nursing School",
    "places": [
     "Erlanger Baroness Hospital Chattanooga, TN"
@@ -1236,6 +1295,7 @@
   },
   {
    "hospital": "Erlanger Health",
+   "job_site_down": false,
    "title": "Nurse Tech 1 NW6 Ortho/Trauma Neurosurgical PRN Nights Nursing Student in the last year of Nursing School",
    "places": [
     "Erlanger Baroness Hospital Chattanooga, TN"
@@ -1261,6 +1321,7 @@
   },
   {
    "hospital": "Erlanger Health",
+   "job_site_down": false,
    "title": "Nurse Tech 1 Cardiac Stepdown Unit RN Student in the last year of Nursing School",
    "places": [
     "Erlanger Baroness Hospital Chattanooga, TN"
@@ -1286,6 +1347,7 @@
   },
   {
    "hospital": "CHS (Community Health Systems)",
+   "job_site_down": false,
    "title": "Nurse Intern",
    "places": [
     "Birmingham, AL",
@@ -1308,6 +1370,7 @@
   },
   {
    "hospital": "Blessing Hospital",
+   "job_site_down": false,
    "title": "Certified Nursing Assistant (CNA)/ Student Nursing Assistant (SNA)",
    "places": [
     "Quincy, IL"
@@ -1331,6 +1394,7 @@
   },
   {
    "hospital": "Beacon Health System",
+   "job_site_down": false,
    "title": "Nursing Intern 2 KAL",
    "places": [
     "Kalamazoo, MI"
@@ -1351,6 +1415,7 @@
   },
   {
    "hospital": "Access: Supports for Living",
+   "job_site_down": false,
    "title": "I/DD Nursing Intern",
    "places": [
     "Middletown, NY"
@@ -1371,6 +1436,7 @@
   },
   {
    "hospital": "Western Missouri Medical Center",
+   "job_site_down": false,
    "title": "Student Nurse Tech w/ Stipend (PRN)",
    "places": [
     "Warrensburg, MO"
@@ -1391,6 +1457,7 @@
   },
   {
    "hospital": "WVU Medicine",
+   "job_site_down": false,
    "title": "Nurse Extern-Summer 2027",
    "places": [
     "Camden Clark Medical Center (CCMC)",
@@ -1416,6 +1483,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Emergency Department",
    "places": [
     "Grand Haven, MI"
@@ -1438,6 +1506,7 @@
   },
   {
    "hospital": "Saint Luke's Health System",
+   "job_site_down": false,
    "title": "Nursing Intern - Surgical Care",
    "places": [
     "Saint Luke's Hospital | 4401 Wornall Rd | Kansas City | MO"
@@ -1455,6 +1524,7 @@
   },
   {
    "hospital": "PACS Group",
+   "job_site_down": false,
    "title": "Nurse Apprentice",
    "places": [
     "Carson City, NV"
@@ -1472,6 +1542,7 @@
   },
   {
    "hospital": "Onvida Health",
+   "job_site_down": false,
    "title": "Nurse Extern II | Tower 2 | Night Shift | - Yuma, AZ",
    "places": [
     "Yuma, AZ"
@@ -1492,6 +1563,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Patient Care Technician (PCT) - Clinical Nursing Student - Site Float Pool - The Jewish Hospital - PRN",
    "places": [
     "Cincinnati, OH"
@@ -1514,6 +1586,7 @@
   },
   {
    "hospital": "McLeod Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Medical Surgical",
    "places": [
     "Little River, SC"
@@ -1536,6 +1609,7 @@
   },
   {
    "hospital": "McLeod Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Medical",
    "places": [
     "Little River, SC"
@@ -1556,6 +1630,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II",
    "places": [
     "Covington, TN",
@@ -1576,6 +1651,7 @@
   },
   {
    "hospital": "WVU Medicine",
+   "job_site_down": false,
    "title": "UHC-Nurse Externship Summer of 2027",
    "places": [
     "United Hospital Center (UHC)"
@@ -1598,6 +1674,7 @@
   },
   {
    "hospital": "Unity Health",
+   "job_site_down": false,
    "title": "Nurse Intern L, 6p-6a, PRN, Float Pool",
    "places": [],
    "states": [
@@ -1618,6 +1695,7 @@
   },
   {
    "hospital": "Silver Cross Hospital",
+   "job_site_down": false,
    "title": "Student Nurse Assistant",
    "places": [
     "New Lenox, Illinois"
@@ -1641,6 +1719,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Clinical Nursing Student - Nursing Float Pool - St. Elizabeth Boardman Hospital - PRN",
    "places": [
     "Boardman, OH"
@@ -1663,6 +1742,7 @@
   },
   {
    "hospital": "Encompass Health",
+   "job_site_down": false,
    "title": "Nurse Extern",
    "places": [
     "Town and Country, MO",
@@ -1694,6 +1774,7 @@
   },
   {
    "hospital": "Creative Solutions in Healthcare",
+   "job_site_down": false,
    "title": "Student Nurse Aide",
    "places": [
     "Yorktown, TX",
@@ -1726,6 +1807,7 @@
   },
   {
    "hospital": "ChristianaCare",
+   "job_site_down": false,
    "title": "Summer Only OR Year- Round Nurse Extern (Cecil, Newark and Wilmington Available)",
    "places": [
     "Union Hospital; Wilmington Hospital"
@@ -1751,6 +1833,7 @@
   },
   {
    "hospital": "CHS (Community Health Systems)",
+   "job_site_down": false,
    "title": "Student Nurse Intern PRN House Rotation",
    "places": [
     "Fort Wayne, IN"
@@ -1768,6 +1851,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse I",
    "places": [
     "Meridian, MS",
@@ -1790,6 +1874,7 @@
   },
   {
    "hospital": "Ascension",
+   "job_site_down": false,
    "title": "Nurse Intern Medical ICU",
    "places": [
     "Wichita, KS"
@@ -1815,6 +1900,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "2027 Nurse Residency Program I Early Application For 2026 Nurse Externs ONLY",
    "places": [
     "Charlotte, NC"
@@ -1835,6 +1921,7 @@
   },
   {
    "hospital": "Williamson Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Float Pool - Part Time",
    "places": [
     "Franklin, TN"
@@ -1857,6 +1944,7 @@
   },
   {
    "hospital": "The University of Kansas Health System",
+   "job_site_down": false,
    "title": "Student Nurse Tech - SF",
    "places": [
     "Topeka, KS"
@@ -1877,6 +1965,7 @@
   },
   {
    "hospital": "The University of Kansas Health System",
+   "job_site_down": false,
    "title": "Student Nurse Tech (SNT)",
    "places": [
     "Liberty, MO"
@@ -1897,6 +1986,7 @@
   },
   {
    "hospital": "The University of Kansas Health System",
+   "job_site_down": false,
    "title": "Nursing Extern - Summer 2027",
    "places": [
     "Kansas City, KS"
@@ -1917,6 +2007,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Nurse Extern - 5S Oncology Unit",
    "places": [
     "Pontiac, MI"
@@ -1939,6 +2030,7 @@
   },
   {
    "hospital": "TriHealth",
+   "job_site_down": false,
    "title": "Student Nurse Acute Care Tech - Inpatient Care Unit",
    "places": [
     "Oxford, OH"
@@ -1959,6 +2051,7 @@
   },
   {
    "hospital": "Saint Luke's Health System",
+   "job_site_down": false,
    "title": "Nursing Intern, Medical Specialty",
    "places": [
     "Saint Luke's East Hospital | 100 NE Saint Lukes Blvd | Lees Summit | MO"
@@ -1979,6 +2072,7 @@
   },
   {
    "hospital": "McLeod Health",
+   "job_site_down": false,
    "title": "Nurse Extern (PRN) 4th Nursing/Routine",
    "places": [
     "Loris, SC"
@@ -1999,6 +2093,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "Nurse Scholar (Nurse Extern) - 10W Trauma & Spine",
    "places": [
     "UNIVERSITY HOSPITAL"
@@ -2019,6 +2114,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "Nurse Scholar (Nurse Extern) - 10E Orthopedics",
    "places": [
     "UNIVERSITY HOSPITAL"
@@ -2041,6 +2137,7 @@
   },
   {
    "hospital": "Heritage Health",
+   "job_site_down": false,
    "title": "Medical Assistant, LPN, & Registered Nurse Student Placement|Accepting 2027 Students",
    "places": [],
    "states": [
@@ -2056,6 +2153,7 @@
   },
   {
    "hospital": "GBMC HealthCare",
+   "job_site_down": false,
    "title": "Emergency Department Nursing Student PRN 7a-7p",
    "places": [
     "GBMC Hospital"
@@ -2081,6 +2179,7 @@
   },
   {
    "hospital": "CHS (Community Health Systems)",
+   "job_site_down": false,
    "title": "PT Nurse Intern",
    "places": [
     "Foley, AL"
@@ -2101,6 +2200,7 @@
   },
   {
    "hospital": "CHS (Community Health Systems)",
+   "job_site_down": false,
    "title": "Nurse Intern Ortho",
    "places": [
     "Gadsden, AL"
@@ -2123,6 +2223,7 @@
   },
   {
    "hospital": "CHS (Community Health Systems)",
+   "job_site_down": false,
    "title": "Nurse Intern Neuro Med/Surg Nights",
    "places": [
     "Naples, FL"
@@ -2146,6 +2247,7 @@
   },
   {
    "hospital": "CHS (Community Health Systems)",
+   "job_site_down": false,
    "title": "Nurse Intern Neuro Med/Surg Days",
    "places": [
     "Naples, FL"
@@ -2169,6 +2271,7 @@
   },
   {
    "hospital": "Ascension",
+   "job_site_down": false,
    "title": "Nursing Intern",
    "places": [
     "Oshkosh, WI",
@@ -2194,6 +2297,7 @@
   },
   {
    "hospital": "Williamson Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Various Nursing Departments",
    "places": [
     "Franklin, TN"
@@ -2214,6 +2318,7 @@
   },
   {
    "hospital": "Williamson Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Float Pool - PRN",
    "places": [
     "Franklin, TN"
@@ -2236,6 +2341,7 @@
   },
   {
    "hospital": "ThedaCare",
+   "job_site_down": false,
    "title": "Summer 2027 Nurse Externship",
    "places": [],
    "states": [
@@ -2254,6 +2360,7 @@
   },
   {
    "hospital": "Sanford Health",
+   "job_site_down": false,
    "title": "Sanford Student Nurse Internship Program - Marshfield Medical Center",
    "places": [
     "WI, Marshfield"
@@ -2274,6 +2381,7 @@
   },
   {
    "hospital": "Piedmont Healthcare",
+   "job_site_down": true,
    "title": "Nurse Extern, PRN, Nights",
    "places": [
     "Cartersville, GA"
@@ -2291,6 +2399,7 @@
   },
   {
    "hospital": "Piedmont Healthcare",
+   "job_site_down": true,
    "title": "Nurse Extern, Cardiac/Tele, PRN",
    "places": [
     "Athens, GA"
@@ -2311,6 +2420,7 @@
   },
   {
    "hospital": "Phelps Health",
+   "job_site_down": false,
    "title": "Student Nurse Intern - Acute Medical Services | 0.1 IPT",
    "places": [
     "Phelps Health Hospital"
@@ -2328,6 +2438,7 @@
   },
   {
    "hospital": "Marshall Health Network",
+   "job_site_down": false,
    "title": "Nurse Intern - Telemetry I (Part Time) - 6162",
    "places": [
     "Huntington, WV"
@@ -2350,6 +2461,7 @@
   },
   {
    "hospital": "Marshall Health Network",
+   "job_site_down": false,
    "title": "Nurse Intern - IMCU (Part Time) - 6027",
    "places": [
     "Huntington, WV"
@@ -2370,6 +2482,7 @@
   },
   {
    "hospital": "Marshall Health Network",
+   "job_site_down": false,
    "title": "Nurse Intern - Cardiac Stepdown (Part Time) - 6028",
    "places": [
     "Huntington, WV"
@@ -2393,6 +2506,7 @@
   },
   {
    "hospital": "Marshall Health Network",
+   "job_site_down": false,
    "title": "Nurse Extern - SICU",
    "places": [
     "Huntington, WV"
@@ -2418,6 +2532,7 @@
   },
   {
    "hospital": "Marshall Health Network",
+   "job_site_down": false,
    "title": "Nurse Extern - NTU",
    "places": [
     "Huntington, WV"
@@ -2441,6 +2556,7 @@
   },
   {
    "hospital": "Marshall Health Network",
+   "job_site_down": false,
    "title": "Nurse Extern - ICU",
    "places": [
     "Huntington, WV"
@@ -2467,6 +2583,7 @@
   },
   {
    "hospital": "Marshall Health Network",
+   "job_site_down": false,
    "title": "Nurse Extern - 4 North Neuro",
    "places": [
     "Huntington, WV"
@@ -2493,6 +2610,7 @@
   },
   {
    "hospital": "Marshall Health Network",
+   "job_site_down": false,
    "title": "Nurse Extern - 2 East",
    "places": [
     "Huntington, WV"
@@ -2516,6 +2634,7 @@
   },
   {
    "hospital": "Marshall Health Network",
+   "job_site_down": false,
    "title": "Nurse Extern (Casual) - 6015",
    "places": [
     "Huntington, WV"
@@ -2536,6 +2655,7 @@
   },
   {
    "hospital": "Jefferson Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Telemetry - FT - Day - Jefferson Einstein Philly",
    "places": [
     "Philadelphia, PA"
@@ -2558,6 +2678,7 @@
   },
   {
    "hospital": "Deaconess Health System",
+   "job_site_down": false,
    "title": "LPN Opportunity for RN Students | PRN",
    "places": [
     "Anna, IL"
@@ -2581,6 +2702,7 @@
   },
   {
    "hospital": "Saint Luke's Health System",
+   "job_site_down": false,
    "title": "Nursing Intern - Pulmonary",
    "places": [
     "Saint Luke's Hospital | 4401 Wornall Rd | Kansas City | MO"
@@ -2601,6 +2723,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Clinical Nursing Student - Progressive Care - Lourdes Hospital - PRN",
    "places": [
     "Paducah, KY"
@@ -2623,6 +2746,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "RN Extern MUSC Florence Inpatient Oncology PRN",
    "places": [
     "Florence"
@@ -2642,6 +2766,7 @@
   },
   {
    "hospital": "Guthrie",
+   "job_site_down": false,
    "title": "Student Nurse Care Partner - 6SW - Per Diem",
    "places": [
     "Sayre, PA"
@@ -2662,6 +2787,7 @@
   },
   {
    "hospital": "Good Samaritan Hospital (Vincennes)",
+   "job_site_down": false,
    "title": "Summer Student Nurse Intern Program",
    "places": [
     "Vincennes, IN"
@@ -2684,6 +2810,7 @@
   },
   {
    "hospital": "WVU Medicine",
+   "job_site_down": false,
    "title": "Nurse Externship- Wheeling Hospital- June 2027 to June 2028",
    "places": [
     "Wheeling Hospital (WHH)"
@@ -2706,6 +2833,7 @@
   },
   {
    "hospital": "WVU Medicine",
+   "job_site_down": false,
    "title": "Nurse Externship- Reynolds Memorial Hospital- June 2027 to June 2028",
    "places": [
     "Reynolds Memorial Hospital (RMH)"
@@ -2728,6 +2856,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Nursing Student Apprentice MS Tele V (Per Diem Varied)",
    "places": [
     "HENDERSON, NV"
@@ -2750,6 +2879,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Nurse Apprentice - MICU",
    "places": [
     "LAS VEGAS, NV"
@@ -2772,6 +2902,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Temporary Nurse Apprentice Telemetry (Days)",
    "places": [
     "Boise, ID"
@@ -2791,6 +2922,7 @@
   },
   {
    "hospital": "The MetroHealth System",
+   "job_site_down": false,
    "title": "Nurse Intern - Neuroscience Center 6W - Cleveland, OH",
    "places": [
     "Cleveland, OH"
@@ -2813,6 +2945,7 @@
   },
   {
    "hospital": "Jefferson Health",
+   "job_site_down": false,
    "title": "Nurse Extern & New Grad Nurse Open Houses 2027",
    "places": [
     "Philadelphia, PA; Camden County, NJ; Montgomery County, PA; Northeast Philadelphia, PA; Bucks County, PA"
@@ -2831,6 +2964,7 @@
   },
   {
    "hospital": "CHRISTUS Health",
+   "job_site_down": false,
    "title": "Student Clinical - Nursing Internship - Lake Charles, LA",
    "places": [
     "Lake Charles, LA"
@@ -2848,6 +2982,7 @@
   },
   {
    "hospital": "Beloit Health System",
+   "job_site_down": false,
    "title": "Student Nurse - Cardiac ICU",
    "places": [
     "Beloit, WI"
@@ -2876,6 +3011,7 @@
   },
   {
    "hospital": "Baptist Health (Kentucky)",
+   "job_site_down": false,
    "title": "Summer 2027 SPICEE (Nurse Extern I) Program",
    "places": [
     "Lexington, KY"
@@ -2898,6 +3034,7 @@
   },
   {
    "hospital": "University of Maryland Medical System",
+   "job_site_down": false,
    "title": "Student Nurse, Neurotrauma IMC",
    "places": [
     "Baltimore, MD"
@@ -2921,6 +3058,7 @@
   },
   {
    "hospital": "Rochester Regional Health",
+   "job_site_down": false,
    "title": "Patient Care Tech - Registered Nursing Student: RGH PCT Float Pool - Rochester, NY",
    "places": [
     "Rochester, NY"
@@ -2946,6 +3084,7 @@
   },
   {
    "hospital": "Mercyhealth",
+   "job_site_down": false,
    "title": "Student Nurse Intern, Med-Surg - PRN",
    "places": [
     "Mercyhealth Freeport Hospital - Freeport, IL"
@@ -2971,6 +3110,7 @@
   },
   {
    "hospital": "Mercyhealth",
+   "job_site_down": false,
    "title": "Student Nurse Intern, Emergency Department - PRN",
    "places": [
     "Mercyhealth Freeport Hospital - Freeport, IL"
@@ -2996,6 +3136,7 @@
   },
   {
    "hospital": "Mercy",
+   "job_site_down": false,
    "title": "Mercy Hospital Springfield Nurse Externship Summer 2027",
    "places": [
     "Mercy Hospital Springfield"
@@ -3016,6 +3157,7 @@
   },
   {
    "hospital": "Hospital Sisters Health System",
+   "job_site_down": false,
    "title": "RN Residency and Nurse Extern II - Winter 2026 grads",
    "places": [
     "Shelbyville, IL",
@@ -3047,6 +3189,7 @@
   },
   {
    "hospital": "Hospital Sisters Health System",
+   "job_site_down": false,
    "title": "RN Residency and Nurse Extern II - Summer 2027 Grads",
    "places": [
     "Decatur, IL",
@@ -3080,6 +3223,7 @@
   },
   {
    "hospital": "Hospital Sisters Health System",
+   "job_site_down": false,
    "title": "Nurse Extern I",
    "places": [
     "Springfield, IL",
@@ -3109,6 +3253,7 @@
   },
   {
    "hospital": "Centra Health",
+   "job_site_down": false,
    "title": "2027 Nurse Extern Program",
    "places": [
     "Lynchburg, VA"
@@ -3134,6 +3279,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II- Med/Surg- 8T",
    "places": [
     "Southaven, MS"
@@ -3153,6 +3299,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II- Med/Surg- 7T",
    "places": [
     "Southaven, MS"
@@ -3172,6 +3319,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II- Med/Surg 9T",
    "places": [
     "Southaven, MS"
@@ -3191,6 +3339,7 @@
   },
   {
    "hospital": "NewYork-Presbyterian",
+   "job_site_down": false,
    "title": "Summer Nurse Extern Full-Time | Summer Program | Rotating Shifts",
    "places": [
     "White Plains, NY"
@@ -3214,6 +3363,7 @@
   },
   {
    "hospital": "WellSpan Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Summer 2027 - York Hospital",
    "places": [
     "York, PA"
@@ -3234,6 +3384,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "NURSE APPRENTICE, Med/Tele - Per Diem",
    "places": [
     "RENO, NV"
@@ -3256,6 +3407,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "NURSE APPRENTICE, Med/Surg 6 Unit - Per Diem",
    "places": [
     "SPARKS, NV"
@@ -3278,6 +3430,7 @@
   },
   {
    "hospital": "Orlando Health",
+   "job_site_down": true,
    "title": "Senior Nurse Intern - PCU Part Time Days",
    "places": [
     "MELBOURNE, FL"
@@ -3297,6 +3450,7 @@
   },
   {
    "hospital": "Northwestern Medicine",
+   "job_site_down": false,
    "title": "Student Nurse Intern Program - Summer 2027",
    "places": [
     "Chicago, IL"
@@ -3319,6 +3473,7 @@
   },
   {
    "hospital": "Northwestern Medicine",
+   "job_site_down": false,
    "title": "Student Nurse Extern Program - Summer 2027",
    "places": [
     "Chicago, IL"
@@ -3341,6 +3496,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Patient Care Assistant - Clinical Nursing Student - Progressive Care Unit (PCU) - West Hospital",
    "places": [
     "GreenTwp, OH"
@@ -3363,6 +3519,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Clinical Nursing Student - Patient Care Assistant - Progressive Care Unit (PCU) - West Hospital",
    "places": [
     "GreenTwp, OH"
@@ -3385,6 +3542,7 @@
   },
   {
    "hospital": "CommonSpirit Health",
+   "job_site_down": true,
    "title": "Student Nurse Worker",
    "places": [
     "Oxnard, CA"
@@ -3405,6 +3563,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II Med/Surg Nights",
    "places": [
     "New Albany, MS"
@@ -3424,6 +3583,7 @@
   },
   {
    "hospital": "Baptist Health South Florida",
+   "job_site_down": false,
    "title": "Nurse Intern, 2-Hope Multispecialty Stepdown, PT, 7A-7P",
    "places": [
     "Miami, FL"
@@ -3449,6 +3609,7 @@
   },
   {
    "hospital": "Ascension",
+   "job_site_down": false,
    "title": "Nurse Intern Ortho Neuro",
    "places": [
     "Wichita, KS"
@@ -3475,6 +3636,7 @@
   },
   {
    "hospital": "Ascension",
+   "job_site_down": false,
    "title": "Nurse Intern Observation Telemetry",
    "places": [
     "Wichita, KS"
@@ -3501,6 +3663,7 @@
   },
   {
    "hospital": "Arkansas Children's",
+   "job_site_down": false,
    "title": "Patient Care Technician PRN, CVICU, (Preferred: RN nursing students currently enrolled in nursing program)",
    "places": [
     "Little Rock"
@@ -3520,6 +3683,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Summer Nurse Extern - 2027",
    "places": [
     "Macon, GA"
@@ -3546,6 +3710,7 @@
   },
   {
    "hospital": "AdventHealth",
+   "job_site_down": false,
    "title": "Student Nurse Tech",
    "places": [
     "Parker, CO",
@@ -3583,6 +3748,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Nurse Tech - RN Student- Med Surg - PRN",
    "places": [
     "ENID, OK"
@@ -3602,6 +3768,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Nurse Tech - RN Student - Stepdown - PRN",
    "places": [
     "ENID, OK"
@@ -3621,6 +3788,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Nurse Apprentice Program (NAP) - Days",
    "places": [
     "GRAND RAPIDS, MI"
@@ -3638,6 +3806,7 @@
   },
   {
    "hospital": "Sentara Health",
+   "job_site_down": false,
    "title": "EVENTS: Registered Nursing Student Spring 2027 Virtual Learning",
    "places": [
     "Virginia Beach, VA"
@@ -3658,6 +3827,7 @@
   },
   {
    "hospital": "Mercyhealth",
+   "job_site_down": false,
    "title": "Student Nurse Intern, Medical Unit - PRN",
    "places": [
     "Mercyhealth Hospital and Trauma Center - Janesville, WI"
@@ -3681,6 +3851,7 @@
   },
   {
    "hospital": "Baptist Health South Florida",
+   "job_site_down": false,
    "title": "Nurse Intern, 4-Hope Neuro Cardiac Progressive Care, Per Diem, 7P-7A",
    "places": [
     "Miami, FL"
@@ -3708,6 +3879,7 @@
   },
   {
    "hospital": "Aspirus Health",
+   "job_site_down": false,
    "title": "Nurse Intern",
    "places": [
     "Iron River, MI",
@@ -3743,6 +3915,7 @@
   },
   {
    "hospital": "WellSpan Health",
+   "job_site_down": false,
    "title": "Summer 2027 Nurse Extern - Adult Psychiatric Inpatient",
    "places": [
     "York, PA"
@@ -3765,6 +3938,7 @@
   },
   {
    "hospital": "UPMC",
+   "job_site_down": false,
    "title": "Patient Care Technician, Nursing Student - T14 Surgical Trauma/Oncology",
    "places": [
     "Altoona, PA"
@@ -3790,6 +3964,7 @@
   },
   {
    "hospital": "Sanford Health",
+   "job_site_down": false,
    "title": "Student Nurse Internship Program - Sanford Watertown",
    "places": [
     "SD, Watertown"
@@ -3810,6 +3985,7 @@
   },
   {
    "hospital": "Saint Luke's Health System",
+   "job_site_down": false,
    "title": "Nurse Intern - CVRU",
    "places": [
     "Saint Luke's East Hospital | 100 NE Saint Lukes Blvd | Lees Summit | MO"
@@ -3827,6 +4003,7 @@
   },
   {
    "hospital": "ProMedica",
+   "job_site_down": false,
    "title": "Nurse Apprentice Program - Hickman Hospital",
    "places": [
     "Adrian"
@@ -3847,6 +4024,7 @@
   },
   {
    "hospital": "ProMedica",
+   "job_site_down": false,
    "title": "Nurse Apprentice Program - Fremont Memorial Hospital",
    "places": [
     "Fremont"
@@ -3867,6 +4045,7 @@
   },
   {
    "hospital": "ProMedica",
+   "job_site_down": false,
    "title": "Nurse Apprentice Program - Fostoria Community Hospital",
    "places": [
     "Fostoria"
@@ -3887,6 +4066,7 @@
   },
   {
    "hospital": "Mercyhealth",
+   "job_site_down": false,
    "title": "Student Nurse Intern, Telemetry - PRN",
    "places": [
     "Mercyhealth Freeport Hospital - Freeport, IL"
@@ -3909,6 +4089,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Clinical Nursing Student - Telemetry Unit - Anderson Hospital",
    "places": [
     "Cincinnati, OH"
@@ -3931,6 +4112,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Clinical Nursing Student - Springfield Regional Medical Center - PRN",
    "places": [
     "Springfield, OH"
@@ -3951,6 +4133,7 @@
   },
   {
    "hospital": "Creative Solutions in Healthcare",
+   "job_site_down": false,
    "title": "Student Nurse Aide $1000 Sign on Bonus",
    "places": [
     "McLean, TX"
@@ -3968,6 +4151,7 @@
   },
   {
    "hospital": "CommonSpirit Health",
+   "job_site_down": true,
    "title": "Nursing Student Extern",
    "places": [
     "Westminster, CO"
@@ -3988,6 +4172,7 @@
   },
   {
    "hospital": "CHS (Community Health Systems)",
+   "job_site_down": false,
    "title": "Nurse Intern Float Pool",
    "places": [
     "Gadsden, AL"
@@ -4010,6 +4195,7 @@
   },
   {
    "hospital": "Beloit Health System",
+   "job_site_down": false,
    "title": "Student Nurse - Acute Care",
    "places": [
     "Beloit, WI"
@@ -4035,6 +4221,7 @@
   },
   {
    "hospital": "Welia Health",
+   "job_site_down": false,
    "title": "Student Nurse Intern",
    "places": [
     "Mora, MN"
@@ -4055,6 +4242,7 @@
   },
   {
    "hospital": "WVU Medicine",
+   "job_site_down": false,
    "title": "Nurse Extern Behavioral Health Center",
    "places": [
     "Bluefield Behavioral Health Center"
@@ -4074,6 +4262,7 @@
   },
   {
    "hospital": "UF Health",
+   "job_site_down": true,
    "title": "Intern Nurse II | 7S Med/Surg | PRN",
    "places": [
     "Jacksonville, FL"
@@ -4093,6 +4282,7 @@
   },
   {
    "hospital": "Shirley Ryan AbilityLab",
+   "job_site_down": false,
    "title": "Nursing Student/PCT - Nursing Flex Staff, Registry",
    "places": [
     "Chicago, IL"
@@ -4116,6 +4306,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Clinical Nursing Student - Oncology Services - Springfield Regional Medical Center",
    "places": [
     "Springfield, OH"
@@ -4138,6 +4329,7 @@
   },
   {
    "hospital": "Mercy",
+   "job_site_down": false,
    "title": "Mercy OKC Summer Externship Program - Open to December 2027 & May 2028 RN Graduates",
    "places": [
     "Mercy Hospital Oklahoma City"
@@ -4163,6 +4355,7 @@
   },
   {
    "hospital": "McLeod Health",
+   "job_site_down": false,
    "title": "Nurse Extern (FT) Medical Intensive Care Unit (MICU)",
    "places": [
     "Little River, SC"
@@ -4185,6 +4378,7 @@
   },
   {
    "hospital": "Baptist Health Montgomery",
+   "job_site_down": false,
    "title": "Advanced Nursing Extern PRN Neuroscience",
    "places": [
     "Baptist Medical Center South"
@@ -4207,6 +4401,7 @@
   },
   {
    "hospital": "University of Maryland Medical System",
+   "job_site_down": false,
    "title": "Student Nurse, Cardiac Surgery ICU 2028 Graduate",
    "places": [
     "Baltimore, MD"
@@ -4232,6 +4427,7 @@
   },
   {
    "hospital": "Orlando Health",
+   "job_site_down": true,
    "title": "Summer Senior Nurse Extern Program: Orlando Health Hospitals",
    "places": [
     "Orlando, FL"
@@ -4249,6 +4445,7 @@
   },
   {
    "hospital": "Mercyhealth",
+   "job_site_down": false,
    "title": "Student Nurse Intern, ICU - PRN",
    "places": [
     "Mercyhealth Freeport Hospital - Freeport, IL"
@@ -4271,6 +4468,7 @@
   },
   {
    "hospital": "Hunterdon Health Care System",
+   "job_site_down": false,
    "title": "Nursing Intern",
    "places": [
     "Flemington, NJ"
@@ -4294,6 +4492,7 @@
   },
   {
    "hospital": "Hunterdon Health Care System",
+   "job_site_down": false,
    "title": "Nursing Extern",
    "places": [
     "Flemington, NJ"
@@ -4319,6 +4518,7 @@
   },
   {
    "hospital": "Hartford HealthCare",
+   "job_site_down": false,
    "title": "Student Nursing Technician - Per Diem",
    "places": [
     "Meriden, CT",
@@ -4340,6 +4540,7 @@
   },
   {
    "hospital": "Duke Health",
+   "job_site_down": false,
    "title": "DUSON Duke Health Nurse Extern (DNE) - Float Pool",
    "places": [
     "Durham, NC"
@@ -4362,6 +4563,7 @@
   },
   {
    "hospital": "CHRISTUS Health",
+   "job_site_down": false,
    "title": "Nurse Extern I - Nursing Internship - Shreveport, LA",
    "places": [
     "Shreveport, LA"
@@ -4379,6 +4581,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II-Operating Room",
    "places": [
     "Memphis, TN"
@@ -4398,6 +4601,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Nursing Student Apprentice IMC (Per Diem Varied)",
    "places": [
     "HENDERSON, NV"
@@ -4420,6 +4624,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Clinical Nursing Student - Nursing Float Pool - Lorain Hospital - PRN",
    "places": [
     "Lorain, OH"
@@ -4442,6 +4647,7 @@
   },
   {
    "hospital": "United Health Services (New York)",
+   "job_site_down": false,
    "title": "Summer Nurse Extern",
    "places": [
     "Johnson City, NY; Norwich, NY; Binghamton, NY"
@@ -4465,6 +4671,7 @@
   },
   {
    "hospital": "Providence",
+   "job_site_down": false,
    "title": "Nurse Extern - NICU - Providence Anchorage",
    "places": [
     "Anchorage, AK"
@@ -4490,6 +4697,7 @@
   },
   {
    "hospital": "Owensboro Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Integrated Care",
    "places": [
     "Owensboro Health Twin Lakes Medical Center - Leitchfield, KY"
@@ -4510,6 +4718,7 @@
   },
   {
    "hospital": "Moffitt Cancer Center",
+   "job_site_down": false,
    "title": "NURSE EXTERN II PRN- Nights Shift",
    "places": [
     "Magnolia Hospital; Moffitt McKinley Hospital"
@@ -4533,6 +4742,7 @@
   },
   {
    "hospital": "Intermountain Health",
+   "job_site_down": false,
    "title": "Nurse Extern",
    "places": [
     "Platte Valley Hospital"
@@ -4556,6 +4766,7 @@
   },
   {
    "hospital": "GBMC HealthCare",
+   "job_site_down": false,
    "title": "Nursing Student Pediatric Emergency and Inpatient Department (PRN)",
    "places": [
     "GBMC Hospital"
@@ -4582,6 +4793,7 @@
   },
   {
    "hospital": "Citizens Memorial",
+   "job_site_down": false,
    "title": "Student Nurse Apprentice",
    "places": [
     "Bolivar, MO"
@@ -4602,6 +4814,7 @@
   },
   {
    "hospital": "Broward Health",
+   "job_site_down": false,
    "title": "Nurse Extern",
    "places": [
     "Fort Lauderdale, FL",
@@ -4620,6 +4833,7 @@
   },
   {
    "hospital": "Ascension",
+   "job_site_down": false,
    "title": "Student Registered Nurse Intern",
    "places": [
     "Hoffman Estates, IL"
@@ -4643,6 +4857,7 @@
   },
   {
    "hospital": "Ascension",
+   "job_site_down": false,
    "title": "Student RN Intern Medical Surgical",
    "places": [
     "Hoffman Estates, IL"
@@ -4665,6 +4880,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Patient Care Tech - NURSING STUDENTS ONLY - Albany, Schenectady, Troy",
    "places": [
     "Albany, NY"
@@ -4688,6 +4904,7 @@
   },
   {
    "hospital": "Sanford Health",
+   "job_site_down": false,
    "title": "Student Nurse Internship, Summer 2027: Minocqua, WI",
    "places": [
     "WI, Minocqua"
@@ -4710,6 +4927,7 @@
   },
   {
    "hospital": "Mercyhealth",
+   "job_site_down": false,
    "title": "Student Nurse Intern, Surg/Peds Unit - PRN",
    "places": [
     "Mercyhealth Hospital and Trauma Center - Janesville, WI"
@@ -4732,6 +4950,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Patient Care Technician (PCT) - Clinical Nursing Student - Progressive Care Unit (PCU) - Anderson Hospital",
    "places": [
     "Cincinnati, OH"
@@ -4754,6 +4973,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Clinical Nursing Student (RN) - Med Surg Unit - Springfield Regional Medical Center - PRN",
    "places": [
     "Springfield, OH"
@@ -4776,6 +4996,7 @@
   },
   {
    "hospital": "Avita Health System",
+   "job_site_down": false,
    "title": "PCA - Student Nurse Resident",
    "places": [
     "Galion, OH"
@@ -4796,6 +5017,7 @@
   },
   {
    "hospital": "WVU Medicine",
+   "job_site_down": false,
    "title": "SRMC MedSurg Nurse Extern",
    "places": [
     "Summersville Regional Medical Center (SRMC)"
@@ -4815,6 +5037,7 @@
   },
   {
    "hospital": "Rochester Regional Health",
+   "job_site_down": false,
    "title": "Patient Care Tech - RN Nursing Student - Rochester, NY",
    "places": [
     "Rochester, NY"
@@ -4838,6 +5061,7 @@
   },
   {
    "hospital": "Bon Secours",
+   "job_site_down": false,
    "title": "2027 Summer Student Nursing Program - Hampton Roads",
    "places": [
     "Portsmouth, VA"
@@ -4863,6 +5087,7 @@
   },
   {
    "hospital": "Banner Health",
+   "job_site_down": false,
    "title": "Registered Nurse RN New Graduate Banner Health Nurse Externs & Transition to Practice Students",
    "places": [
     "Banner Health Corp Phoenix at The Bond (3200 E Camelback Rd); Banner Ocotillo Med Ctr (1405 S Alma School Rd); BUMC South Tucson (2800 E Ajo Way); Banner Childrens at Desert (1400 S Dobson Rd); Banner Thunderbird Med Ctr (5555 W Thunderbird Rd); Banner Payson Med Ctr (807 S Ponderosa St); Banner Goldfield Med Ctr (2050 W Southern Ave); BUMC Tucson (3838 N Campbell Ave); Banner Estrella Med Ctr (9201 W Thomas Rd); Banner Del Webb Med Ctr (14502 W Meeker Blvd); BUMC Tucson (1625 N Campbell Ave); Banner Boswell Med Ctr (10401 W Thunderbird Blvd); Banner Baywood Med Ctr (6644 E Baywood Ave); BUMC Tucson (1501 N Campbell Ave); BUMC Phoenix (1111 E McDowell Rd); Banner Ironwood Med Ctr (37000 N Gantzel Rd); Banner Gateway Med Ctr (1900 N Higley Rd); Banner Desert Med Ctr (1400 S Dobson Rd); Banner Casa Grande Med Ctr (1800 E Florence Blvd)"
@@ -4880,6 +5105,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Student Nurse Med-Surg 2RS Per Diem Days MMH",
    "places": [
     "BRADENTON, FL"
@@ -4899,6 +5125,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Student Nurse Cardiac Step-Down Diem Days MMH",
    "places": [
     "BRADENTON, FL"
@@ -4919,6 +5146,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Nursing Student Apprentice MS Tele 4E (Per Diem Days)",
    "places": [
     "HENDERSON, NV"
@@ -4941,6 +5169,7 @@
   },
   {
    "hospital": "UChicago Medicine",
+   "job_site_down": false,
    "title": "Specialty Nurse Intern, Registry , Adult Emergency Department",
    "places": [
     "Chicago, IL"
@@ -4969,6 +5198,7 @@
   },
   {
    "hospital": "St. Luke's University Health Network",
+   "job_site_down": false,
    "title": "Patient Care (All Areas) or LPN – St. Luke’s School of Nursing Students",
    "places": [
     "Bethlehem, PA - 801 Ostrum St; Coaldale, PA - 360 W Ruddle St; Quakertown, PA - 3000 John Fries Highway; Orwigsburg, PA - 100 Paramount Blvd; Easton, PA - 250 S 21st St; Lehighton, PA - 211 N. 12th St; Allentown, PA - 421 Chew St; Lehighton, PA - 500 St. Luke's Drive; Stroudsburg, PA - 100 St. Lukes Lane; Easton, PA - 1872 St Lukes Blvd; Allentown, PA - 1736 Hamilton St; Phillipsburg, NJ - 185 Roseberry St; Quakertown, PA - 1021 Park Ave; Sellersville, PA - 807 Lawn Avenue; Allentown, PA - 521 Cetronia Rd"
@@ -4990,6 +5220,7 @@
   },
   {
    "hospital": "CommonSpirit Health",
+   "job_site_down": true,
    "title": "Summer Nurse Intern Omaha",
    "places": [
     "Omaha, NE"
@@ -5007,6 +5238,7 @@
   },
   {
    "hospital": "CommonSpirit Health",
+   "job_site_down": true,
    "title": "Summer Nurse Intern Lincoln",
    "places": [
     "Lincoln, NE"
@@ -5024,6 +5256,7 @@
   },
   {
    "hospital": "CommonSpirit Health",
+   "job_site_down": true,
    "title": "Summer Nurse Intern Kearney",
    "places": [
     "Kearney, NE"
@@ -5041,6 +5274,7 @@
   },
   {
    "hospital": "CommonSpirit Health",
+   "job_site_down": true,
    "title": "Summer Nurse Intern Grand Island",
    "places": [
     "Grand Island, NE"
@@ -5058,6 +5292,7 @@
   },
   {
    "hospital": "Children's Healthcare of Atlanta",
+   "job_site_down": false,
    "title": "Nurse Externship, Nursing Students graduating in May/July 2028",
    "places": [
     "Atlanta, GA"
@@ -5080,6 +5315,7 @@
   },
   {
    "hospital": "UnitedHealth Group",
+   "job_site_down": false,
    "title": "Clinical Remediation Nurse Intern",
    "places": [
     "Eden Prairie, MN"
@@ -5106,6 +5342,7 @@
   },
   {
    "hospital": "SSM Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Telemetry",
    "places": [
     "Centralia, IL"
@@ -5131,6 +5368,7 @@
   },
   {
    "hospital": "Mercy",
+   "job_site_down": false,
    "title": "Medical-Surgical Nursing Student Practicum (Earn As You Learn) Spring 2027 – Mercy St. Louis",
    "places": [
     "Mercy Hospital St Louis"
@@ -5155,6 +5393,7 @@
   },
   {
    "hospital": "CommonSpirit Health",
+   "job_site_down": true,
    "title": "Student Nurse Tech",
    "places": [
     "Omaha, NE"
@@ -5175,6 +5414,7 @@
   },
   {
    "hospital": "AtlantiCare",
+   "job_site_down": false,
    "title": "Nurse Extern - Summer 2027",
    "places": [
     "NJ; Galloway, NJ; Atlantic City, NJ"
@@ -5200,6 +5440,7 @@
   },
   {
    "hospital": "Ascension",
+   "job_site_down": false,
    "title": "Student Nurse Intern",
    "places": [
     "Jacksonville, FL"
@@ -5220,6 +5461,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Grand Rapids - Nurse Extern - Nursing Students Externship",
    "places": [
     "Grand Rapids, MI"
@@ -5240,6 +5482,7 @@
   },
   {
    "hospital": "Right at Home Peachtree City",
+   "job_site_down": false,
    "title": "Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg",
    "places": [
     "Fayetteville, GA",
@@ -5265,6 +5508,7 @@
   },
   {
    "hospital": "Wooster Community Hospital",
+   "job_site_down": false,
    "title": "Nursing Student Intern - Women's Pavilion",
    "places": [
     "Wooster, OH"
@@ -5292,6 +5536,7 @@
   },
   {
    "hospital": "UF Health",
+   "job_site_down": true,
    "title": "Nurse Intern II | ED | PRN",
    "places": [
     "Jacksonville, FL"
@@ -5311,6 +5556,7 @@
   },
   {
    "hospital": "The MetroHealth System",
+   "job_site_down": false,
    "title": "Nurse Intern- Operating Room - Cleveland, OH",
    "places": [
     "Cleveland, OH"
@@ -5330,6 +5576,7 @@
   },
   {
    "hospital": "Saint Anthony Hospital",
+   "job_site_down": false,
    "title": "Student Nurse Extern I",
    "places": [
     "Chicago, IL"
@@ -5350,6 +5597,7 @@
   },
   {
    "hospital": "Presbyterian Healthcare Services",
+   "job_site_down": false,
    "title": "Nurse Intern - Santa Fe",
    "places": [
     "Presbyterian Santa Fe Medical Center"
@@ -5372,6 +5620,7 @@
   },
   {
    "hospital": "Pioneers Memorial Healthcare District",
+   "job_site_down": false,
    "title": "Nurse Intern Neo-Natal ICU",
    "places": [],
    "states": [
@@ -5392,6 +5641,7 @@
   },
   {
    "hospital": "Lexington Regional Health Center",
+   "job_site_down": false,
    "title": "Full-time Surgery Nursing Externship",
    "places": [
     "Lexington, NE"
@@ -5414,6 +5664,7 @@
   },
   {
    "hospital": "Hartford HealthCare",
+   "job_site_down": false,
    "title": "Student Nursing Technician (SNT) - Shea",
    "places": [
     "Willimantic, CT"
@@ -5434,6 +5685,7 @@
   },
   {
    "hospital": "GBMC HealthCare",
+   "job_site_down": false,
    "title": "Emergency Department Nursing Student PRN 1p-1a",
    "places": [
     "GBMC Hospital"
@@ -5459,6 +5711,7 @@
   },
   {
    "hospital": "Wellstar Health System",
+   "job_site_down": false,
    "title": "Summer Nurse Extern WMCG",
    "places": [
     "Augusta, GA"
@@ -5479,6 +5732,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "NURSE APPRENTICE, Acute Rehab - Per Diem",
    "places": [
     "RENO, NV"
@@ -5501,6 +5755,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "RN Nurse Externship - Nursing Student",
    "places": [
     "Muskegon, MI"
@@ -5523,6 +5778,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Commitment Bonus! $7,500 RN Nurse Externship - Nursing Student",
    "places": [
     "Muskegon, MI"
@@ -5545,6 +5801,7 @@
   },
   {
    "hospital": "Saint Luke's Health System",
+   "job_site_down": false,
    "title": "Nursing Intern- Medical Telemetry",
    "places": [
     "Saint Luke's North Hospital | 5830 NW Barry Rd | Kansas City | MO"
@@ -5564,6 +5821,7 @@
   },
   {
    "hospital": "Froedtert South",
+   "job_site_down": false,
    "title": "Student Nurse Intern - ICU",
    "places": [
     "Pleasant Prairie, WI"
@@ -5586,6 +5844,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Nurse Extern per Diem Nights",
    "places": [
     "PALM BEACH GARDENS, FL"
@@ -5603,6 +5862,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Student Nurse Internship Program",
    "places": [
     "Hartford, CT"
@@ -5628,6 +5888,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Student Nurse Internship",
    "places": [
     "Waterbury, CT"
@@ -5653,6 +5914,7 @@
   },
   {
    "hospital": "Shirley Ryan AbilityLab",
+   "job_site_down": false,
    "title": "Summer Nurse Intern",
    "places": [
     "Chicago, IL"
@@ -5675,6 +5937,7 @@
   },
   {
    "hospital": "Northeast Georgia Health System",
+   "job_site_down": false,
    "title": "2027 Nurse Extern Program",
    "places": [],
    "states": [
@@ -5693,6 +5956,7 @@
   },
   {
    "hospital": "Children's Wisconsin",
+   "job_site_down": false,
    "title": "NICU Nurse Intern - December 2027 Grad - Neenah, WI",
    "places": [
     "Neenah, WI"
@@ -5718,6 +5982,7 @@
   },
   {
    "hospital": "Carilion Clinic",
+   "job_site_down": false,
    "title": "Summer SOAR Nurse Externship",
    "places": [
     "Roanoke, VA"
@@ -5743,6 +6008,7 @@
   },
   {
    "hospital": "Baptist Health Montgomery",
+   "job_site_down": false,
    "title": "Student Nurse Apprentice I PRN CDU",
    "places": [
     "Baptist Medical Center East"
@@ -5763,6 +6029,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Nursing Student/Apprentice Austin Community College",
    "places": [
     "AUSTIN, TX"
@@ -5780,6 +6047,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "NURSING STUDENT/APPRENTICE Galen College",
    "places": [
     "AUSTIN, TX"
@@ -5797,6 +6065,7 @@
   },
   {
    "hospital": "VCU Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Summer 2027 - Community Memorial Hospital (CMH)",
    "places": [
     "South Hill, VA"
@@ -5819,6 +6088,7 @@
   },
   {
    "hospital": "UW Health",
+   "job_site_down": false,
    "title": "Nurse Extern",
    "places": [
     "Madison, WI"
@@ -5844,6 +6114,7 @@
   },
   {
    "hospital": "St. Elizabeth Healthcare",
+   "job_site_down": false,
    "title": "Student Nurse Achievement Program - Student Nurses Apply Here!",
    "places": [
     "Erlanger, Kentucky"
@@ -5864,6 +6135,7 @@
   },
   {
    "hospital": "Northeast Georgia Health System",
+   "job_site_down": false,
    "title": "Patient Care Tech - PCT Scholar Summer 2027- Nursing Students at Georgia Gwinnett College GGC",
    "places": [],
    "states": [
@@ -5882,6 +6154,7 @@
   },
   {
    "hospital": "Geisinger",
+   "job_site_down": false,
    "title": "Nursing Student Summer Externship - Apply here for Interventional Radiology",
    "places": [
     "Danville, PA"
@@ -5904,6 +6177,7 @@
   },
   {
    "hospital": "Atlantic Health",
+   "job_site_down": false,
    "title": "Atlantic Health Newton & Hackettstown Medical Center 2027 Summer Nurse Externship Program",
    "places": [
     "Morristown, NJ"
@@ -5929,6 +6203,7 @@
   },
   {
    "hospital": "Guthrie",
+   "job_site_down": false,
    "title": "PD Student Nurse Care Partner - 5 Main - Per Diem",
    "places": [
     "Sayre, PA"
@@ -5949,6 +6224,7 @@
   },
   {
    "hospital": "CommonSpirit Health",
+   "job_site_down": true,
    "title": "Student Nurse Technician",
    "places": [
     "Council Bluffs, IA"
@@ -5969,6 +6245,7 @@
   },
   {
    "hospital": "Cleveland Clinic",
+   "job_site_down": false,
    "title": "Student Nurse PRN Nursing Support - South Pointe Hospital",
    "places": [
     "Warrensville Hts, OH"
@@ -5989,6 +6266,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II: 11ST Ortho Spine Joint Surgical - Spring 2027 Grads - St. Luke's",
    "places": [
     "Milwaukee, WI"
@@ -6014,6 +6292,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Stroke/ACE MedSurg - Spring 2027 Grads - Aurora West Allis",
    "places": [
     "West Allis, WI"
@@ -6042,6 +6321,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Ortho MedSurg - Spring 2027 Grads - Aurora West Allis",
    "places": [
     "West Allis, WI"
@@ -6070,6 +6350,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Oncology MedSurg - Spring 2027 Grads - Aurora West Allis",
    "places": [
     "West Allis, WI"
@@ -6098,6 +6379,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - MedSurg Oncology - Winter 2027 Grads - Aurora Sheboygan",
    "places": [
     "Sheboygan, WI"
@@ -6124,6 +6406,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - MedSurg Cardiac Heart Failure - Spring 2027 Grads - St. Luke's",
    "places": [
     "Milwaukee, WI"
@@ -6152,6 +6435,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - MedSurg - Spring 2027 Grads - South Shore",
    "places": [
     "Cudahy, WI"
@@ -6179,6 +6463,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Intermediate Care - Spring 2027 Grads - Aurora West Allis",
    "places": [
     "West Allis, WI"
@@ -6206,6 +6491,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Cardiac Telemetry - Spring 2027 Grads - Aurora West Allis",
    "places": [
     "West Allis, WI"
@@ -6234,6 +6520,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Cardiac MedSurg - Spring 2027 Grads - South Shore",
    "places": [
     "Cudahy, WI"
@@ -6262,6 +6549,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Cardiac MedSurg - Spring 2027 Grads - Aurora Sheboygan",
    "places": [
     "Sheboygan, WI"
@@ -6288,6 +6576,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - 9LM Medical and Telemetry - Spring 2027 Grads - St. Luke's",
    "places": [
     "Milwaukee, WI"
@@ -6315,6 +6604,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - 4CD Geriatric Med/Tele Unit - Spring 2027 Grads - St Luke's",
    "places": [
     "Milwaukee, WI"
@@ -6342,6 +6632,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - 11LM Med/Surg Tele - Spring 2027 Grads - St. Luke's",
    "places": [
     "Milwaukee, WI"
@@ -6370,6 +6661,7 @@
   },
   {
    "hospital": "University Hospitals",
+   "job_site_down": false,
    "title": "Student Nurse",
    "places": [
     "Willoughby, OH",
@@ -6393,6 +6685,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Student Nurse (SNAP) Orthopedics and General Surgery Part Time Nights",
    "places": [
     "BRADENTON, FL"
@@ -6412,6 +6705,7 @@
   },
   {
    "hospital": "Southeast Health",
+   "job_site_down": false,
    "title": "Patient Care Student Nurse Intern II 0.6 Critical Care Unit",
    "places": [
     "SE Health Hospital"
@@ -6434,6 +6728,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Clinical Nursing Student - Orthopedics Neurology - 5th Floor - Lourdes Hospital - PRN",
    "places": [
     "Paducah, KY"
@@ -6457,6 +6752,7 @@
   },
   {
    "hospital": "Magnolia Regional Health Center",
+   "job_site_down": false,
    "title": "Nursing Extern",
    "places": [
     "Corinth, MS"
@@ -6477,6 +6773,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "2027 Summer Student Nursing Program - Cincinnati Market",
    "places": [
     "Cincinnati, OH"
@@ -6499,6 +6796,7 @@
   },
   {
    "hospital": "Beacon Health System",
+   "job_site_down": false,
    "title": "Nursing Intern 3N",
    "places": [
     "Kalamazoo, MI"
@@ -6519,6 +6817,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - MedSurg4 - Spring 2027 - Aurora Baycare",
    "places": [
     "Green Bay, WI"
@@ -6546,6 +6845,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - MedSurg Ortho- Spring 2027 Grads - Aurora Baycare",
    "places": [
     "Green Bay, WI"
@@ -6574,6 +6874,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - ICU - Spring 2027 Grads - St. Luke's South Shore",
    "places": [
     "Cudahy, WI"
@@ -6601,6 +6902,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Tele/Observation",
    "places": [
     "Chicago, IL"
@@ -6629,6 +6931,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Medical/Surgical (9 Stone)",
    "places": [
     "Chicago, IL"
@@ -6656,6 +6959,7 @@
   },
   {
    "hospital": "Unity Health",
+   "job_site_down": false,
    "title": "Nurse Intern R, Float Pool, PRN, 6a-6p",
    "places": [],
    "states": [
@@ -6676,6 +6980,7 @@
   },
   {
    "hospital": "UVA Health",
+   "job_site_down": false,
    "title": "Nurse Extern- Behavioral Medicine",
    "places": [
     "Manassas, VA"
@@ -6703,6 +7008,7 @@
   },
   {
    "hospital": "Riverside Health",
+   "job_site_down": false,
    "title": "N.E.A.T. - Nurse Extern Advancement Training Program",
    "places": [
     "Riverside College of Health Careers - Newport News, Virginia"
@@ -6726,6 +7032,7 @@
   },
   {
    "hospital": "Munson Healthcare",
+   "job_site_down": false,
    "title": "Nurse Externship - Nights",
    "places": [
     "Traverse City, Michigan"
@@ -6748,6 +7055,7 @@
   },
   {
    "hospital": "Munson Healthcare",
+   "job_site_down": false,
    "title": "Nurse Externship - Days",
    "places": [
     "Traverse City, Michigan"
@@ -6770,6 +7078,7 @@
   },
   {
    "hospital": "McLeod Health",
+   "job_site_down": false,
    "title": "Nurse Extern - 4th Nursing/Routine",
    "places": [
     "Loris, SC"
@@ -6790,6 +7099,7 @@
   },
   {
    "hospital": "MU Health Care",
+   "job_site_down": false,
    "title": "Student Nurse Externship 2027",
    "places": [
     "Columbia, MO"
@@ -6815,6 +7125,7 @@
   },
   {
    "hospital": "Beacon Health System",
+   "job_site_down": false,
    "title": "Nursing Intern KAL",
    "places": [
     "Kalamazoo, MI"
@@ -6835,6 +7146,7 @@
   },
   {
    "hospital": "Hospital Sisters Health System",
+   "job_site_down": false,
    "title": "Registered Nurse (RN)/Nurse Extern II - Spring/Summer 2027 New Graduates",
    "places": [
     "Green Bay, WI",
@@ -6861,6 +7173,7 @@
   },
   {
    "hospital": "Geisinger",
+   "job_site_down": false,
    "title": "Nursing Student Summer Externship - RN Cardiac Studies/Rehab",
    "places": [
     "Lewistown, PA"
@@ -6886,6 +7199,7 @@
   },
   {
    "hospital": "Ballad Health",
+   "job_site_down": false,
    "title": "Nurse Intern",
    "places": [
     "Norton, VA",
@@ -6908,6 +7222,7 @@
   },
   {
    "hospital": "Ascension",
+   "job_site_down": false,
    "title": "Nurse Intern ICU",
    "places": [
     "Mequon, WI"
@@ -6930,6 +7245,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Med Surg Ortho May 2027 Grads - Sinai",
    "places": [
     "Milwaukee, WI"
@@ -6958,6 +7274,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - May 2027 Grads - ACE/Stroke/Obs",
    "places": [
     "Milwaukee, WI"
@@ -6985,6 +7302,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Cardiac Surgical - May 2027 Grads - St. Luke's",
    "places": [
     "Milwaukee, WI"
@@ -7012,6 +7330,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Cardiac Medical Telemetry - May 2027 Grads - Sinai",
    "places": [
     "Milwaukee, WI"
@@ -7040,6 +7359,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Cardiac - Advanced Heart Failure - May 2027 Grads - St . Luke's",
    "places": [
     "Milwaukee, WI"
@@ -7067,6 +7387,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - CVICU - May 2027 Grads - St. Luke's",
    "places": [
     "Milwaukee, WI"
@@ -7089,6 +7410,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Student Nurse Med-Surg 4NT Per Diem Nights MMH",
    "places": [
     "BRADENTON, FL"
@@ -7108,6 +7430,7 @@
   },
   {
    "hospital": "The MetroHealth System",
+   "job_site_down": false,
    "title": "Nurse Intern- 9W Telemetry - Cleveland, OH",
    "places": [
     "Cleveland, OH"
@@ -7130,6 +7453,7 @@
   },
   {
    "hospital": "Fairview Health Services",
+   "job_site_down": true,
    "title": "Summer Nurse Intern",
    "places": [
     "Grand Rapids, MN"
@@ -7150,6 +7474,7 @@
   },
   {
    "hospital": "Care New England",
+   "job_site_down": true,
    "title": "Student Nurse Intern, Medical Surgical Unit",
    "places": [
     "Warwick, RI"
@@ -7169,6 +7494,7 @@
   },
   {
    "hospital": "University Hospitals",
+   "job_site_down": false,
    "title": "Student Nurse - TPMC ED",
    "places": [
     "Concord, OH"
@@ -7191,6 +7517,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "RN Extern MUSC Florence Orthopedics/Neurology Unit - PRN",
    "places": [
     "Florence"
@@ -7211,6 +7538,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "RN Extern - SICU PRN",
    "places": [
     "Florence"
@@ -7230,6 +7558,7 @@
   },
   {
    "hospital": "Hartford HealthCare",
+   "job_site_down": false,
    "title": "Student Nurse Tech (Per Diem) - Med Surg",
    "places": [
     "Bridgeport, CT"
@@ -7252,6 +7581,7 @@
   },
   {
    "hospital": "Vibra Healthcare",
+   "job_site_down": true,
    "title": "Nurse Apprentice Full Time Nursing Students",
    "places": [
     "New Bedford, MA",
@@ -7273,6 +7603,7 @@
   },
   {
    "hospital": "University Hospitals",
+   "job_site_down": false,
    "title": "Student Nurse - Samaritan/Ashland",
    "places": [
     "Ashland, OH"
@@ -7293,6 +7624,7 @@
   },
   {
    "hospital": "Northern Light Health",
+   "job_site_down": false,
    "title": "Nursing Student Extern/CNA",
    "places": [
     "Bangor, ME"
@@ -7318,6 +7650,7 @@
   },
   {
    "hospital": "McLeod Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Cardiology - PRN",
    "places": [
     "Florence, SC"
@@ -7340,6 +7673,7 @@
   },
   {
    "hospital": "Cleveland Clinic",
+   "job_site_down": false,
    "title": "Student Nurse PRN Nursing Support - Fairview Hospital",
    "places": [
     "Cleveland, OH"
@@ -7360,6 +7694,7 @@
   },
   {
    "hospital": "Bon Secours",
+   "job_site_down": false,
    "title": "2027 Summer Student Nursing Program - Greenville Market",
    "places": [
     "Greenville, SC"
@@ -7382,6 +7717,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Medical Telemetry Observation - May 2027 Grads - St. Luke's",
    "places": [
     "Milwaukee, WI"
@@ -7410,6 +7746,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Inpatient Float Pool - May 2027 grads",
    "places": [
     "Grafton, WI"
@@ -7437,6 +7774,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Cardiac/Neuro Med/Surg Unit - May 2027 Grads",
    "places": [
     "Grafton, WI"
@@ -7466,6 +7804,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Cardiac Angioplasty 10S - May 2027 Grads",
    "places": [
     "Milwaukee, WI"
@@ -7493,6 +7832,7 @@
   },
   {
    "hospital": "Spartanburg Regional Healthcare System",
+   "job_site_down": false,
    "title": "Student Nurse Associate- Spring 2027",
    "places": [
     "Spartanburg, SC"
@@ -7513,6 +7853,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II 3 South",
    "places": [
     "Memphis, TN"
@@ -7530,6 +7871,7 @@
   },
   {
    "hospital": "AnMed",
+   "job_site_down": false,
    "title": "Summer Nurse Extern (summer only)",
    "places": [
     "Anderson, SC"
@@ -7552,6 +7894,7 @@
   },
   {
    "hospital": "The MetroHealth System",
+   "job_site_down": false,
    "title": "Nurse Intern-Ortho/Spine 6N OBC - Cleveland, OH",
    "places": [
     "Cleveland, OH"
@@ -7574,6 +7917,7 @@
   },
   {
    "hospital": "Franciscan Health",
+   "job_site_down": false,
    "title": "Student Nurse Extern",
    "places": [
     "Indianapolis, IN"
@@ -7596,6 +7940,7 @@
   },
   {
    "hospital": "Tenet Healthcare",
+   "job_site_down": false,
    "title": "Nurse Extern - Med Surg",
    "places": [
     "Framingham, MA",
@@ -7624,6 +7969,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "2027 Summer Student Nursing Program - St. Rita's Medical Center",
    "places": [
     "Lima, OH"
@@ -7646,6 +7992,7 @@
   },
   {
    "hospital": "Jackson Health System",
+   "job_site_down": false,
    "title": "Nurse Extern, Emergency Department, Per Diem, Day shift",
    "places": [
     "Miami, FL"
@@ -7668,6 +8015,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II 5 West ICU Stepdown",
    "places": [
     "Memphis, TN"
@@ -7688,6 +8036,7 @@
   },
   {
    "hospital": "Terrebonne General Health System",
+   "job_site_down": false,
    "title": "Nurse Extern (RNs Only)",
    "places": [
     "8166 Main St"
@@ -7708,6 +8057,7 @@
   },
   {
    "hospital": "Stormont Vail Health",
+   "job_site_down": false,
    "title": "Student Nurse Tech 2 - Variable Shifts",
    "places": [
     "Topeka, KS"
@@ -7728,6 +8078,7 @@
   },
   {
    "hospital": "Stormont Vail Health",
+   "job_site_down": false,
    "title": "Student Nurse Tech 1 - Variable Shifts",
    "places": [
     "Topeka, KS"
@@ -7748,6 +8099,7 @@
   },
   {
    "hospital": "Stormont Vail Health",
+   "job_site_down": false,
    "title": "Student Nurse Intern - Variable Shifts",
    "places": [
     "Topeka, KS"
@@ -7770,6 +8122,7 @@
   },
   {
    "hospital": "Bon Secours",
+   "job_site_down": false,
    "title": "2027 Summer Student Nursing Program - Richmond Market",
    "places": [
     "Richmond, VA"
@@ -7795,6 +8148,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Student Nurse Orthopedics Per Diem Nights MMH",
    "places": [
     "BRADENTON, FL"
@@ -7814,6 +8168,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Student Nurse Oncology Per Diem Nights MMH",
    "places": [
     "BRADENTON, FL"
@@ -7833,6 +8188,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Student Nurse Med-Surg 2RS Per Diem Nights MMH",
    "places": [
     "BRADENTON, FL"
@@ -7852,6 +8208,7 @@
   },
   {
    "hospital": "Universal Health Services",
+   "job_site_down": true,
    "title": "Nurse Extern- Ortho Med/Surg",
    "places": [
     "WEST PALM BEACH, FL"
@@ -7872,6 +8229,7 @@
   },
   {
    "hospital": "UVA Health",
+   "job_site_down": false,
    "title": "Nurse Extern-Med/Tele",
    "places": [
     "Culpeper, VA"
@@ -7899,6 +8257,7 @@
   },
   {
    "hospital": "UVA Health",
+   "job_site_down": false,
    "title": "Nurse Extern- OR",
    "places": [
     "Haymarket, VA"
@@ -7926,6 +8285,7 @@
   },
   {
    "hospital": "UVA Health",
+   "job_site_down": false,
    "title": "Nurse Extern- Medical Oncology",
    "places": [
     "Manassas, VA"
@@ -7953,6 +8313,7 @@
   },
   {
    "hospital": "UVA Health",
+   "job_site_down": false,
    "title": "Nurse Extern- Med/Surg",
    "places": [
     "Manassas, VA"
@@ -7980,6 +8341,7 @@
   },
   {
    "hospital": "UVA Health",
+   "job_site_down": false,
    "title": "Nurse Extern- Intermediate Critical Care Unit",
    "places": [
     "Manassas, VA"
@@ -8007,6 +8369,7 @@
   },
   {
    "hospital": "UVA Health",
+   "job_site_down": false,
    "title": "Nurse Extern- Emergency Department",
    "places": [
     "Culpeper, VA",
@@ -8036,6 +8399,7 @@
   },
   {
    "hospital": "UVA Health",
+   "job_site_down": false,
    "title": "Nurse Extern- Clinical Decision Unit",
    "places": [
     "Manassas, VA"
@@ -8061,6 +8425,7 @@
   },
   {
    "hospital": "UVA Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Intensive Critical Care Unit",
    "places": [
     "Manassas, VA"
@@ -8088,6 +8453,7 @@
   },
   {
    "hospital": "Tenet Healthcare",
+   "job_site_down": false,
    "title": "Nurse Extern Program",
    "places": [
     "Rock Hill, SC; Fort Mill, SC"
@@ -8108,6 +8474,7 @@
   },
   {
    "hospital": "Southwest Health System",
+   "job_site_down": false,
    "title": "Nurse Intern",
    "places": [
     "Cortez, CO"
@@ -8128,6 +8495,7 @@
   },
   {
    "hospital": "Mercy",
+   "job_site_down": false,
    "title": "Nurse Intern (Non-Exempt)",
    "places": [
     "Mercy Hospital Oklahoma City"
@@ -8145,6 +8513,7 @@
   },
   {
    "hospital": "Mayo Clinic",
+   "job_site_down": false,
    "title": "Summer III Student Nurse Internship",
    "places": [
     "Rochester, MN"
@@ -8170,6 +8539,7 @@
   },
   {
    "hospital": "Mayo Clinic",
+   "job_site_down": false,
    "title": "SWWI - Summer Student Nurse Internship - SNI",
    "places": [
     "La Crosse, WI"
@@ -8195,6 +8565,7 @@
   },
   {
    "hospital": "Mayo Clinic",
+   "job_site_down": false,
    "title": "SWMN Summer Student Nurse Internship - SNI",
    "places": [
     "Mankato, MN"
@@ -8220,6 +8591,7 @@
   },
   {
    "hospital": "Mayo Clinic",
+   "job_site_down": false,
    "title": "SEMN Summer Student Nurse Internship - SNI",
    "places": [
     "Austin, MN",
@@ -8246,6 +8618,7 @@
   },
   {
    "hospital": "Mayo Clinic",
+   "job_site_down": false,
    "title": "NWWI Summer Student Nurse Internship - SNI",
    "places": [
     "Eau Claire, WI"
@@ -8271,6 +8644,7 @@
   },
   {
    "hospital": "Guthrie",
+   "job_site_down": false,
    "title": "Student Nurse Extern - Full Time Summer 2027",
    "places": [
     "Binghamton, NY"
@@ -8296,6 +8670,7 @@
   },
   {
    "hospital": "Great Plains Health",
+   "job_site_down": false,
    "title": "Intern - Student Nurses",
    "places": [
     "North Platte, NE"
@@ -8316,6 +8691,7 @@
   },
   {
    "hospital": "FirstHealth of the Carolinas",
+   "job_site_down": true,
    "title": "Nurse Extern",
    "places": [
     "Troy, NC"
@@ -8333,6 +8709,7 @@
   },
   {
    "hospital": "Fairview Health Services",
+   "job_site_down": true,
    "title": "Summer Nurse Intern 2027 - TCU/LTC Lake City, MN",
    "places": [
     "Lake City, MN"
@@ -8353,6 +8730,7 @@
   },
   {
    "hospital": "Fairview Health Services",
+   "job_site_down": true,
    "title": "Summer Nurse Intern 2027 - Ebenezer TCU",
    "places": [
     "Burnsville, MN"
@@ -8373,6 +8751,7 @@
   },
   {
    "hospital": "Dayton Children's Hospital",
+   "job_site_down": false,
    "title": "Nurse Extern Program",
    "places": [
     "Dayton Children's - Main Campus"
@@ -8395,6 +8774,7 @@
   },
   {
    "hospital": "CommonSpirit Health",
+   "job_site_down": true,
    "title": "Student Nurse Technician Campus Float",
    "places": [
     "Omaha, NE"
@@ -8417,6 +8797,7 @@
   },
   {
    "hospital": "Beacon Health System",
+   "job_site_down": false,
    "title": "Student Nurse, DOW Nurse Station 2N, PRN Days",
    "places": [
     "Dowagiac, MI"
@@ -8434,6 +8815,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II 3 South Med/Surg",
    "places": [
     "Memphis, TN"
@@ -8453,6 +8835,7 @@
   },
   {
    "hospital": "UW Health",
+   "job_site_down": false,
    "title": "Professional Student Nurse Intern",
    "places": [
     "Rockford, IL"
@@ -8473,6 +8856,7 @@
   },
   {
    "hospital": "Inova",
+   "job_site_down": false,
    "title": "Nurse Extern - Summer 2027",
    "places": [
     "VA"
@@ -8496,6 +8880,7 @@
   },
   {
    "hospital": "Deer Meadows",
+   "job_site_down": false,
    "title": "Residential Med Tech- Excellent Opportunity for Nursing Students!",
    "places": [
     "Philadelphia, PA"
@@ -8516,6 +8901,7 @@
   },
   {
    "hospital": "UofL Health",
+   "job_site_down": false,
    "title": "Nursing Scholar Program for Admitted Nursing Students - Louisville, KY",
    "places": [
     "Louisville, KY"
@@ -8536,6 +8922,7 @@
   },
   {
    "hospital": "UofL Health",
+   "job_site_down": false,
    "title": "2027 Summer Nurse Extern Program - Louisville, KY",
    "places": [
     "Louisville, KY"
@@ -8558,6 +8945,7 @@
   },
   {
    "hospital": "Mercy Health (Ohio and Kentucky)",
+   "job_site_down": false,
    "title": "Clinical Nursing Student (LPN) - Med Surg Unit - Springfield Regional Medical Center - PRN",
    "places": [
     "Springfield, OH"
@@ -8580,6 +8968,7 @@
   },
   {
    "hospital": "LifePoint Health",
+   "job_site_down": false,
    "title": "Student Nurse Extern I",
    "places": [
     "Martinsville, VA",
@@ -8604,6 +8993,7 @@
   },
   {
    "hospital": "Geisinger",
+   "job_site_down": false,
    "title": "Nursing Student Summer Externship - RN Reproductive Endocrinology",
    "places": [
     "Danville, PA"
@@ -8626,6 +9016,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - MS1 General Surgical Unit - Winter 2027 Grads",
    "places": [
     "Grafton, WI"
@@ -8651,6 +9042,7 @@
   },
   {
    "hospital": "Franciscan Health",
+   "job_site_down": false,
    "title": "Franciscan Nurse Internship Indianapolis or Mooresville",
    "places": [
     "Indianapolis, IN"
@@ -8671,6 +9063,7 @@
   },
   {
    "hospital": "Cleveland Clinic",
+   "job_site_down": false,
    "title": "Student Nurse PRN Nursing Support - Hillcrest Hospital",
    "places": [
     "Mayfield Hts, OH"
@@ -8691,6 +9084,7 @@
   },
   {
    "hospital": "Bryan Health",
+   "job_site_down": false,
    "title": "GIRMC Summer Nurse Extern",
    "places": [
     "Grand Island, NE"
@@ -8713,6 +9107,7 @@
   },
   {
    "hospital": "Novant Health",
+   "job_site_down": true,
    "title": "Student Nurse Apprentice- Medical Surgical",
    "places": [
     "Hilton Head, SC"
@@ -8732,6 +9127,7 @@
   },
   {
    "hospital": "Novant Health",
+   "job_site_down": true,
    "title": "Student Nurse Apprentice",
    "places": [
     "Hilton Head, SC"
@@ -8749,6 +9145,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "RN Extern - Cardiac Observation, PRN",
    "places": [
     "Florence"
@@ -8769,6 +9166,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "Nurse Extern - PRN Cardiac Observation",
    "places": [
     "Florence"
@@ -8789,6 +9187,7 @@
   },
   {
    "hospital": "CHRISTUS Health",
+   "job_site_down": false,
    "title": "Medical Assistant Non Certified - Nursing Externship Program - Sulphur Springs, TX",
    "places": [
     "Sulphur Springs, TX"
@@ -8806,6 +9205,7 @@
   },
   {
    "hospital": "VCU Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Summer 2027 - Tappahannock Hospital",
    "places": [
     "Tappahannock, VA"
@@ -8828,6 +9228,7 @@
   },
   {
    "hospital": "UPMC",
+   "job_site_down": false,
    "title": "Student Nurse Internship (SNI) Program: UPMC Hillman Cancer Center / Flynn Foundation Oncology Nursing Fellowship Program",
    "places": [
     "Pittsburgh, PA"
@@ -8852,6 +9253,7 @@
   },
   {
    "hospital": "UK King's Daughters",
+   "job_site_down": false,
    "title": "Nurse Extern (PRN)",
    "places": [
     "UKKD - Main Campus"
@@ -8869,6 +9271,7 @@
   },
   {
    "hospital": "Crouse Hospital",
+   "job_site_down": false,
    "title": "Student Nurse Assistant",
    "places": [
     "Syracuse, NY"
@@ -8889,6 +9292,7 @@
   },
   {
    "hospital": "Comfort Keepers",
+   "job_site_down": false,
    "title": "Caregiver - CNA/PCA/Nursing Student",
    "places": [
     "Kennesaw, GA",
@@ -8910,6 +9314,7 @@
   },
   {
    "hospital": "Comfort Keepers",
+   "job_site_down": false,
    "title": "CNA/PCA/Nursing Student",
    "places": [
     "Smyrna, GA",
@@ -8931,6 +9336,7 @@
   },
   {
    "hospital": "Banner Health",
+   "job_site_down": false,
    "title": "Nursing Extern",
    "places": [
     "Ogallala Community Hosp (2601 N Spruce St)"
@@ -8954,6 +9360,7 @@
   },
   {
    "hospital": "Sanford Health",
+   "job_site_down": false,
    "title": "Student Nurse Internship Program - Sanford Aberdeen",
    "places": [
     "SD, Aberdeen"
@@ -8971,6 +9378,7 @@
   },
   {
    "hospital": "Good Shepherd Rehabilitation Network",
+   "job_site_down": false,
    "title": "Nurse Extern",
    "places": [
     "Center Valley, PA"
@@ -8991,6 +9399,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "RN Extern MUSC Florence Orthopedics/Neurology/Stroke Unit - PRN",
    "places": [
     "Florence"
@@ -9011,6 +9420,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "RN Extern MUSC Florence Medical Unit PRN",
    "places": [
     "Florence"
@@ -9028,6 +9438,7 @@
   },
   {
    "hospital": "Guthrie",
+   "job_site_down": false,
    "title": "Student Nurse Care Partner - Float Pool - Per Diem",
    "places": [
     "Sayre, PA"
@@ -9050,6 +9461,7 @@
   },
   {
    "hospital": "Geisinger",
+   "job_site_down": false,
    "title": "Nursing Student Summer Externship - Apply Here for RN Hospital Case Management",
    "places": [
     "Danville, PA"
@@ -9072,6 +9484,7 @@
   },
   {
    "hospital": "OSF HealthCare",
+   "job_site_down": true,
    "title": "Summer Nurse Intern",
    "places": [
     "Peoria, IL",
@@ -9104,6 +9517,7 @@
   },
   {
    "hospital": "Marion Health",
+   "job_site_down": false,
    "title": "Student Nurse Intern",
    "places": [
     "Marion, IN"
@@ -9124,6 +9538,7 @@
   },
   {
    "hospital": "AdventHealth",
+   "job_site_down": false,
    "title": "Student Nurse Tech East Florida Division",
    "places": [
     "Deland, FL",
@@ -9151,6 +9566,7 @@
   },
   {
    "hospital": "Nebraska Medicine",
+   "job_site_down": false,
    "title": "Student Nurse Technician (SNT) - Orthopedic Medical Surgical (Nights)",
    "places": [
     "Omaha, NE"
@@ -9174,6 +9590,7 @@
   },
   {
    "hospital": "Nebraska Medicine",
+   "job_site_down": false,
    "title": "Student Nurse Technician (SNT) - Orthopedic Medical Surgical",
    "places": [
     "Omaha, NE"
@@ -9197,6 +9614,7 @@
   },
   {
    "hospital": "GBMC HealthCare",
+   "job_site_down": false,
    "title": "Nursing Student D/N rotator NICU",
    "places": [
     "GBMC Hospital"
@@ -9219,6 +9637,7 @@
   },
   {
    "hospital": "GBMC HealthCare",
+   "job_site_down": false,
    "title": "Nursing Student 7p-7a D/N rotator NICU",
    "places": [
     "GBMC Hospital"
@@ -9241,6 +9660,7 @@
   },
   {
    "hospital": "Hartford HealthCare",
+   "job_site_down": false,
    "title": "2027 Summer Student Nurse Intern Program",
    "places": [
     "Hartford, CT"
@@ -9263,6 +9683,7 @@
   },
   {
    "hospital": "CHRISTUS Health",
+   "job_site_down": false,
    "title": "Radiology Technician Extern I - Nursing Internship - Shreveport, LA",
    "places": [
     "Shreveport, LA"
@@ -9280,6 +9701,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II: Ortho/Neuro",
    "places": [
     "Memphis, TN"
@@ -9300,6 +9722,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Student Nurse Extern Summer 2027 - Atrium Health Stanly",
    "places": [
     "Albemarle, NC"
@@ -9325,6 +9748,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Student Nurse Extern Summer 2027 - Atrium Health Anson",
    "places": [
     "Wadesboro, NC"
@@ -9350,6 +9774,7 @@
   },
   {
    "hospital": "UPMC",
+   "job_site_down": false,
    "title": "Student Nurse Internship (SNI) Program: Northwestern PA & Western NY Hospitals (UPMC SON August 2027 Graduates)",
    "places": [
     "Pittsburgh, PA"
@@ -9370,6 +9795,7 @@
   },
   {
    "hospital": "Hannibal Regional Hospital",
+   "job_site_down": false,
    "title": "Nurse Intern - Summer 2027",
    "places": [
     "Hannibal, MO"
@@ -9392,6 +9818,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "ICU and Med Surg 2 - Nurse Extern II",
    "places": [
     "Two Rivers, WI"
@@ -9420,6 +9847,7 @@
   },
   {
    "hospital": "WellSpan Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Summer 2027 - Surgery & Rehabilitation Hospital",
    "places": [
     "Ephrata, PA"
@@ -9442,6 +9870,7 @@
   },
   {
    "hospital": "WellSpan Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Summer 2027 - Evangelical Community Hospital",
    "places": [
     "Lewisburg, PA"
@@ -9462,6 +9891,7 @@
   },
   {
    "hospital": "Rochester Regional Health",
+   "job_site_down": false,
    "title": "ASN/BSN EXCEL Nursing Internship Program - Rochester, NY",
    "places": [
     "Rochester, NY"
@@ -9487,6 +9917,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "RN Extern Med/Surg - MUSC Black River PRN",
    "places": [
     "Florence"
@@ -9506,6 +9937,7 @@
   },
   {
    "hospital": "Cone Health",
+   "job_site_down": false,
    "title": "Nurse Extern Program",
    "places": [
     "Greensboro, NC"
@@ -9528,6 +9960,7 @@
   },
   {
    "hospital": "Bryan Health",
+   "job_site_down": false,
    "title": "Nurse Extern",
    "places": [
     "Lincoln, NE"
@@ -9548,6 +9981,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Student Nurse Extern Summer 2027 - Atrium Health Cleveland/Kings Mountain",
    "places": [
     "Shelby, NC"
@@ -9573,6 +10007,7 @@
   },
   {
    "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Student Nurse Extern Summer 2027 - Atrium Health Carolinas Rehabilitation",
    "places": [
     "Concord, NC"
@@ -9600,6 +10035,7 @@
   },
   {
    "hospital": "UPMC",
+   "job_site_down": false,
    "title": "Student Nurse Internship (SNI) Program: Central PA Hospitals (UPMC SON August 2027 Graduates)",
    "places": [
     "Pittsburgh, PA"
@@ -9620,6 +10056,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "RN Extern - PRN General Surgery/ GYN",
    "places": [
     "Florence"
@@ -9637,6 +10074,7 @@
   },
   {
    "hospital": "WellSpan Health",
+   "job_site_down": false,
    "title": "Summer 2027 Nurse Extern - Behavioral Health",
    "places": [
     "Lebanon, PA"
@@ -9659,6 +10097,7 @@
   },
   {
    "hospital": "WellSpan Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Summer 2027 - Good Samaritan Hospital",
    "places": [
     "Lebanon, PA"
@@ -9679,6 +10118,7 @@
   },
   {
    "hospital": "Shepherd Center",
+   "job_site_down": false,
    "title": "Nurse Extern",
    "places": [
     "Atlanta, GA"
@@ -9696,6 +10136,7 @@
   },
   {
    "hospital": "Baptist Health Montgomery",
+   "job_site_down": false,
    "title": "Advanced Nursing Extern/Patient Care Technician PRN (As Needed)",
    "places": [
     "Prattville Baptist Hospital"
@@ -9716,6 +10157,7 @@
   },
   {
    "hospital": "Baptist Health Montgomery",
+   "job_site_down": false,
    "title": "Advanced Nursing Extern PRN (As Needed) Emergency Department",
    "places": [
     "Prattville Baptist Hospital"
@@ -9738,6 +10180,7 @@
   },
   {
    "hospital": "McLeod Health",
+   "job_site_down": false,
    "title": "Nurse Extern Coast - Medical Surgical - PRN, 7pm-7am, Weekends Only (Saturday/Sunday)",
    "places": [
     "Little River, SC"
@@ -9760,6 +10203,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "RN Extern MUSC Florence 5th Floor Medical Unit - PRN",
    "places": [
     "Florence"
@@ -9777,6 +10221,7 @@
   },
   {
    "hospital": "Akron Children's",
+   "job_site_down": false,
    "title": "LPN Student Nurses",
    "places": [
     "Akron, OH"
@@ -9794,6 +10239,7 @@
   },
   {
    "hospital": "Froedtert South",
+   "job_site_down": false,
    "title": "Student Nurse Intern - Surgery",
    "places": [
     "Pleasant Prairie, WI"
@@ -9814,6 +10260,7 @@
   },
   {
    "hospital": "Ardent Health",
+   "job_site_down": true,
    "title": "Nurse Extern",
    "places": [
     "Roswell, NM"
@@ -9831,6 +10278,7 @@
   },
   {
    "hospital": "Geisinger",
+   "job_site_down": false,
    "title": "Nursing Student Summer Externship- Apply here for all locations!",
    "places": [
     "Danville, PA"
@@ -9848,6 +10296,7 @@
   },
   {
    "hospital": "Cleveland Clinic",
+   "job_site_down": false,
    "title": "Student Nurse PRN Nursing Support",
    "places": [
     "Cleveland, OH"
@@ -9868,6 +10317,7 @@
   },
   {
    "hospital": "BayCare Health System",
+   "job_site_down": false,
    "title": "Clinical Nurse Internship Program ER Nights",
    "places": [
     "Tampa, FL"
@@ -9885,6 +10335,7 @@
   },
   {
    "hospital": "University of Maryland Medical System",
+   "job_site_down": false,
    "title": "Student Nurse, MICU",
    "places": [
     "Baltimore, MD"
@@ -9907,6 +10358,7 @@
   },
   {
    "hospital": "Hunt Regional Healthcare",
+   "job_site_down": false,
    "title": "PRN Nursing Extern",
    "places": [
     "Greenville, TX"
@@ -9929,6 +10381,7 @@
   },
   {
    "hospital": "Tift Regional Health System",
+   "job_site_down": false,
    "title": "Nurse Extern II - Nursing Students Only",
    "places": [
     "Tifton, GA"
@@ -9949,6 +10402,7 @@
   },
   {
    "hospital": "Tift Regional Health System",
+   "job_site_down": false,
    "title": "Nurse Extern I - Nursing Students Only",
    "places": [
     "Tifton, GA"
@@ -9969,6 +10423,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II 5 North Med/Surg",
    "places": [
     "Memphis, TN"
@@ -9988,6 +10443,7 @@
   },
   {
    "hospital": "Ascension",
+   "job_site_down": false,
    "title": "Nurse Intern Ortho",
    "places": [
     "Racine, WI"
@@ -10010,6 +10466,7 @@
   },
   {
    "hospital": "Blessing Hospital",
+   "job_site_down": false,
    "title": "Nurse Intern",
    "places": [
     "Quincy, IL"
@@ -10032,6 +10489,7 @@
   },
   {
    "hospital": "SSM Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Early Admissions Unit",
    "places": [
     "Saint Louis, MO"
@@ -10052,6 +10510,7 @@
   },
   {
    "hospital": "Singing River Health System",
+   "job_site_down": false,
    "title": "Student Nurse Tech (Level 3 and Level 4 Nursing Students) | Part-Time | Flexible Scheduling",
    "places": [
     "Pascagoula, MS; Gulfport, MS; Ocean Springs, MS"
@@ -10072,6 +10531,7 @@
   },
   {
    "hospital": "ScionHealth",
+   "job_site_down": false,
    "title": "Nurse Extern - ER PRN Nights",
    "places": [
     "Hartsville, SC"
@@ -10094,6 +10554,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II 3 North Med/Surg",
    "places": [
     "Memphis, TN"
@@ -10113,6 +10574,7 @@
   },
   {
    "hospital": "ECU Health",
+   "job_site_down": false,
    "title": "Student Nurse Extern Program",
    "places": [
     "Greenville, NC"
@@ -10133,6 +10595,7 @@
   },
   {
    "hospital": "UAB Medicine",
+   "job_site_down": false,
    "title": "RN - Registered Nurse Intern Program - AM",
    "places": [
     "Birmingham, AL"
@@ -10153,6 +10616,7 @@
   },
   {
    "hospital": "UAB Medicine",
+   "job_site_down": false,
    "title": "NSGA - Nursing Student Graduate Aide - Flexi (890)",
    "places": [
     "Birmingham, AL"
@@ -10173,6 +10637,7 @@
   },
   {
    "hospital": "Singing River Health System",
+   "job_site_down": false,
    "title": "Nurse Technician (Level 1 and Level 2 Nursing Students) | Float Pool | Days and Nights Available | Pascagoula, Ocean Springs, or Gulfport Hospital",
    "places": [
     "Pascagoula, MS; Gulfport, MS; Ocean Springs, MS"
@@ -10192,6 +10657,7 @@
   },
   {
    "hospital": "Sanford Health",
+   "job_site_down": false,
    "title": "Sanford Student Nurse Advancement Program",
    "places": [
     "ND, Bismarck"
@@ -10209,6 +10675,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "RN Extern MUSC Florence Inpatient Oncology Unit - PRN",
    "places": [
     "Florence"
@@ -10228,6 +10695,7 @@
   },
   {
    "hospital": "Calvert Health System",
+   "job_site_down": false,
    "title": "Summer 2027 Student Nurse Externship",
    "places": [
     "Prince Frederick, MD"
@@ -10251,6 +10719,7 @@
   },
   {
    "hospital": "PACS Group",
+   "job_site_down": false,
    "title": "Nurse Apprentice - RN",
    "places": [
     "Northstar Post Acute"
@@ -10268,6 +10737,7 @@
   },
   {
    "hospital": "PACS Group",
+   "job_site_down": false,
    "title": "Nurse Apprentice - LPN",
    "places": [
     "Northstar Post Acute"
@@ -10285,6 +10755,7 @@
   },
   {
    "hospital": "Aspirus Health",
+   "job_site_down": false,
    "title": "Nursing Intern",
    "places": [
     "Stanley, WI"
@@ -10307,6 +10778,7 @@
   },
   {
    "hospital": "Aspirus Health",
+   "job_site_down": false,
    "title": "Nurse Technician I - Nurse Intern",
    "places": [
     "Antigo, WI"
@@ -10329,6 +10801,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Temporary CNA/Nurse Apprentice-Telemetry (Days)",
    "places": [
     "Boise, ID"
@@ -10348,6 +10821,7 @@
   },
   {
    "hospital": "Baptist Health (Kentucky)",
+   "job_site_down": false,
    "title": "Nursing Student Knowledge Program (June 15th and November 15th Application Deadlines)",
    "places": [
     "Louisville, KY"
@@ -10365,6 +10839,7 @@
   },
   {
    "hospital": "Baptist Health (Kentucky)",
+   "job_site_down": false,
    "title": "Baptist Health La Grange Nursing Student Knowledge Program (June 15th and December 15th application deadlines)",
    "places": [
     "LaGrange, KY"
@@ -10385,6 +10860,7 @@
   },
   {
    "hospital": "Moffitt Cancer Center",
+   "job_site_down": false,
    "title": "Nurse Extern II PRN",
    "places": [],
    "states": [
@@ -10403,6 +10879,7 @@
   },
   {
    "hospital": "Baptist Health (Kentucky)",
+   "job_site_down": false,
    "title": "Nursing Student PACE Program",
    "places": [
     "Louisville, KY"
@@ -10420,6 +10897,7 @@
   },
   {
    "hospital": "Bassett Healthcare Network",
+   "job_site_down": true,
    "title": "Summer 2027 Student Nurse Intern",
    "places": [
     "Cooperstown, NY"
@@ -10440,6 +10918,7 @@
   },
   {
    "hospital": "UPMC",
+   "job_site_down": false,
    "title": "Student Nurse Internship (SNI) Program: Western MD Hospital",
    "places": [
     "Cumberland, MD"
@@ -10462,6 +10941,7 @@
   },
   {
    "hospital": "UPMC",
+   "job_site_down": false,
    "title": "Student Nurse Internship (SNI) Program: West Central PA Hospitals",
    "places": [
     "Pittsburgh, PA"
@@ -10484,6 +10964,7 @@
   },
   {
    "hospital": "UPMC",
+   "job_site_down": false,
    "title": "Student Nurse Internship (SNI) Program: Northwestern PA & Western NY Hospitals",
    "places": [
     "Pittsburgh, PA"
@@ -10506,6 +10987,7 @@
   },
   {
    "hospital": "UPMC",
+   "job_site_down": false,
    "title": "Student Nurse Internship (SNI) Program: Central PA Hospitals",
    "places": [
     "Pittsburgh, PA"
@@ -10528,6 +11010,7 @@
   },
   {
    "hospital": "UPMC",
+   "job_site_down": false,
    "title": "Student Nurse Internship (SNI) Program: Southwestern PA Hospitals",
    "places": [
     "Pittsburgh, PA"
@@ -10545,6 +11028,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "RN Extern (PRN) - Cardiac Observation",
    "places": [
     "Florence"
@@ -10565,6 +11049,7 @@
   },
   {
    "hospital": "CHRISTUS Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Nursing Internship - Alamogordo, NM",
    "places": [
     "Alamogordo, NM"
@@ -10582,6 +11067,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "RN Extern - PRN SICU",
    "places": [
     "Florence"
@@ -10601,6 +11087,7 @@
   },
   {
    "hospital": "BayCare Health System",
+   "job_site_down": false,
    "title": "Nurse Intern I Department Pool -Alliant - Specialty Acute Care - Nights",
    "places": [
     "Dunedin, FL"
@@ -10621,6 +11108,7 @@
   },
   {
    "hospital": "CHRISTUS Health",
+   "job_site_down": false,
    "title": "Registered Nuse I - Nursing Internship - Shreveport, LA",
    "places": [
     "Shreveport, LA"
@@ -10638,6 +11126,7 @@
   },
   {
    "hospital": "Halifax Health",
+   "job_site_down": false,
    "title": "Student Nurse Intern",
    "places": [
     "US-FL-Daytona Beach"
@@ -10658,6 +11147,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Mount Carmel College of Nursing Student",
    "places": [
     "Columbus, OH"
@@ -10678,6 +11168,7 @@
   },
   {
    "hospital": "Baptist Health (Arkansas)",
+   "job_site_down": false,
    "title": "PCT RN Student IHA - Critical Care Resource Team",
    "places": [
     "North Little Rock, AR"
@@ -10701,6 +11192,7 @@
   },
   {
    "hospital": "Baptist Memorial Health Care",
+   "job_site_down": false,
    "title": "Intern-Nurse II-2 East: Heart Failure",
    "places": [
     "Memphis, TN"
@@ -10720,6 +11212,7 @@
   },
   {
    "hospital": "Beacon Health System",
+   "job_site_down": false,
    "title": "Nursing Student Intern, Emergency Dept, PRN, Evenings",
    "places": [
     "Allegan, MI"
@@ -10742,6 +11235,7 @@
   },
   {
    "hospital": "Riverside Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Labor Pool - Med Surg",
    "places": [
     "Riverside Shore Memorial Hospital - Onancock, Virginia"
@@ -10769,6 +11263,7 @@
   },
   {
    "hospital": "Riverside Health",
+   "job_site_down": false,
    "title": "Nurse Extern - Labor Pool - ED",
    "places": [
     "Riverside Shore Memorial Hospital - Onancock, Virginia"
@@ -10796,6 +11291,7 @@
   },
   {
    "hospital": "MUSC Health",
+   "job_site_down": false,
    "title": "Nurse Extern - PRN- General Surgery/GYN",
    "places": [
     "Florence"
@@ -10813,6 +11309,7 @@
   },
   {
    "hospital": "Senior Helpers",
+   "job_site_down": false,
    "title": "Weekend, Overnights, and PRN Caregiver (CNAs, Nursing Students, and Retired Healthcare Professionals Encouraged to Apply)",
    "places": [
     "Grandville, MI"
@@ -10833,6 +11330,7 @@
   },
   {
    "hospital": "Reid Health",
+   "job_site_down": false,
    "title": "Student Nurse Technician-4",
    "places": [
     "Reid Health Main Campus"
@@ -10853,6 +11351,7 @@
   },
   {
    "hospital": "Reid Health",
+   "job_site_down": false,
    "title": "Student Nurse Technician-Float",
    "places": [
     "Reid Health Main Campus"
@@ -10875,6 +11374,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "CNA/Nursing Assistant/Nurse Apprentice Full-Time Night Shift",
    "places": [
     "Boise, ID"
@@ -10892,6 +11392,7 @@
   },
   {
    "hospital": "Genesis HealthCare System",
+   "job_site_down": false,
    "title": "Student Nurse Intern",
    "places": [
     "Genesis Hospital"
@@ -10912,6 +11413,7 @@
   },
   {
    "hospital": "The MetroHealth System",
+   "job_site_down": false,
    "title": "Nurse Intern- Neuro Trauma Recovery Stroke 5N OBC - Cleveland, OH",
    "places": [
     "Cleveland, OH"
@@ -10931,6 +11433,7 @@
   },
   {
    "hospital": "Ardent Health",
+   "job_site_down": true,
    "title": "BSA Clinical Nurse Intern Fall 2026",
    "places": [
     "Amarillo, TX"
@@ -10948,6 +11451,7 @@
   },
   {
    "hospital": "Reid Health",
+   "job_site_down": false,
    "title": "Student Nurse Technician PRN",
    "places": [
     "Reid Health Main Campus"
@@ -10968,6 +11472,7 @@
   },
   {
    "hospital": "North Canyon Medical Center",
+   "job_site_down": false,
    "title": "Intern Student RN| PRN",
    "places": [
     "Gooding, ID"
@@ -10988,6 +11493,7 @@
   },
   {
    "hospital": "Froedtert South",
+   "job_site_down": false,
    "title": "Student Nurse Intern - Med Surg",
    "places": [
     "Pleasant Prairie, WI"
@@ -11010,6 +11516,7 @@
   },
   {
    "hospital": "Froedtert South",
+   "job_site_down": false,
    "title": "Student Nurse Intern - Intermediate Care Unit (IMCU)",
    "places": [
     "Pleasant Prairie, WI"
@@ -11032,6 +11539,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Nurse Apprentice - Part-Time (Day & Night Shifts)",
    "places": [
     "Boise, ID",
@@ -11050,6 +11558,7 @@
   },
   {
    "hospital": "Good Samaritan Hospital (Vincennes)",
+   "job_site_down": false,
    "title": "Student Nurse Extern",
    "places": [
     "Vincennes, IN"
@@ -11070,6 +11579,7 @@
   },
   {
    "hospital": "Good Samaritan Hospital (Vincennes)",
+   "job_site_down": false,
    "title": "Advanced Student Nurse Extern",
    "places": [
     "Vincennes, IN"
@@ -11092,6 +11602,7 @@
   },
   {
    "hospital": "Spartanburg Regional Healthcare System",
+   "job_site_down": false,
    "title": "Student Nurse Intern (SNI)- Summer 2027",
    "places": [
     "Spartanburg, SC"
@@ -11112,6 +11623,7 @@
   },
   {
    "hospital": "OSF HealthCare",
+   "job_site_down": true,
    "title": "Heartland Community College RN Apprentice May 2027 Nursing Graduates",
    "places": [
     "BLOOMINGTON, IL"
@@ -11132,6 +11644,7 @@
   },
   {
    "hospital": "Mount Sinai Health System",
+   "job_site_down": false,
    "title": "Student Nurse Intern (TEMP) - Mount Sinai Brooklyn - Full-time - Day",
    "places": [
     "Brooklyn, NY"
@@ -11152,6 +11665,7 @@
   },
   {
    "hospital": "University Hospitals",
+   "job_site_down": false,
    "title": "Registered Nurse Apprentice - Inquiry to Practice",
    "places": [
     "Willoughby, OH"
@@ -11172,6 +11686,7 @@
   },
   {
    "hospital": "Concho Health and Rehabilitation Center",
+   "job_site_down": false,
    "title": "Student Nurse Aide",
    "places": [
     "Eden, TX"
@@ -11189,6 +11704,7 @@
   },
   {
    "hospital": "Saint Bernards Medical Center",
+   "job_site_down": false,
    "title": "Patient Care Tech for Nursing Students",
    "places": [
     "Jonesboro, AR"
@@ -11209,6 +11725,7 @@
   },
   {
    "hospital": "Good Shepherd Rehabilitation Network",
+   "job_site_down": false,
    "title": "Licensed Practical Nurse - LPN --> RN Students",
    "places": [
     "Allentown, PA"
@@ -11226,6 +11743,7 @@
   },
   {
    "hospital": "BayCare Health System",
+   "job_site_down": false,
    "title": "Nurse Intern/RN Nursing Student - Morton Plant North Bay Hospital",
    "places": [
     "Clearwater, FL"
@@ -11246,6 +11764,7 @@
   },
   {
    "hospital": "BayCare Health System",
+   "job_site_down": false,
    "title": "Nurse Intern/RN Nursing Student - Morton Plant Hospital",
    "places": [
     "Clearwater, FL"
@@ -11266,6 +11785,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Nurse Apprentice - Full-Time (Day & Night Shifts)",
    "places": [
     "Nampa, ID",
@@ -11284,6 +11804,7 @@
   },
   {
    "hospital": "Trinity Health",
+   "job_site_down": false,
    "title": "Nurse Apprentice - PRN (Day & Night Shifts)",
    "places": [
     "Nampa, ID",
@@ -11302,6 +11823,7 @@
   },
   {
    "hospital": "Avita Health System",
+   "job_site_down": false,
    "title": "PCA - Student Nurse Intern",
    "places": [
     "Galion, OH"
@@ -11322,6 +11844,7 @@
   },
   {
    "hospital": "Reid Health",
+   "job_site_down": false,
    "title": "Student Nurse Technician Float North",
    "places": [],
    "states": [],
@@ -11340,6 +11863,7 @@
   },
   {
    "hospital": "Phelps Health",
+   "job_site_down": false,
    "title": "Student Nurse Intern - Medical Oncology | IPT",
    "places": [
     "Phelps Health Hospital"
@@ -11359,6 +11883,7 @@
   },
   {
    "hospital": "Mile Bluff Medical Center",
+   "job_site_down": false,
    "title": "Application for ADN Nursing Students - Allied Health Education & Training Grant",
    "places": [
     "Mauston, WI"
@@ -11376,6 +11901,7 @@
   },
   {
    "hospital": "ChildServe",
+   "job_site_down": false,
    "title": "Nursing Student Experience Application",
    "places": [
     "Johnston, IA"
@@ -11396,6 +11922,7 @@
   },
   {
    "hospital": "Jersey Community Hospital",
+   "job_site_down": false,
    "title": "Student Nurse Tech - Per Diem",
    "places": [
     "Jerseyville, IL"
@@ -11419,6 +11946,7 @@
   },
   {
    "hospital": "Right at Home Peachtree City",
+   "job_site_down": false,
    "title": "Nursing Students Needed - Same Day Pay Available",
    "places": [
     "Newnan, GA",
@@ -11440,6 +11968,7 @@
   },
   {
    "hospital": "Comfort Keepers",
+   "job_site_down": false,
    "title": "CNA/PCA/Nursing Students",
    "places": [
     "Alpharetta, GA",
@@ -11459,6 +11988,7 @@
   },
   {
    "hospital": "Citizens Health",
+   "job_site_down": false,
    "title": "LPN - RN student, Acute Care",
    "places": [
     "Colby, KS"
@@ -11476,6 +12006,7 @@
   },
   {
    "hospital": "Senior Helpers",
+   "job_site_down": false,
    "title": "Great part-time position for Nursing Student or CNA",
    "places": [
     "Florence, KY"
@@ -11496,6 +12027,7 @@
   },
   {
    "hospital": "Right at Home Peachtree City",
+   "job_site_down": false,
    "title": "Nursing Student - Same Day Pay Available",
    "places": [
     "Peachtree City, GA"
@@ -11516,6 +12048,7 @@
   },
   {
    "hospital": "Senior Helpers",
+   "job_site_down": false,
    "title": "Nursing Students",
    "places": [
     "Lincoln, CA"

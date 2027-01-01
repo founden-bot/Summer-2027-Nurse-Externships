@@ -1,17 +1,17 @@
 ---
 title: "Nurse externships and student nurse jobs in Michigan (2027)"
-description: "17 open nurse extern, nurse intern and student nurse jobs in Michigan, at Beacon Health System, Trinity Health, Munson Healthcare and others. Updated every day."
+description: "17 nurse extern, nurse intern and student nurse jobs in Michigan, at Beacon Health System, Trinity Health, Munson Healthcare and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Michigan (2027)
 
-**17 open at 8 employers, newest first. Updated Dec 31, 2026.**
+**17 listings at 8 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/michigan?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
 [Get nursing jobs in Michigan by email](https://nursingjobs.now/job-alerts?state=MI&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)
 
@@ -21,7 +21,7 @@ Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nu
 | Beacon Health System | [Nursing Intern 2 KAL](https://nursingjobs.now/jobs/beacon-health-system/nursing-intern-2-kal?utm_source=github&utm_medium=nurse-externship-list) | Kalamazoo, MI |  |  | Dec 23 |
 | Trinity Health | [Nurse Extern - Emergency Department](https://nursingjobs.now/jobs/trinity-health/nurse-extern-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Grand Haven, MI |  |  | Dec 22 |
 | Trinity Health | [Nurse Extern - 5S Oncology Unit](https://nursingjobs.now/jobs/trinity-health/nurse-extern-5s-oncology-unit?utm_source=github&utm_medium=nurse-externship-list) | Pontiac, MI |  |  | Dec 18 |
-| Universal Health Services | [Nurse Apprentice Program (NAP) - Days](https://nursingjobs.now/jobs/universal-health-services/nurse-apprentice-program-nap-days?utm_source=github&utm_medium=nurse-externship-list) | GRAND RAPIDS, MI |  |  | Dec 10 |
+| Universal Health Services (Check availability) | [Nurse Apprentice Program (NAP) - Days](https://nursingjobs.now/jobs/universal-health-services/nurse-apprentice-program-nap-days?utm_source=github&utm_medium=nurse-externship-list) | GRAND RAPIDS, MI |  |  | Dec 10 |
 | Aspirus Health | [Nurse Intern](https://nursingjobs.now/jobs/aspirus/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Iron River, MI and 12 more places |  |  | Dec 10 |
 | ProMedica | [Nurse Apprentice Program - Hickman Hospital](https://nursingjobs.now/jobs/promedica/nurse-apprentice-program-hickman-hospital?utm_source=github&utm_medium=nurse-externship-list) | Adrian |  |  | Dec 9 |
 | Trinity Health | [Grand Rapids - Nurse Extern - Nursing Students Externship](https://nursingjobs.now/jobs/trinity-health/grand-rapids-nurse-extern-nursing-students-externship?utm_source=github&utm_medium=nurse-externship-list) | Grand Rapids, MI |  |  | Nov 29 |

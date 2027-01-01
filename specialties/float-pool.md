@@ -1,17 +1,17 @@
 ---
 title: "Nurse externships and student nurse jobs: Float Pool (2027)"
-description: "20 open nurse extern, nurse intern and student nurse jobs whose title names Float Pool, at Mercy Health (Ohio and Kentucky), Baptist Health (Arkansas), Reid Health and others. Updated every day."
+description: "20 nurse extern, nurse intern and student nurse jobs whose title names Float Pool, at Mercy Health (Ohio and Kentucky), Baptist Health (Arkansas), Reid Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Float Pool (2027)
 
-**20 open at 14 employers in 13 states, newest first. Updated Dec 31, 2026.**
+**20 listings at 14 employers in 13 states, newest first. Updated Dec 31, 2026.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
 Where you could work next: **[New grad Float Pool nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/float-pool?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 15 employers side by side, with their pay, start dates and states.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other specialties](../README.md#by-specialty)
 
@@ -31,7 +31,7 @@ Where you could work next: **[New grad Float Pool nurse jobs and residencies](ht
 | Mercy Health (Ohio and Kentucky) | [Clinical Nursing Student - Nursing Float Pool - Lorain Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/clinical-nursing-student-nursing-float-pool-lorain-hospital-prn?utm_source=github&utm_medium=nurse-externship-list) | Lorain, OH |  |  | Dec 6 |
 | Unity Health | [Nurse Intern R, Float Pool, PRN, 6a-6p](https://nursingjobs.now/jobs/unity-health/nurse-intern-r-float-pool-prn-6a-6p?utm_source=github&utm_medium=nurse-externship-list) | AR |  |  | Nov 16 |
 | Advocate Health | [Nurse Extern II - Inpatient Float Pool - May 2027 grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-inpatient-float-pool-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Grafton, WI | $21.85 to $32.80/hr |  | Nov 9 |
-| CommonSpirit Health | [Student Nurse Technician Campus Float](https://nursingjobs.now/jobs/commonspirit-health/student-nurse-technician-campus-float?utm_source=github&utm_medium=nurse-externship-list) | Omaha, NE | $15.67 to $22.14/hr |  | Nov 2 |
+| CommonSpirit Health (Check availability) | [Student Nurse Technician Campus Float](https://nursingjobs.now/jobs/commonspirit-health/student-nurse-technician-campus-float?utm_source=github&utm_medium=nurse-externship-list) | Omaha, NE | $15.67 to $22.14/hr |  | Nov 2 |
 | Guthrie | [Student Nurse Care Partner - Float Pool - Per Diem](https://nursingjobs.now/jobs/guthrie/student-nurse-care-partner-float-pool-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Sayre, PA |  |  | Oct 20 |
 | Singing River Health System | [Nurse Technician (Level 1 and Level 2 Nursing Students) / Float Pool / Days and Nights Available / Pascagoula, Ocean Springs, or Gulfport Hospital](https://nursingjobs.now/jobs/singing-river-health-system/nurse-technician-level-1-and-level-2-nursing-students-float-pool-days-and-nights?utm_source=github&utm_medium=nurse-externship-list) | Pascagoula, MS; Gulfport, MS; Ocean Springs, MS |  |  | Sep 8 |
 | Baptist Health (Arkansas) | [PCT RN Student IHA - Critical Care Resource Team](https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student-iha-critical-care-resource-team?utm_source=github&utm_medium=nurse-externship-list) | North Little Rock, AR |  |  | Jul 7 |

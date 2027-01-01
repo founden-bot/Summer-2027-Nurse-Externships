@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in New York (2027)"
-description: "12 open nurse extern, nurse intern and student nurse jobs in New York, at Rochester Regional Health, Mount Sinai Health System, Access: Supports for Living and others. Updated every day."
+description: "12 nurse extern, nurse intern and student nurse jobs in New York, at Rochester Regional Health, Mount Sinai Health System, Access: Supports for Living and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in New York (2027)
 
-**12 open at 9 employers, newest first. Updated Dec 31, 2026.**
+**12 listings at 9 employers, newest first. Updated Dec 31, 2026.**
 
 Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -24,7 +24,7 @@ Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nu
 
 ## Jobs
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 Before you sign: [what New York law lets an employer ask back from a nurse who leaves](https://founden-bot.github.io/us-nurse-contract-laws/states/new-york.html).
 
@@ -42,5 +42,5 @@ Before you sign: [what New York law lets an employer ask back from a nurse who l
 | Guthrie | [Student Nurse Extern - Full Time Summer 2027](https://nursingjobs.now/jobs/guthrie/student-nurse-extern-full-time-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Binghamton, NY | $17.34 to $24.32/hr | **Jan 17** | Nov 2 |
 | Crouse Hospital | [Student Nurse Assistant](https://nursingjobs.now/jobs/crouse-hospital/student-nurse-assistant?utm_source=github&utm_medium=nurse-externship-list) | Syracuse, NY |  |  | Oct 23 |
 | Rochester Regional Health | [ASN/BSN EXCEL Nursing Internship Program - Rochester, NY](https://nursingjobs.now/jobs/rochester-regional-health/asn-bsn-excel-nursing-internship-program-rochester-ny?utm_source=github&utm_medium=nurse-externship-list) | Rochester, NY | $20/hr |  | Oct 12 |
-| Bassett Healthcare Network | [Summer 2027 Student Nurse Intern](https://nursingjobs.now/jobs/bassett-healthcare-network/summer-2027-student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Cooperstown, NY | $18.38/hr |  | Aug 19 |
+| Bassett Healthcare Network (Check availability) | [Summer 2027 Student Nurse Intern](https://nursingjobs.now/jobs/bassett-healthcare-network/summer-2027-student-nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Cooperstown, NY | $18.38/hr |  | Aug 19 |
 | Mount Sinai Health System | [Student Nurse Intern (TEMP) - Mount Sinai Brooklyn - Full-time - Day](https://nursingjobs.now/jobs/mount-sinai-health-system/student-nurse-intern-temp-mount-sinai-brooklyn-full-time-day?utm_source=github&utm_medium=nurse-externship-list) | Brooklyn, NY |  |  | Apr 28 |

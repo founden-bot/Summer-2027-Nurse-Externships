@@ -1,15 +1,15 @@
 ---
 title: "Nurse externships and student nurse jobs in Chicago, IL (2027)"
-description: "8 open nurse extern, nurse intern and student nurse jobs in Chicago, Illinois, at Advocate Health, Northwestern Medicine, Shirley Ryan AbilityLab and others. Updated every day."
+description: "8 nurse extern, nurse intern and student nurse jobs in Chicago, Illinois, at Advocate Health, Northwestern Medicine, Shirley Ryan AbilityLab and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Chicago, IL (2027)
 
-**8 open at 5 employers, newest first. Updated Dec 31, 2026.**
+**8 listings at 5 employers, newest first. Updated Dec 31, 2026.**
 
 **[Nurse externships and student nurse jobs in the Chicago, IL area](https://nursingjobs.now/nurse-externship-programs/in/chicago-il?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 8 employers side by side, with their units, start dates and pay.
 
-"Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
+"Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
 [Get nursing jobs in Illinois by email](https://nursingjobs.now/job-alerts?state=IL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
