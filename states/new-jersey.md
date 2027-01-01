@@ -9,6 +9,8 @@ description: "6 nurse extern, nurse intern and student nurse jobs in New Jersey,
 
 Read from the hospitals' own job sites. [New Jersey on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-jersey?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+**Open to relocating after graduation?** [Find first RN jobs by state](https://nursingjobs.now/new-grad-nurse-jobs?utm_campaign=student-to-rn&utm_content=state-NJ&utm_source=github&utm_medium=nurse-externship-list#applications) and check when you need your license.
+
 [Get student nurse jobs in New Jersey by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=NJ&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [New York City, NY](https://nursingjobs.now/nurse-externship-programs/in/new-york-city-ny?utm_source=github&utm_medium=nurse-externship-list).

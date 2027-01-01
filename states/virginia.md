@@ -9,6 +9,8 @@ description: "23 nurse extern, nurse intern and student nurse jobs in Virginia, 
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+**Open to relocating after graduation?** [Find first RN jobs by state](https://nursingjobs.now/new-grad-nurse-jobs?utm_campaign=student-to-rn&utm_content=state-VA&utm_source=github&utm_medium=nurse-externship-list#applications) and check when you need your license.
+
 [Get student nurse jobs in Virginia by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=VA&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 ## When to apply in Virginia

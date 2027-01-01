@@ -15,6 +15,7 @@ import os
 import re
 import sys
 import urllib.request
+from urllib.parse import urlencode
 
 SOURCE = os.environ.get("SOURCE", "https://nursingjobs.now/new-grad-nurse-jobs.json")
 SITE = "https://nursingjobs.now"
@@ -158,6 +159,18 @@ def slug(label):
     return re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
 
 
+def first_rn_link(current, source, code=None, city=None):
+    """The website selects a town only if it still has jobs, otherwise the whole state.
+    Never promise a local opening or transfer the graduate pay campaign to a student."""
+    local = current.get(code)
+    base, _, anchor = (local or "/new-grad-nurse-jobs#applications").partition("#")
+    content = "-".join(part for part in (source, slug(city) if city else None, code) if part)
+    params = {"utm_campaign": "student-to-rn", "utm_content": content}
+    if local and city:
+        params["firstPlace"] = f"{city}, {code}"
+    return f"{base}{'&' if '?' in base else '?'}{urlencode(params)}#{anchor}"
+
+
 def states_with_contract_law():
     """The states whose own rules on money back our open table holds; none when it cannot be read, so the list still goes out."""
     try:
@@ -239,16 +252,16 @@ def main():
     pay_links = {row["state"]: row["pay"] for row in doc.get("graduate_applications", [])
                  if row["state"] in applications and row.get("pay")}
 
-    def compare_applications(codes, source):
+    def compare_applications(codes, source, city=None):
         # Students on local lists may be about to graduate. Keep this path
         # separate from both the student job alert and graduate pay comparison.
         if kind == "externships":
-            if source not in ("city", "state") or len(codes) != 1 or codes[0] not in current:
+            if source not in ("city", "state") or len(codes) != 1 or not current:
                 return []
             code = codes[0]
-            base, _, anchor = current[code].partition("#")
-            tag = f"utm_campaign=student-to-rn&utm_content={source}-{code}"
-            url = link(f"{base}{'&' if '?' in base else '?'}{tag}#{anchor}")
+            url = link(first_rn_link(current, source, code, city))
+            if code not in current:
+                return [f"**Open to relocating after graduation?** [Find first RN jobs by state]({url}) and check when you need your license.", ""]
             return [f"**Graduating soon?** [Find new grad RN jobs in {states[code]['name']}]({url}) and check when each employer requires a license.", ""]
         labels = []
         for code in sorted(set(codes).intersection(applications), key=lambda c: states[c]["name"]):
@@ -510,7 +523,7 @@ def main():
         page(f"cities/{slug(city)}-{code.lower()}.md", f"{me['group']} in {city}, {code} (2027)",
              f"{len(some)} {me['what']} in {city}, {states[code]['name']}, at {names(who, 3)}. Updated every day.",
              [f"**{len(some)} listings at {len(who)} employer{'s' if len(who) != 1 else ''}, newest first. Updated {updated}.**", "", *whole, note, "",
-              *compare_applications([code], "city"), job_alert(code), "", f"{back} · [All of {states[code]['name']}](../states/{states[code]['slug']}.md) · [Other cities](../README.md#by-city)", ""] + rows(some, code, city))
+              *compare_applications([code], "city", city), job_alert(code), "", f"{back} · [All of {states[code]['name']}](../states/{states[code]['slug']}.md) · [Other cities](../README.md#by-city)", ""] + rows(some, code, city))
     for (key, name), some in specialties:
         who = employers_of(some)
         u = units.get(key)
@@ -556,7 +569,7 @@ def main():
              [f"**{len(some)} listings at {len(who)} employer{'s' if len(who) != 1 else ''}. Updated {updated}.**", "",
               f"Your class year now, in the 2026-27 school year. Hospitals say it in many ways (\"completed two clinical semesters\", \"graduating in May 2028\"), so we read each posting whole and put it under the years it leaves open. "
               f"{'The ones with a last day to apply come first. ' if dated else ''}Read the posting before you count on it.", "",
-              *([f"**Finishing your last clinical rotation?** [Find first RN jobs by state]({link('/new-grad-nurse-jobs?utm_campaign=student-to-rn&utm_content=seniors#applications')}) and check when you need your license.", ""]
+              *([f"**Finishing your last clinical rotation?** [Find first RN jobs by state]({link(first_rn_link(current, 'seniors'))}) and check when you need your license.", ""]
                 if kind == "externships" and one == "senior" and current else []),
               f"[The same jobs by class year on NursingJobs.Now]({link('/nurse-externship-programs#your-year')})", "",
               f"{back} · [Other class years](../README.md#by-class-year)", ""] + [said(j) for j in some])
