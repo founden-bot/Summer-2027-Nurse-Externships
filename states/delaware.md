@@ -9,6 +9,8 @@ description: "1 open nurse extern, nurse intern and student nurse jobs in Delawa
 
 Read from the hospitals' own job sites. [Delaware on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/delaware?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Delaware by email](https://nursingjobs.now/job-alerts?state=DE&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 **City by city, with the hospitals, units and pay side by side:** [Philadelphia, PA](https://nursingjobs.now/nurse-externship-programs/in/philadelphia-pa?utm_source=github&utm_medium=nurse-externship-list).
 
 ## When to apply in Delaware

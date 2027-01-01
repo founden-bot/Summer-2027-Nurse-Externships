@@ -9,6 +9,8 @@ description: "13 open nurse extern, nurse intern and student nurse jobs in Nebra
 
 Read from the hospitals' own job sites. [Nebraska on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/nebraska?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Nebraska by email](https://nursingjobs.now/job-alerts?state=NE&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 **City by city, with the hospitals, units and pay side by side:** [Omaha, NE](https://nursingjobs.now/nurse-externship-programs/in/omaha-ne?utm_source=github&utm_medium=nurse-externship-list).
 
 ## When to apply in Nebraska

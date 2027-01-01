@@ -9,6 +9,8 @@ description: "11 open nurse extern, nurse intern and student nurse jobs in Texas
 
 Read from the hospitals' own job sites. [Texas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/texas?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Texas by email](https://nursingjobs.now/job-alerts?state=TX&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 **City by city, with the hospitals, units and pay side by side:** [Austin, TX](https://nursingjobs.now/nurse-externship-programs/in/austin-tx?utm_source=github&utm_medium=nurse-externship-list).
 
 ## When to apply in Texas

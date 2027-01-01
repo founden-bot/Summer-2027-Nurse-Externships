@@ -9,6 +9,8 @@ description: "5 open nurse extern, nurse intern and student nurse jobs in Califo
 
 Read from the hospitals' own job sites. [California on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/california?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in California by email](https://nursingjobs.now/job-alerts?state=CA&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 ## When to apply in California
 
 [California deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=CA&utm_source=github&utm_medium=nurse-externship-list) · [Save California dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=CA&utm_source=github&utm_medium=nurse-externship-list)

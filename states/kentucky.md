@@ -9,6 +9,8 @@ description: "13 open nurse extern, nurse intern and student nurse jobs in Kentu
 
 Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kentucky?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Kentucky by email](https://nursingjobs.now/job-alerts?state=KY&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 **City by city, with the hospitals, units and pay side by side:** [Cincinnati, OH](https://nursingjobs.now/nurse-externship-programs/in/cincinnati-oh?utm_source=github&utm_medium=nurse-externship-list), [Louisville, KY](https://nursingjobs.now/nurse-externship-programs/in/louisville-ky?utm_source=github&utm_medium=nurse-externship-list).
 
 ## When to apply in Kentucky

@@ -9,6 +9,8 @@ description: "11 open nurse extern, nurse intern and student nurse jobs in Missi
 
 Read from the hospitals' own job sites. [Mississippi on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/mississippi?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Mississippi by email](https://nursingjobs.now/job-alerts?state=MS&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 ## When to apply in Mississippi
 
 [Mississippi deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=MS&utm_source=github&utm_medium=nurse-externship-list) · [Save Mississippi dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=MS&utm_source=github&utm_medium=nurse-externship-list)

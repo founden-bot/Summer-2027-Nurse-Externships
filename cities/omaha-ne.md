@@ -11,6 +11,8 @@ description: "5 open nurse extern, nurse intern and student nurse jobs in Omaha,
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
+[Get nursing jobs in Nebraska by email](https://nursingjobs.now/job-alerts?state=NE&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Nebraska](../states/nebraska.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |

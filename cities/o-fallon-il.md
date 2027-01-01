@@ -11,6 +11,8 @@ description: "3 open nurse extern, nurse intern and student nurse jobs in O'Fall
 
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
+[Get nursing jobs in Illinois by email](https://nursingjobs.now/job-alerts?state=IL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Illinois](../states/illinois.md) · [Other cities](../README.md#by-city)
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |

@@ -9,6 +9,8 @@ description: "7 open nurse extern, nurse intern and student nurse jobs in Connec
 
 Read from the hospitals' own job sites. [Connecticut on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/connecticut?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Connecticut by email](https://nursingjobs.now/job-alerts?state=CT&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 ## When to apply in Connecticut
 
 [Connecticut deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=CT&utm_source=github&utm_medium=nurse-externship-list) · [Save Connecticut dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=CT&utm_source=github&utm_medium=nurse-externship-list)

@@ -9,6 +9,8 @@ description: "4 open nurse extern, nurse intern and student nurse jobs in Arizon
 
 Read from the hospitals' own job sites. [Arizona on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/arizona?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Arizona by email](https://nursingjobs.now/job-alerts?state=AZ&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 ## When to apply in Arizona
 
 [Arizona deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=AZ&utm_source=github&utm_medium=nurse-externship-list) · [Save Arizona dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=AZ&utm_source=github&utm_medium=nurse-externship-list)

@@ -9,6 +9,8 @@ description: "31 open nurse extern, nurse intern and student nurse jobs in Flori
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Florida by email](https://nursingjobs.now/job-alerts?state=FL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 **City by city, with the hospitals, units and pay side by side:** [Miami-Fort Lauderdale, FL](https://nursingjobs.now/nurse-externship-programs/in/miami-fort-lauderdale-fl?utm_source=github&utm_medium=nurse-externship-list), [Deltona, FL](https://nursingjobs.now/nurse-externship-programs/in/deltona-fl?utm_source=github&utm_medium=nurse-externship-list), [Tampa-St. Petersburg, FL](https://nursingjobs.now/nurse-externship-programs/in/tampa-st-petersburg-fl?utm_source=github&utm_medium=nurse-externship-list).
 
 ## When to apply in Florida

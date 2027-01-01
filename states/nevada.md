@@ -9,6 +9,8 @@ description: "10 open nurse extern, nurse intern and student nurse jobs in Nevad
 
 Read from the hospitals' own job sites. [Nevada on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/nevada?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Nevada by email](https://nursingjobs.now/job-alerts?state=NV&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 "Posted on" is the day a job went up, not a last day to apply. "Apply by" is filled in only where the posting gives a last day. Every job here was still open when we last read it, on Dec 31, 2026.
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other states](../README.md#by-state)

@@ -9,6 +9,8 @@ description: "38 open nurse extern, nurse intern and student nurse jobs in Ohio,
 
 Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/ohio?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Ohio by email](https://nursingjobs.now/job-alerts?state=OH&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 **City by city, with the hospitals, units and pay side by side:** [Cleveland, OH](https://nursingjobs.now/nurse-externship-programs/in/cleveland-oh?utm_source=github&utm_medium=nurse-externship-list), [Cincinnati, OH](https://nursingjobs.now/nurse-externship-programs/in/cincinnati-oh?utm_source=github&utm_medium=nurse-externship-list).
 
 ## When to apply in Ohio

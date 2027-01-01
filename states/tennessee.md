@@ -9,6 +9,8 @@ description: "26 open nurse extern, nurse intern and student nurse jobs in Tenne
 
 Read from the hospitals' own job sites. [Tennessee on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/tennessee?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Tennessee by email](https://nursingjobs.now/job-alerts?state=TN&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 ## When to apply in Tennessee
 
 [Tennessee deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=TN&utm_source=github&utm_medium=nurse-externship-list) · [Save Tennessee dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=TN&utm_source=github&utm_medium=nurse-externship-list)

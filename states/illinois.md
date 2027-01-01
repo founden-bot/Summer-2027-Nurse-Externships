@@ -9,6 +9,8 @@ description: "29 open nurse extern, nurse intern and student nurse jobs in Illin
 
 Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/illinois?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Illinois by email](https://nursingjobs.now/job-alerts?state=IL&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 **City by city, with the hospitals, units and pay side by side:** [Chicago, IL](https://nursingjobs.now/nurse-externship-programs/in/chicago-il?utm_source=github&utm_medium=nurse-externship-list), [St. Louis, MO](https://nursingjobs.now/nurse-externship-programs/in/st-louis-mo?utm_source=github&utm_medium=nurse-externship-list).
 
 ## When to apply in Illinois

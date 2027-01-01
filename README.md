@@ -17,7 +17,7 @@ Read the job page before you apply: which clinical courses you must have finishe
 - Graduating in 2027? New grad RN jobs and nurse residencies have their own list: [New Grad Nurse Jobs and Nurse Residencies, 2027](https://github.com/founden-bot/2027-New-Grad-Nurse-Jobs)
 - When hospitals take applications: [Nurse Externship Application Dates for Summer 2027](application-dates.md), 48 windows
 - Meet the people who hire: [Nurse hiring events and job fairs](https://github.com/founden-bot/Nurse-Hiring-Events), the days hospitals interview nurses, in person and online
-- New jobs by email, three times a week: [nursingjobs.now/alerts](https://nursingjobs.now/alerts?utm_source=github&utm_medium=nurse-externship-list)
+- [Get nursing jobs by email](https://nursingjobs.now/job-alerts?utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 - Practice questions with answers, as PDF, Word, Canvas, Moodle and Anki files: [dosage calculation, NCLEX-RN and CNA](https://github.com/founden-bot/nursing-practice-questions)
 - Before you sign: [what a contract can make a nurse pay back, state by state](https://github.com/founden-bot/us-nurse-contract-laws)
 - Trained outside the United States: [recruiters that sponsor you, and nurse jobs that offer a visa](https://github.com/founden-bot/USA-Nurse-Jobs-Visa-Sponsorship)

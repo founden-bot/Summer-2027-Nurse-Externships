@@ -9,6 +9,8 @@ description: "11 open nurse extern, nurse intern and student nurse jobs in India
 
 Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/indiana?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+[Get nursing jobs in Indiana by email](https://nursingjobs.now/job-alerts?state=IN&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
 ## When to apply in Indiana
 
 [Indiana deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list) · [Save Indiana dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=IN&utm_source=github&utm_medium=nurse-externship-list)
