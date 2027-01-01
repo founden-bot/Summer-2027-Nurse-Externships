@@ -9,6 +9,8 @@ description: "4 nurse extern, nurse intern and student nurse jobs in Oklahoma, a
 
 Read from the hospitals' own job sites. [Oklahoma on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+**Graduating soon?** [Find new grad RN jobs in Oklahoma](https://nursingjobs.now/new-grad-nurse-jobs/oklahoma?firstState=OK&utm_campaign=student-to-rn&utm_content=state-OK&utm_source=github&utm_medium=nurse-externship-list#applications) and check when each employer requires a license.
+
 [Get student nurse jobs in Oklahoma by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=OK&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 ## When to apply in Oklahoma

@@ -9,6 +9,8 @@ description: "12 nurse extern, nurse intern and student nurse jobs in New York, 
 
 Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-york?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+**Graduating soon?** [Find new grad RN jobs in New York](https://nursingjobs.now/new-grad-nurse-jobs/new-york?firstState=NY&utm_campaign=student-to-rn&utm_content=state-NY&utm_source=github&utm_medium=nurse-externship-list#applications) and check when each employer requires a license.
+
 [Get student nurse jobs in New York by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=NY&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [New York City, NY](https://nursingjobs.now/nurse-externship-programs/in/new-york-city-ny?utm_source=github&utm_medium=nurse-externship-list).

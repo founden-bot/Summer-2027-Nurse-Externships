@@ -9,6 +9,8 @@ description: "33 nurse extern, nurse intern and student nurse jobs in South Caro
 
 Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-carolina?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+**Graduating soon?** [Find new grad RN jobs in South Carolina](https://nursingjobs.now/new-grad-nurse-jobs/south-carolina?firstState=SC&utm_campaign=student-to-rn&utm_content=state-SC&utm_source=github&utm_medium=nurse-externship-list#applications) and check when each employer requires a license.
+
 [Get student nurse jobs in South Carolina by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=SC&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [Florence, SC](https://nursingjobs.now/nurse-externship-programs/in/florence-sc?utm_source=github&utm_medium=nurse-externship-list).

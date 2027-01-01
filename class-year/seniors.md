@@ -9,6 +9,8 @@ description: "69 nurse externships and student nurse jobs that take nursing seni
 
 Your class year now, in the 2026-27 school year. Hospitals say it in many ways ("completed two clinical semesters", "graduating in May 2028"), so we read each posting whole and put it under the years it leaves open. Read the posting before you count on it.
 
+**Finishing your last clinical rotation?** [Find first RN jobs by state](https://nursingjobs.now/new-grad-nurse-jobs?utm_campaign=student-to-rn&utm_content=seniors&utm_source=github&utm_medium=nurse-externship-list#applications) and check when you need your license.
+
 [The same jobs by class year on NursingJobs.Now](https://nursingjobs.now/nurse-externship-programs?utm_source=github&utm_medium=nurse-externship-list#your-year)
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [Other class years](../README.md#by-class-year)

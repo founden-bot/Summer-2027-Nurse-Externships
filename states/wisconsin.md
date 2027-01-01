@@ -9,6 +9,8 @@ description: "54 nurse extern, nurse intern and student nurse jobs in Wisconsin,
 
 Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+**Graduating soon?** [Find new grad RN jobs in Wisconsin](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?firstState=WI&utm_campaign=student-to-rn&utm_content=state-WI&utm_source=github&utm_medium=nurse-externship-list#applications) and check when each employer requires a license.
+
 [Get student nurse jobs in Wisconsin by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=WI&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 **City by city, with the hospitals, units and pay side by side:** [Milwaukee, WI](https://nursingjobs.now/nurse-externship-programs/in/milwaukee-wi?utm_source=github&utm_medium=nurse-externship-list).

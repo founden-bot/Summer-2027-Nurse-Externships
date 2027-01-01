@@ -231,14 +231,25 @@ def main():
     hospitals = {e["slug"]: e for e in doc["employers"]}
     # Only current, in-state application routes from the US graduate directory.
     # This file never carries feed postings, partner URLs or a second job count.
-    applications = {
+    current = {
         row["state"]: row["url"] for row in doc.get("graduate_applications", [])
-        if kind == "residencies" and row["state"] in states
+        if row["state"] in states
     }
+    applications = current if kind == "residencies" else {}
     pay_links = {row["state"]: row["pay"] for row in doc.get("graduate_applications", [])
                  if row["state"] in applications and row.get("pay")}
 
     def compare_applications(codes, source):
+        # Students on local lists may be about to graduate. Keep this path
+        # separate from both the student job alert and graduate pay comparison.
+        if kind == "externships":
+            if source not in ("city", "state") or len(codes) != 1 or codes[0] not in current:
+                return []
+            code = codes[0]
+            base, _, anchor = current[code].partition("#")
+            tag = f"utm_campaign=student-to-rn&utm_content={source}-{code}"
+            url = link(f"{base}{'&' if '?' in base else '?'}{tag}#{anchor}")
+            return [f"**Graduating soon?** [Find new grad RN jobs in {states[code]['name']}]({url}) and check when each employer requires a license.", ""]
         labels = []
         for code in sorted(set(codes).intersection(applications), key=lambda c: states[c]["name"]):
             base, _, anchor = applications[code].partition("#")
@@ -545,6 +556,8 @@ def main():
              [f"**{len(some)} listings at {len(who)} employer{'s' if len(who) != 1 else ''}. Updated {updated}.**", "",
               f"Your class year now, in the 2026-27 school year. Hospitals say it in many ways (\"completed two clinical semesters\", \"graduating in May 2028\"), so we read each posting whole and put it under the years it leaves open. "
               f"{'The ones with a last day to apply come first. ' if dated else ''}Read the posting before you count on it.", "",
+              *([f"**Finishing your last clinical rotation?** [Find first RN jobs by state]({link('/new-grad-nurse-jobs?utm_campaign=student-to-rn&utm_content=seniors#applications')}) and check when you need your license.", ""]
+                if kind == "externships" and one == "senior" and current else []),
               f"[The same jobs by class year on NursingJobs.Now]({link('/nurse-externship-programs#your-year')})", "",
               f"{back} · [Other class years](../README.md#by-class-year)", ""] + [said(j) for j in some])
 

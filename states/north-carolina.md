@@ -9,6 +9,8 @@ description: "10 nurse extern, nurse intern and student nurse jobs in North Caro
 
 Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+**Graduating soon?** [Find new grad RN jobs in North Carolina](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?firstState=NC&utm_campaign=student-to-rn&utm_content=state-NC&utm_source=github&utm_medium=nurse-externship-list#applications) and check when each employer requires a license.
+
 [Get student nurse jobs in North Carolina by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=NC&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.

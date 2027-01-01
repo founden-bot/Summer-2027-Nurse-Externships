@@ -9,6 +9,8 @@ description: "5 nurse extern, nurse intern and student nurse jobs in Omaha, Nebr
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
+**Graduating soon?** [Find new grad RN jobs in Nebraska](https://nursingjobs.now/new-grad-nurse-jobs/nebraska?firstState=NE&utm_campaign=student-to-rn&utm_content=city-NE&utm_source=github&utm_medium=nurse-externship-list#applications) and check when each employer requires a license.
+
 [Get student nurse jobs in Nebraska by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=NE&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 [All nurse extern, nurse intern and student nurse jobs](../README.md) · [All of Nebraska](../states/nebraska.md) · [Other cities](../README.md#by-city)

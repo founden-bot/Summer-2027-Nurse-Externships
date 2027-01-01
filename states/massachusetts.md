@@ -9,6 +9,8 @@ description: "2 nurse extern, nurse intern and student nurse jobs in Massachuset
 
 Read from the hospitals' own job sites. [Massachusetts on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
+**Graduating soon?** [Find new grad RN jobs in Massachusetts](https://nursingjobs.now/new-grad-nurse-jobs/massachusetts?firstState=MA&utm_campaign=student-to-rn&utm_content=state-MA&utm_source=github&utm_medium=nurse-externship-list#applications) and check when each employer requires a license.
+
 [Get student nurse jobs in Massachusetts by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=MA&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
