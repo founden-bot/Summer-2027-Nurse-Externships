@@ -45,8 +45,8 @@ summary::-webkit-details-marker { display:none }
 summary::after { content:""; width:.42rem; height:.42rem; transform:translateY(-.1rem) rotate(45deg); border:solid currentColor; border-width:0 2px 2px 0; flex:none }
 details[open] summary::after { transform:translateY(.1rem) rotate(225deg) }
 nav a:hover, button:hover, summary:hover, details[open] summary { background:var(--soft) }
-nav a:first-child, button[aria-pressed=true] { background:var(--primary); color:var(--paper); border-color:var(--primary) }
-nav a:first-child:hover, button[aria-pressed=true]:hover { text-decoration:underline }
+nav > a:first-child, nav > details:first-child > summary, button[aria-pressed=true] { background:var(--primary); color:var(--paper); border-color:var(--primary) }
+nav > a:first-child:hover, button[aria-pressed=true]:hover { text-decoration:underline }
 table, tbody { display:block; margin:0; width:100%; border-spacing:0 }
 table { margin:1rem 0 2rem; font-variant-numeric:tabular-nums }
 tbody { display:grid; grid-template-columns:minmax(0,1fr); gap:.7rem }
@@ -58,12 +58,12 @@ td a:only-child { min-height:44px; display:inline-flex; align-items:center; max-
 .logo { position:relative; display:inline-grid; place-items:center; width:1.75rem; height:1.75rem; flex:none; border-radius:.5rem; background:var(--soft); color:var(--muted); font-size:.86rem }
 .logo img { position:absolute; inset:0; width:100%; height:100%; object-fit:contain; border-radius:inherit; background:var(--paper) }
 .logo img:not(.loaded) { opacity:0 }
-.places summary { padding:.35rem 0; border:none; font-weight:500; text-decoration:underline; text-underline-offset:.2em }
+.places summary { padding:.35rem .3rem .35rem 0; border:none; font-weight:500; text-decoration:underline; text-underline-offset:.2em }
 .places div { padding:.5rem .75rem; background:var(--soft); border-radius:.6rem }
 .filters { margin:1.3rem 0 .75rem; align-items:start }
-.filters details { max-width:100%; min-width:0 }
-.filters details[open], .filters output { flex-basis:100% }
+.filters details, .states { max-width:100%; min-width:0 }
+.filters details[open], .states[open], .filters output { flex-basis:100% }
 .filters output { color:var(--muted); font-size:.9rem }
-.filters .choices { max-height:min(20rem,45vh); overflow:auto; margin:.6rem 0; border:1px solid var(--line); border-radius:.85rem; padding:.4rem }
-.choices button { width:100%; justify-content:start; text-align:left; border:none; border-radius:.6rem; font-weight:500 }
+.choices { max-height:min(20rem,45vh); overflow:auto; margin:.6rem 0; border:1px solid var(--line); border-radius:.85rem; padding:.4rem }
+.choices button, .choices a { width:100%; justify-content:start; text-align:left; border:none; border-radius:.6rem; font-weight:500 }
 footer { margin-top:2rem; border-top:1px solid var(--line); border-bottom:none }

@@ -12,7 +12,37 @@
     heading, once per table shape. Keep every link and the original order, even without JS.
     A blank Markdown cell renders as one nonbreaking space in Kramdown.
   {%- endcomment -%}
-  {%- assign parts = content | replace: '> </td>', '></td>' | replace: '>&nbsp;</td>', '></td>' | split: '<table>' -%}
+  {%- comment -%}
+    Markdown also works on GitHub. On Pages, keep readers on the corresponding
+    mobile lists, including state links, without changing any job or data URL.
+  {%- endcomment -%}
+  {%- assign repos = '2027-New-Grad-Nurse-Jobs,CNA-and-Patient-Care-Tech-Jobs-2027,LPN-LVN-Jobs-2027,Nurse-Hiring-Events,Nurse-Practitioner-Jobs-2027,Nurse-Sign-On-Bonuses-by-State-2027,Nurse-to-Patient-Ratios-by-Hospital,Paid-CNA-Training-by-State-2027,Per-Diem-PRN-Nurse-Jobs-2027,RN-Specialty-Training-Programs-2027,Registered-Nurse-Jobs-2027,Remote-Nursing-Jobs,Summer-2027-Nurse-Externships,Travel-Nurse-Jobs-2027,Travel-Nurse-Pay-by-State-2027' | split: ',' -%}
+  {%- assign github = site.github.owner_name | prepend: 'href="https://github.com/' | append: '/' -%}
+  {%- assign chunks = content | split: github -%}
+  {%- capture linked -%}
+    {%- for chunk in chunks -%}
+      {%- if forloop.first -%}
+        {{ chunk }}
+      {%- else -%}
+        {%- assign target = chunk | split: '"' | first -%}
+        {%- assign path = target | split: '/' -%}
+        {%- assign repo = path | first -%}
+        {%- assign href = target | prepend: github -%}
+        {%- if repos contains repo -%}
+          {%- if path.size == 1 -%}
+            {%- assign href = repo | prepend: 'href="/' | append: '/' -%}
+          {%- elsif path.size == 5 and path[1] == 'blob' and path[2] == 'main' and path[3] == 'states' -%}
+            {%- assign file = path | last | split: '.' -%}
+            {%- if file.size == 2 and file[1] == 'md' -%}
+              {%- assign href = repo | prepend: 'href="/' | append: '/states/' | append: file[0] | append: '.html' -%}
+            {%- endif -%}
+          {%- endif -%}
+        {%- endif -%}
+        {{ href }}{{ chunk | remove_first: target }}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+  {%- assign parts = linked | replace: '> </td>', '></td>' | replace: '>&nbsp;</td>', '></td>' | split: '<table>' -%}
   {%- assign styles = '' -%}
   {%- capture lists -%}
     {%- for part in parts -%}

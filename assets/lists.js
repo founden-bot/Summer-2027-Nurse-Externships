@@ -12,6 +12,41 @@
     return node;
   }
 
+  // The comparison may have fifty full state cards. Let a nurse go straight
+  // to a state without losing the comparison or maintaining another index.
+  const statesLink = document.querySelector('nav a[href="#by-state"]');
+  if (statesLink) {
+    const heading = document.getElementById("by-state");
+    const states = new Map();
+    for (let part = heading?.nextElementSibling; part && part.tagName !== "H2"; part = part.nextElementSibling) {
+      for (const link of part.querySelectorAll('a[href*="/states/"], tbody td:first-child a[href]')) {
+        states.set(link.href, link.textContent.trim());
+      }
+    }
+    if (states.size > 1) {
+      const menu = element("details", "", "states");
+      const trigger = element("summary", statesLink.textContent);
+      const choices = element("div", "", "choices");
+      statesLink.replaceWith(menu);
+      statesLink.textContent = "All states on this list";
+      choices.append(statesLink);
+      const options = [...states].sort((a, b) => a[1].localeCompare(b[1]));
+      for (const [url, name] of options) {
+        const link = element("a", name);
+        link.href = url;
+        choices.append(link);
+      }
+      menu.append(trigger, choices);
+      menu.addEventListener("keydown", event => {
+        if (event.key === "Escape") {
+          menu.open = false;
+          trigger.focus();
+        }
+      });
+      statesLink.addEventListener("click", () => { menu.open = false; });
+    }
+  }
+
   for (const table of document.querySelectorAll("main table")) {
     if (!table.tHead || !table.tBodies.length) continue;
     const columns = Array.from(table.tHead.rows[0].cells, cell => cell.textContent.trim());
