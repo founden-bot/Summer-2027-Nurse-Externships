@@ -5,7 +5,7 @@ description: "7 nurse extern, nurse intern and student nurse jobs at Ascension. 
 
 # Ascension: nurse extern, nurse intern and student nurse jobs (2027)
 
-**7 listings, newest first. Updated Jan 1, 2027.**
+**7 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Ascension on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/ascension?utm_source=github&utm_medium=nurse-externship-list).
 

@@ -5,7 +5,7 @@ description: "4 nurse extern, nurse intern and student nurse jobs in Louisville,
 
 # Nurse externships and student nurse jobs in Louisville, KY (2027)
 
-**4 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**4 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 **[Nurse externships and student nurse jobs in the Louisville, KY area](https://nursingjobs.now/nurse-externship-programs/in/louisville-ky?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 2 employers side by side, with their units, start dates and pay.
 

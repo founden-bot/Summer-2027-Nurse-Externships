@@ -1,15 +1,15 @@
 ---
 title: "Nurse externships and student nurse jobs: Cardiac (2027)"
-description: "25 nurse extern, nurse intern and student nurse jobs whose title names Cardiac, at Advocate Health, MUSC Health, Erlanger Health and others. Updated every day."
+description: "26 nurse extern, nurse intern and student nurse jobs whose title names Cardiac, at Advocate Health, MUSC Health, Erlanger Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Cardiac (2027)
 
-**25 listings at 14 employers in 10 states, newest first. Updated Jan 1, 2027.**
+**26 listings at 14 employers in 10 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 20 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad Cardiac nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/cardiac?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 21 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -34,6 +34,7 @@ Where you could work next: **[New grad Cardiac nurse jobs and residencies](https
 | Geisinger | [Nursing Student Summer Externship - RN Cardiac Studies/Rehab](https://nursingjobs.now/jobs/geisinger/nursing-student-summer-externship-rn-cardiac-studies-rehab?utm_source=github&utm_medium=nurse-externship-list) | Lewistown, PA |  |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Cardiac Surgical - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-surgical-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Cardiac Medical Telemetry - May 2027 Grads - Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-medical-telemetry-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
+| Advocate Health | [Nurse Extern II - Cardiac ICU - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-icu-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Cardiac - Advanced Heart Failure - May 2027 Grads - St . Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-advanced-heart-failure-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | McLeod Health | [Nurse Extern - Cardiology - PRN](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-cardiology-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence, SC |  |  | Nov 9 |
 | Advocate Health | [Nurse Extern II - Cardiac/Neuro Med/Surg Unit - May 2027 Grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-neuro-med-surg-unit-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Grafton, WI | $21.85 to $32.80/hr |  | Nov 9 |

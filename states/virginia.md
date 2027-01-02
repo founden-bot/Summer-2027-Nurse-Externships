@@ -1,17 +1,19 @@
 ---
 title: "Nurse externships and student nurse jobs in Virginia (2027)"
-description: "23 nurse extern, nurse intern and student nurse jobs in Virginia, at UVA Health, Riverside Health, Ballad Health and others. Updated every day."
+description: "22 nurse extern, nurse intern and student nurse jobs in Virginia, at UVA Health, Riverside Health, Ballad Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Virginia (2027)
 
-**23 listings at 10 employers, newest first. Updated Jan 1, 2027.**
+**22 listings at 10 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/virginia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
 **Graduating soon?** [Find new grad RN jobs in Virginia](https://nursingjobs.now/new-grad-nurse-jobs/virginia?firstState=VA&utm_campaign=student-to-rn&utm_content=state-VA&utm_source=github&utm_medium=nurse-externship-list#applications) and check when each employer requires a license.
 
 [Get student nurse jobs in Virginia by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=VA&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
+**City by city, with the hospitals, units and pay side by side:** [Washington, DC](https://nursingjobs.now/nurse-externship-programs/in/washington-dc?utm_source=github&utm_medium=nurse-externship-list).
 
 ## When to apply in Virginia
 
@@ -40,7 +42,6 @@ Before you sign: [what Virginia law lets an employer ask back from a nurse who l
 | UVA Health | [Nurse Extern- Behavioral Medicine](https://nursingjobs.now/jobs/uva-health/nurse-extern-behavioral-medicine?utm_source=github&utm_medium=nurse-externship-list) | Manassas, VA | $17.28/hr | **Jan 15** | Nov 16 |
 | Riverside Health | [N.E.A.T. - Nurse Extern Advancement Training Program](https://nursingjobs.now/jobs/riverside-health/n-e-a-t-nurse-extern-advancement-training-program?utm_source=github&utm_medium=nurse-externship-list) | Newport News, VA | $18/hr |  | Nov 16 |
 | Ballad Health | [Nurse Intern](https://nursingjobs.now/jobs/ballad-health/nurse-intern?utm_source=github&utm_medium=nurse-externship-list) | Norton, VA |  |  | Nov 12 |
-| Bon Secours | [2027 Summer Student Nursing Program - Richmond Market](https://nursingjobs.now/jobs/bon-secours/2027-summer-student-nursing-program-richmond-market?utm_source=github&utm_medium=nurse-externship-list) | Richmond, VA | $17.25 to $25.87/hr |  | Nov 3 |
 | UVA Health | [Nurse Extern-Med/Tele](https://nursingjobs.now/jobs/uva-health/nurse-extern-med-tele?utm_source=github&utm_medium=nurse-externship-list) | Culpeper, VA | $17.28/hr | **Jan 15** | Nov 2 |
 | UVA Health | [Nurse Extern- OR](https://nursingjobs.now/jobs/uva-health/nurse-extern-or?utm_source=github&utm_medium=nurse-externship-list) | Haymarket, VA | $17.28/hr | **Jan 15** | Nov 2 |
 | UVA Health | [Nurse Extern- Medical Oncology](https://nursingjobs.now/jobs/uva-health/nurse-extern-medical-oncology?utm_source=github&utm_medium=nurse-externship-list) | Manassas, VA | $17.28/hr | **Jan 15** | Nov 2 |

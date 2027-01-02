@@ -5,7 +5,7 @@ description: "3 nurse extern, nurse intern and student nurse jobs in Sheboygan, 
 
 # Nurse externships and student nurse jobs in Sheboygan, WI (2027)
 
-**3 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**3 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

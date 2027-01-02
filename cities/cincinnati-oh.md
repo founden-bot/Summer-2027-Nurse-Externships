@@ -5,7 +5,7 @@ description: "6 nurse extern, nurse intern and student nurse jobs in Cincinnati,
 
 # Nurse externships and student nurse jobs in Cincinnati, OH (2027)
 
-**6 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**6 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 **[Nurse externships and student nurse jobs in the Cincinnati, OH area](https://nursingjobs.now/nurse-externship-programs/in/cincinnati-oh?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 4 employers side by side, with their units, start dates and pay.
 

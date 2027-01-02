@@ -5,7 +5,7 @@ description: "12 nurse extern, nurse intern and student nurse jobs in Alabama, a
 
 # Nurse externships and student nurse jobs in Alabama (2027)
 
-**12 listings at 4 employers, newest first. Updated Jan 1, 2027.**
+**12 listings at 4 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Alabama on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/alabama?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

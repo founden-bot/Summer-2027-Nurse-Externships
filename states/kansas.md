@@ -5,7 +5,7 @@ description: "9 nurse extern, nurse intern and student nurse jobs in Kansas, at 
 
 # Nurse externships and student nurse jobs in Kansas (2027)
 
-**9 listings at 6 employers, newest first. Updated Jan 1, 2027.**
+**9 listings at 6 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Kansas on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kansas?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

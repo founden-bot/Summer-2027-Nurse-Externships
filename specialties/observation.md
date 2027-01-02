@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs: Observation Unit (2027)"
-description: "7 nurse extern, nurse intern and student nurse jobs whose title names Observation Unit, at MUSC Health, Advocate Health, Ascension and others. Updated every day."
+description: "8 nurse extern, nurse intern and student nurse jobs whose title names Observation Unit, at MUSC Health, Advocate Health, Ascension and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Observation Unit (2027)
 
-**7 listings at 5 employers in 5 states, newest first. Updated Jan 1, 2027.**
+**8 listings at 6 employers in 6 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
@@ -17,6 +17,7 @@ Where you could work next: **[New grad Observation Unit nurse jobs and residenci
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| WVU Medicine | [Observation Nurse Extern](https://nursingjobs.now/jobs/wvu-medicine/observation-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | South Charleston, WV |  |  | Jan 1 |
 | Baptist Health South Florida | [Nurse Intern, Observation, Per Diem, 07A-7:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-observation-per-diem-07a-7-30p?utm_source=github&utm_medium=nurse-externship-list) | Miami, FL | $23.50/hr |  | Dec 24 |
 | Erlanger Health | [Nurse Tech 2 PRN Cardiac Short Stay RN student in the last semester of nursing school](https://nursingjobs.now/jobs/erlanger-health/nurse-tech-2-prn-cardiac-short-stay-rn-student-in-the-last-semester-of-nursing-school?utm_source=github&utm_medium=nurse-externship-list) | Chattanooga, TN |  |  | Dec 23 |
 | Ascension | [Nurse Intern Observation Telemetry](https://nursingjobs.now/jobs/ascension/nurse-intern-observation-telemetry?utm_source=github&utm_medium=nurse-externship-list) | Wichita, KS | $16.95 to $20.23/hr |  | Dec 11 |

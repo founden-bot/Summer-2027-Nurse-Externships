@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs: Med-Surg (2027)"
-description: "54 nurse extern, nurse intern and student nurse jobs whose title names Med-Surg, at Advocate Health, Baptist Memorial Health Care, Universal Health Services and others. Updated every day."
+description: "55 nurse extern, nurse intern and student nurse jobs whose title names Med-Surg, at Advocate Health, Baptist Memorial Health Care, Universal Health Services and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Med-Surg (2027)
 
-**54 listings at 23 employers in 19 states, newest first. Updated Jan 1, 2027.**
+**55 listings at 23 employers in 19 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
@@ -17,13 +17,14 @@ Where you could work next: **[New grad Med-Surg nurse jobs and residencies](http
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| McLeod Health | [Nurse Extern - Medical Surgical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 31 |
+| WVU Medicine | [Med Surg Float Pool Nurse Extern](https://nursingjobs.now/jobs/wvu-medicine/med-surg-float-pool-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | South Charleston, WV |  |  | Jan 1 |
 | Boston Medical Center | [Student Nursing Assistant - MedSurg 2C (Per Diem)](https://nursingjobs.now/jobs/boston-medical-center/student-nursing-assistant-medsurg-2c-per-diem?utm_source=github&utm_medium=nurse-externship-list) | Brockton, MA | $17.16 to $25.51/hr |  | Dec 31 |
 | Penn State Health | [Nurse Externship - Inpatient Nursing MED/SURG 1](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-inpatient-nursing-med-surg-1?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
 | Penn State Health | [Nurse Externship - IP Nurs Med/Surg 2](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-ip-nurs-med-surg-2?utm_source=github&utm_medium=nurse-externship-list) | Enola, PA |  |  | Dec 30 |
 | Penn State Health | [Nurse Externship Surgical Telemetry - Med/Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-surgical-telemetry-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp Hill, PA |  |  | Dec 28 |
 | Penn State Health | [Nurse Externship Neuro/Trauma - Med Surg](https://nursingjobs.now/jobs/penn-state-health/nurse-externship-neuro-trauma-med-surg?utm_source=github&utm_medium=nurse-externship-list) | Camp Hill, PA |  |  | Dec 28 |
 | Denver Health | [Nursing Extern 1 (NE1) - Acute Care - Med/Surg/Tele](https://nursingjobs.now/jobs/denver-health/nursing-extern-1-ne1-acute-care-med-surg-tele?utm_source=github&utm_medium=nurse-externship-list) | Denver, CO | $26/hr |  | Dec 24 |
+| McLeod Health | [Nurse Extern - Medical Surgical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 22 |
 | CHS (Community Health Systems) | [Nurse Intern Neuro Med/Surg Nights](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-nights?utm_source=github&utm_medium=nurse-externship-list) | Naples, FL |  |  | Dec 18 |
 | CHS (Community Health Systems) | [Nurse Intern Neuro Med/Surg Days](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-days?utm_source=github&utm_medium=nurse-externship-list) | Naples, FL |  |  | Dec 18 |
 | Mercyhealth | [Student Nurse Intern, Med-Surg - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | Freeport, IL | $17.34/hr |  | Dec 14 |

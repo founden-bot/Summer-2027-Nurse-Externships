@@ -5,7 +5,7 @@ description: "10 nurse extern, nurse intern and student nurse jobs in North Caro
 
 # Nurse externships and student nurse jobs in North Carolina (2027)
 
-**10 listings at 6 employers, newest first. Updated Jan 1, 2027.**
+**10 listings at 6 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [North Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/north-carolina?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

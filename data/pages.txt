@@ -21,6 +21,7 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/florence-sc.h
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/franklin-tn.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/freeport-il.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/grafton-wi.html
+https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/grand-rapids-mi.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/green-bay-wi.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/green-township-oh.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/greenville-il.html
@@ -36,7 +37,6 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/little-rock-a
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/louisville-ky.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/manassas-va.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/memphis-tn.html
-https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/miami-fl.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/milwaukee-wi.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/montgomery-al.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/nampa-id.html
@@ -52,20 +52,24 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/rockford-il.h
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/sayre-pa.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/sheboygan-wi.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/shreveport-la.html
+https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/south-charleston-wv.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/southaven-ms.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/springfield-il.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/springfield-oh.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/st-louis-mo.html
+https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/tampa-fl.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/topeka-ks.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/vincennes-in.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/cities/west-allis-wi.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/class-year/juniors.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/class-year/seniors.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/class-year/sophomores.html
+https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/adventist-healthcare.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/advocate-health.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/ascension.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/baptist-health-montgomery.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/baptist-memorial-health-care.html
+https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/baycare-health-system.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/beacon-health-system.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/christus-health.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/chs-community-health-systems.html
@@ -76,7 +80,6 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/gbmc-healt
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/geisinger.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/hartford-healthcare.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/marshall-health-network.html
-https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/mayo-clinic.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/mcleod-health.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/mercy-health-ohio-kentucky.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/employers/mercyhealth.html
@@ -102,6 +105,7 @@ https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/neuro.ht
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/observation.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/oncology.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/orthopedics.html
+https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/rehabilitation.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/step-down.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/specialties/telemetry.html
 https://founden-bot.github.io/Summer-2027-Nurse-Externships/starts/may-2027.html

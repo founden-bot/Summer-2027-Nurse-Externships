@@ -5,7 +5,7 @@ description: "34 nurse extern, nurse intern and student nurse jobs in South Caro
 
 # Nurse externships and student nurse jobs in South Carolina (2027)
 
-**34 listings at 8 employers, newest first. Updated Jan 1, 2027.**
+**34 listings at 8 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-carolina?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -29,10 +29,10 @@ Read from the hospitals' own job sites. [South Carolina on NursingJobs.Now](http
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| McLeod Health | [Nurse Extern - Medical Surgical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 31 |
 | Bon Secours | [Clinical Nursing Student - St. Francis Downtown - PRN](https://nursingjobs.now/jobs/bon-secours/clinical-nursing-student-st-francis-downtown-prn?utm_source=github&utm_medium=nurse-externship-list) | Greenville, SC |  |  | Dec 31 |
 | MUSC Health | [Nurse Scholar (Nurse Extern) - 8W Neuro Acute Care](https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-8w-neuro-acute-care?utm_source=github&utm_medium=nurse-externship-list) | UNIVERSITY HOSPITAL, SC |  |  | Dec 30 |
 | McLeod Health | [Nurse Extern - Intermediate Intensive Care Unit (INCU) - PRN](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-intermediate-intensive-care-unit-incu-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence, SC |  |  | Dec 23 |
+| McLeod Health | [Nurse Extern - Medical Surgical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 22 |
 | McLeod Health | [Nurse Extern - Medical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 22 |
 | McLeod Health | [Nurse Extern (PRN) 4th Nursing/Routine](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-prn-4th-nursing-routine?utm_source=github&utm_medium=nurse-externship-list) | Loris, SC |  |  | Dec 18 |
 | MUSC Health | [Nurse Scholar (Nurse Extern) - 10W Trauma & Spine](https://nursingjobs.now/jobs/musc-health/nurse-scholar-nurse-extern-10w-trauma-spine?utm_source=github&utm_medium=nurse-externship-list) | UNIVERSITY HOSPITAL, SC |  |  | Dec 18 |

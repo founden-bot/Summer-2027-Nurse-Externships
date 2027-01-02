@@ -5,7 +5,7 @@ description: "3 nurse extern, nurse intern and student nurse jobs in O'Fallon, I
 
 # Nurse externships and student nurse jobs in O'Fallon, IL (2027)
 
-**3 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**3 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
 **[Nurse externships and student nurse jobs in the St. Louis, MO area](https://nursingjobs.now/nurse-externship-programs/in/st-louis-mo?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 5 employers side by side, with their units, start dates and pay.
 

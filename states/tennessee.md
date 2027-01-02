@@ -5,7 +5,7 @@ description: "26 nurse extern, nurse intern and student nurse jobs in Tennessee,
 
 # Nurse externships and student nurse jobs in Tennessee (2027)
 
-**26 listings at 5 employers, newest first. Updated Jan 1, 2027.**
+**26 listings at 5 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Tennessee on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/tennessee?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

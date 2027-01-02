@@ -1,17 +1,25 @@
 ---
 title: "Nurse externships and student nurse jobs in Michigan (2027)"
-description: "17 nurse extern, nurse intern and student nurse jobs in Michigan, at Beacon Health System, Trinity Health, Munson Healthcare and others. Updated every day."
+description: "18 nurse extern, nurse intern and student nurse jobs in Michigan, at Beacon Health System, Trinity Health, Munson Healthcare and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Michigan (2027)
 
-**17 listings at 8 employers, newest first. Updated Jan 1, 2027.**
+**18 listings at 9 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/michigan?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
-**Graduating soon?** [Find new grad RN jobs in Michigan](https://nursingjobs.now/new-grad-nurse-jobs/michigan?firstState=MI&utm_campaign=student-to-rn&utm_content=state-MI&utm_source=github&utm_medium=nurse-externship-list#applications) and check when each employer requires a license.
+**Open to relocating after graduation?** [Find first RN jobs by state](https://nursingjobs.now/new-grad-nurse-jobs?utm_campaign=student-to-rn&utm_content=state-MI&utm_source=github&utm_medium=nurse-externship-list#applications) and check when you need your license.
 
 [Get student nurse jobs in Michigan by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=MI&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
+
+## When to apply in Michigan
+
+[Michigan deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=MI&utm_source=github&utm_medium=nurse-externship-list) · [Save Michigan dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=MI&utm_source=github&utm_medium=nurse-externship-list)
+
+- **[Mary Free Bed Rehabilitation Hospital](https://nursingjobs.now/nurse-externship-deadlines?state=MI&utm_source=github&utm_medium=nurse-externship-list#mary-free-bed-rehabilitation-hospital-externship-by-2027-02-28)**, Grand Rapids, MI. Apply by Feb 28, 2027. Starts Summer 2027.
+
+## Jobs
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -19,6 +27,7 @@ Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nu
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mary Free Bed Rehabilitation Hospital | [Student Nurse Extern - Summer 2027](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/student-nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Grand Rapids, MI | $20/hr | **Feb 28** | Jan 1 |
 | Corewell Health | [Cardiac Progressive PRN Student Nurse](https://nursingjobs.now/jobs/corewell-health/cardiac-progressive-prn-student-nurse?utm_source=github&utm_medium=nurse-externship-list) | St. Joseph, MI |  |  | Dec 29 |
 | Beacon Health System | [Nursing Intern 2 KAL](https://nursingjobs.now/jobs/beacon-health-system/nursing-intern-2-kal?utm_source=github&utm_medium=nurse-externship-list) | Kalamazoo, MI |  |  | Dec 23 |
 | Trinity Health | [Nurse Extern - Emergency Department](https://nursingjobs.now/jobs/trinity-health/nurse-extern-emergency-department?utm_source=github&utm_medium=nurse-externship-list) | Grand Haven, MI |  |  | Dec 22 |

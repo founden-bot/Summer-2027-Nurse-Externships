@@ -5,11 +5,11 @@ description: "29 nurse extern, nurse intern and student nurse jobs whose title n
 
 # Nurse externships and student nurse jobs: ICU (2027)
 
-**29 listings at 19 employers in 15 states, newest first. Updated Jan 1, 2027.**
+**29 listings at 18 employers in 14 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
-Where you could work next: **[New grad ICU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/icu?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 30 employers side by side, with their pay, start dates and states.
+Where you could work next: **[New grad ICU nurse jobs and residencies](https://nursingjobs.now/nurse-residency-programs/unit/icu?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 29 employers side by side, with their pay, start dates and states.
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -31,12 +31,12 @@ Where you could work next: **[New grad ICU nurse jobs and residencies](https://n
 | Arkansas Children's | [Patient Care Technician PRN, CVICU, (Preferred: RN nursing students currently enrolled in nursing program)](https://nursingjobs.now/jobs/arkansas-childrens/patient-care-technician-prn-cvicu-preferred-rn-nursing-students-currently-enrolled-in?utm_source=github&utm_medium=nurse-externship-list) | Little Rock, AR |  |  | Dec 11 |
 | McLeod Health | [Nurse Extern (FT) Medical Intensive Care Unit (MICU)](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-ft-medical-intensive-care-unit-micu?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 8 |
 | Mercyhealth | [Student Nurse Intern, ICU - PRN](https://nursingjobs.now/jobs/mercyhealth/student-nurse-intern-icu-prn?utm_source=github&utm_medium=nurse-externship-list) | Freeport, IL | $17.34/hr |  | Dec 7 |
-| Pioneers Memorial Healthcare District | [Nurse Intern Neo-Natal ICU](https://nursingjobs.now/jobs/pioneers-memorial-healthcare-district/nurse-intern-neo-natal-icu?utm_source=github&utm_medium=nurse-externship-list) | CA | $30/hr |  | Nov 25 |
 | Froedtert South | [Student Nurse Intern - ICU](https://nursingjobs.now/jobs/froedtert-south/student-nurse-intern-icu?utm_source=github&utm_medium=nurse-externship-list) | Pleasant Prairie, WI |  |  | Nov 24 |
 | Southeast Health | [Patient Care Student Nurse Intern II 0.6 Critical Care Unit](https://nursingjobs.now/jobs/southeast-health/patient-care-student-nurse-intern-ii-0-6-critical-care-unit?utm_source=github&utm_medium=nurse-externship-list) | SE Health Hospital, AL |  |  | Nov 18 |
 | Advocate Health | [Nurse Extern II - ICU - Spring 2027 Grads - St. Luke's South Shore](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-icu-spring-2027-grads-st-luke-s-south-shore?utm_source=github&utm_medium=nurse-externship-list) | Cudahy, WI | $21.85 to $32.80/hr |  | Nov 17 |
 | Ascension | [Nurse Intern ICU](https://nursingjobs.now/jobs/ascension/nurse-intern-icu?utm_source=github&utm_medium=nurse-externship-list) | Mequon, WI | $17.84 to $21.29/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - ICU - May 2027 Grads - Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-icu-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
+| Advocate Health | [Nurse Extern II - Cardiac ICU - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-icu-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - CVICU - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cvicu-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | MUSC Health | [RN Extern - SICU PRN](https://nursingjobs.now/jobs/musc-health/rn-extern-sicu-prn?utm_source=github&utm_medium=nurse-externship-list) | Florence, SC |  |  | Nov 10 |
 | Baptist Memorial Health Care | [Intern-Nurse II 5 West ICU Stepdown](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-5-west-icu-stepdown?utm_source=github&utm_medium=nurse-externship-list) | Memphis, TN |  |  | Nov 4 |

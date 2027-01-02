@@ -5,7 +5,7 @@ description: "4 nurse extern, nurse intern and student nurse jobs in Little Rive
 
 # Nurse externships and student nurse jobs in Little River, SC (2027)
 
-**4 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**4 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -17,7 +17,7 @@ description: "4 nurse extern, nurse intern and student nurse jobs in Little Rive
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
-| McLeod Health | [Nurse Extern - Medical Surgical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 31 |
+| McLeod Health | [Nurse Extern - Medical Surgical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 22 |
 | McLeod Health | [Nurse Extern - Medical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 22 |
 | McLeod Health | [Nurse Extern (FT) Medical Intensive Care Unit (MICU)](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-ft-medical-intensive-care-unit-micu?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 8 |
 | McLeod Health | [Nurse Extern Coast - Medical Surgical - PRN, 7pm-7am, Weekends Only (Saturday/Sunday)](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-coast-medical-surgical-prn-7pm-7am-weekends-only-saturday-sunday?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Oct 6 |

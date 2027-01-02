@@ -5,7 +5,7 @@ description: "16 nurse extern, nurse intern and student nurse jobs in Georgia, a
 
 # Nurse externships and student nurse jobs in Georgia (2027)
 
-**16 listings at 9 employers, newest first. Updated Jan 1, 2027.**
+**16 listings at 9 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/georgia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -29,11 +29,11 @@ Read from the hospitals' own job sites. [Georgia on NursingJobs.Now](https://nur
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Right at Home Peachtree City | [Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg](https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-flexible-schedule-same-day-pay-benefit-pkg?utm_source=github&utm_medium=nurse-externship-list) | LaGrange, GA; Newnan, GA; Fayetteville, GA; Peachtree City, GA; Columbus, GA; Griffin, GA | $14 to $15/hr |  | Jan 1 |
 | Piedmont Healthcare (Check availability) | [Nurse Extern, PRN, Nights](https://nursingjobs.now/jobs/piedmont-healthcare/nurse-extern-prn-nights?utm_source=github&utm_medium=nurse-externship-list) | Cartersville, GA |  |  | Dec 17 |
 | Piedmont Healthcare (Check availability) | [Nurse Extern, Cardiac/Tele, PRN](https://nursingjobs.now/jobs/piedmont-healthcare/nurse-extern-cardiac-tele-prn?utm_source=github&utm_medium=nurse-externship-list) | Athens, GA |  |  | Dec 17 |
 | Advocate Health | [Summer Nurse Extern - 2027](https://nursingjobs.now/jobs/advocate-health/summer-nurse-extern-2027?utm_source=github&utm_medium=nurse-externship-list) | Macon, GA | $19/hr |  | Dec 11 |
 | Children's Healthcare of Atlanta | [Nurse Externship, Nursing Students graduating in May/July 2028](https://nursingjobs.now/jobs/childrens-healthcare-of-atlanta/nurse-externship-nursing-students-graduating-in-may-july-2028?utm_source=github&utm_medium=nurse-externship-list) | Atlanta, GA |  |  | Dec 1 |
-| Right at Home Peachtree City | [Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg](https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-flexible-schedule-same-day-pay-benefit-pkg?utm_source=github&utm_medium=nurse-externship-list) | Fayetteville, GA; Peachtree City, GA; Columbus, GA; Newnan, GA; LaGrange, GA; Griffin, GA | $14 to $15/hr |  | Nov 26 |
 | Wellstar Health System | [Summer Nurse Extern WMCG](https://nursingjobs.now/jobs/wellstar-health-system/summer-nurse-extern-wmcg?utm_source=github&utm_medium=nurse-externship-list) | Augusta, GA |  |  | Nov 24 |
 | Northeast Georgia Health System | [2027 Nurse Extern Program](https://nursingjobs.now/jobs/northeast-georgia-health-system/2027-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | GA |  |  | Nov 23 |
 | Northeast Georgia Health System | [Patient Care Tech - PCT Scholar Summer 2027- Nursing Students at Georgia Gwinnett College GGC](https://nursingjobs.now/jobs/northeast-georgia-health-system/patient-care-tech-pct-scholar-summer-2027-nursing-students-at-georgia-gwinnett-college-ggc?utm_source=github&utm_medium=nurse-externship-list) | GA |  |  | Nov 20 |

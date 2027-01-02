@@ -5,7 +5,7 @@ description: "4 nurse extern, nurse intern and student nurse jobs in Pleasant Pr
 
 # Nurse externships and student nurse jobs in Pleasant Prairie, WI (2027)
 
-**4 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**4 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 

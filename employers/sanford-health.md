@@ -5,7 +5,7 @@ description: "5 nurse extern, nurse intern and student nurse jobs at Sanford Hea
 
 # Sanford Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**5 listings, newest first. Updated Jan 1, 2027.**
+**5 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Sanford Health on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/sanford-health?utm_source=github&utm_medium=nurse-externship-list).
 

@@ -5,7 +5,7 @@ description: "18 nurse extern, nurse intern and student nurse jobs in Missouri, 
 
 # Nurse externships and student nurse jobs in Missouri (2027)
 
-**18 listings at 10 employers, newest first. Updated Jan 1, 2027.**
+**18 listings at 10 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Missouri on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/missouri?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

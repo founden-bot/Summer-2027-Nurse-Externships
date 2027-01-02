@@ -5,7 +5,7 @@ description: "1 nurse extern, nurse intern and student nurse jobs in Delaware, a
 
 # Nurse externships and student nurse jobs in Delaware (2027)
 
-**1 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**1 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Delaware on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/delaware?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

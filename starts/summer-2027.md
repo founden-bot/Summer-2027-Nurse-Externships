@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs starting Summer 2027"
-description: "39 nurse extern, nurse intern and student nurse jobs whose title names Summer 2027, at WellSpan Health, Advocate Health, Bon Secours and others. Updated every day."
+description: "44 nurse extern, nurse intern and student nurse jobs whose title names Summer 2027, at WellSpan Health, Adventist HealthCare, Advocate Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs starting Summer 2027
 
-**39 listings at 24 employers, newest first. Updated Jan 1, 2027.**
+**44 listings at 26 employers, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names this start are here. Many postings leave the date out of the title.
 
@@ -15,6 +15,12 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Mary Free Bed Rehabilitation Hospital | [Student Nurse Extern - Summer 2027](https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/student-nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Grand Rapids, MI | $20/hr | **Feb 28** | Jan 1 |
+| Adventist HealthCare | [Nurse Extern - White Oak Medical Center (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-white-oak-medical-center-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Silver Spring, MD | $18.40 to $23.65/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Extern - Shady Grove Medical Center (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-shady-grove-medical-center-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Rockville, MD | $18.40 to $23.65/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Extern - Rehab Silver Spring (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-rehab-silver-spring-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Silver Spring, MD | $18.40 to $23.65/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Extern - Rehab Rockville (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-rehab-rockville-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Rockville, MD | $18.40 to $23.65/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Extern - Fort Washington Medical Center (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-fort-washington-medical-center-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Fort Washington, MD | $18.40 to $23.65/hr |  | Jan 1 |
 | WellSpan Health | [Nurse Extern - Summer 2027 - Adult Psychiatric Inpatient](https://nursingjobs.now/jobs/wellspan-health/nurse-extern-summer-2027-adult-psychiatric-inpatient?utm_source=github&utm_medium=nurse-externship-list) | York, PA |  |  | Dec 31 |
 | Mount Sinai Health System | [2027 Summer Student Nurse Intern - Mount Sinai Health System](https://nursingjobs.now/jobs/mount-sinai-health-system/2027-summer-student-nurse-intern-mount-sinai-health-system?utm_source=github&utm_medium=nurse-externship-list) | NY |  |  | Dec 28 |
 | Scottish Rite for Children | [2027 Summer Nurse Extern Program](https://nursingjobs.now/jobs/scottish-rite-for-children/2027-summer-nurse-extern-program?utm_source=github&utm_medium=nurse-externship-list) | Dallas, TX |  | **Feb 10** | Dec 23 |
@@ -36,7 +42,6 @@ Only jobs whose title names this start are here. Many postings leave the date ou
 | Hospital Sisters Health System | [Registered Nurse (RN)/Nurse Extern II - Spring/Summer 2027 New Graduates](https://nursingjobs.now/jobs/hospital-sisters-health-system/registered-nurse-rn-nurse-extern-ii-spring-summer-2027-new-graduates?utm_source=github&utm_medium=nurse-externship-list) | Green Bay, WI; Sheboygan, WI | $37.50 to $56.50/hr |  | Nov 12 |
 | Bon Secours | [2027 Summer Student Nursing Program - Greenville Market](https://nursingjobs.now/jobs/bon-secours/2027-summer-student-nursing-program-greenville-market?utm_source=github&utm_medium=nurse-externship-list) | Greenville, SC |  |  | Nov 9 |
 | Mercy Health (Ohio and Kentucky) | [2027 Summer Student Nursing Program - St. Rita's Medical Center](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/2027-summer-student-nursing-program-st-rita-s-medical-center?utm_source=github&utm_medium=nurse-externship-list) | Lima, OH |  |  | Nov 4 |
-| Bon Secours | [2027 Summer Student Nursing Program - Richmond Market](https://nursingjobs.now/jobs/bon-secours/2027-summer-student-nursing-program-richmond-market?utm_source=github&utm_medium=nurse-externship-list) | Richmond, VA | $17.25 to $25.87/hr |  | Nov 3 |
 | Guthrie | [Student Nurse Extern - Full Time Summer 2027](https://nursingjobs.now/jobs/guthrie/student-nurse-extern-full-time-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Binghamton, NY | $17.34 to $24.32/hr | **Jan 17** | Nov 2 |
 | Inova | [Nurse Extern - Summer 2027](https://nursingjobs.now/jobs/inova/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | VA | $17 to $26.90/hr |  | Nov 1 |
 | UofL Health | [2027 Summer Nurse Extern Program - Louisville, KY](https://nursingjobs.now/jobs/uofl-health/2027-summer-nurse-extern-program-louisville-ky?utm_source=github&utm_medium=nurse-externship-list) | Louisville, KY |  | **Mar 1** | Oct 30 |

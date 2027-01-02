@@ -5,7 +5,7 @@ description: "7 nurse extern, nurse intern and student nurse jobs in Connecticut
 
 # Nurse externships and student nurse jobs in Connecticut (2027)
 
-**7 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**7 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Connecticut on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/connecticut?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

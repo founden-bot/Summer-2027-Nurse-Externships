@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Maryland (2027)"
-description: "10 nurse extern, nurse intern and student nurse jobs in Maryland, at GBMC HealthCare, University of Maryland Medical System, Calvert Health System and others. Updated every day."
+description: "15 nurse extern, nurse intern and student nurse jobs in Maryland, at Adventist HealthCare, GBMC HealthCare, University of Maryland Medical System and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Maryland (2027)
 
-**10 listings at 5 employers, newest first. Updated Jan 1, 2027.**
+**15 listings at 6 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/maryland?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -13,7 +13,7 @@ Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nu
 
 [Get student nurse jobs in Maryland by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=MD&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 
-**City by city, with the hospitals, units and pay side by side:** [Baltimore, MD](https://nursingjobs.now/nurse-externship-programs/in/baltimore-md?utm_source=github&utm_medium=nurse-externship-list).
+**City by city, with the hospitals, units and pay side by side:** [Washington, DC](https://nursingjobs.now/nurse-externship-programs/in/washington-dc?utm_source=github&utm_medium=nurse-externship-list), [Baltimore, MD](https://nursingjobs.now/nurse-externship-programs/in/baltimore-md?utm_source=github&utm_medium=nurse-externship-list).
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
@@ -21,6 +21,11 @@ Read from the hospitals' own job sites. [Maryland on NursingJobs.Now](https://nu
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| Adventist HealthCare | [Nurse Extern - White Oak Medical Center (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-white-oak-medical-center-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Silver Spring, MD | $18.40 to $23.65/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Extern - Shady Grove Medical Center (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-shady-grove-medical-center-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Rockville, MD | $18.40 to $23.65/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Extern - Rehab Silver Spring (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-rehab-silver-spring-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Silver Spring, MD | $18.40 to $23.65/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Extern - Rehab Rockville (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-rehab-rockville-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Rockville, MD | $18.40 to $23.65/hr |  | Jan 1 |
+| Adventist HealthCare | [Nurse Extern - Fort Washington Medical Center (Summer 2027)](https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-fort-washington-medical-center-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Fort Washington, MD | $18.40 to $23.65/hr |  | Jan 1 |
 | WVU Medicine | [Nurse Extern-Summer 2027](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Oakland, MD |  |  | Dec 22 |
 | GBMC HealthCare | [Emergency Department Nursing Student PRN 7a-7p](https://nursingjobs.now/jobs/gbmc-healthcare/emergency-department-nursing-student-prn-7a-7p?utm_source=github&utm_medium=nurse-externship-list) | Baltimore, MD | $16.57 to $23.67/hr |  | Dec 18 |
 | University of Maryland Medical System | [Student Nurse, Neurotrauma IMC](https://nursingjobs.now/jobs/university-of-maryland-medical-system/student-nurse-neurotrauma-imc?utm_source=github&utm_medium=nurse-externship-list) | Baltimore, MD |  |  | Dec 14 |

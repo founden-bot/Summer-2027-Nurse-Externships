@@ -5,7 +5,7 @@ description: "16 nurse extern, nurse intern and student nurse jobs in Florence, 
 
 # Nurse externships and student nurse jobs in Florence, SC (2027)
 
-**16 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**16 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 **[Nurse externships and student nurse jobs in the Florence, SC area](https://nursingjobs.now/nurse-externship-programs/in/florence-sc?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 

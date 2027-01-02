@@ -1,11 +1,11 @@
 ---
 title: "WVU Medicine: nurse extern, nurse intern and student nurse jobs (2027)"
-description: "7 nurse extern, nurse intern and student nurse jobs at WVU Medicine. Updated every day."
+description: "9 nurse extern, nurse intern and student nurse jobs at WVU Medicine. Updated every day."
 ---
 
 # WVU Medicine: nurse extern, nurse intern and student nurse jobs (2027)
 
-**7 listings, newest first. Updated Jan 1, 2027.**
+**9 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [WVU Medicine on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/wvu-medicine?utm_source=github&utm_medium=nurse-externship-list).
 
@@ -15,6 +15,8 @@ Read from its own job site. [WVU Medicine on NursingJobs.Now](https://nursingjob
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| WVU Medicine | [Observation Nurse Extern](https://nursingjobs.now/jobs/wvu-medicine/observation-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | South Charleston, WV |  |  | Jan 1 |
+| WVU Medicine | [Med Surg Float Pool Nurse Extern](https://nursingjobs.now/jobs/wvu-medicine/med-surg-float-pool-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | South Charleston, WV |  |  | Jan 1 |
 | WVU Medicine | [Nurse Extern - Open Heart Recovery](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-open-heart-recovery?utm_source=github&utm_medium=nurse-externship-list) | South Charleston, WV |  |  | Dec 30 |
 | WVU Medicine | [Nurse Extern-Summer 2027](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list) | Parkersburg, WV; Oakland, MD; Keyser, WV |  |  | Dec 22 |
 | WVU Medicine | [UHC-Nurse Externship Summer of 2027](https://nursingjobs.now/jobs/wvu-medicine/uhc-nurse-externship-summer-of-2027?utm_source=github&utm_medium=nurse-externship-list) | Bridgeport, WV |  |  | Dec 21 |

@@ -5,7 +5,7 @@ description: "29 nurse extern, nurse intern and student nurse jobs in Florida, a
 
 # Nurse externships and student nurse jobs in Florida (2027)
 
-**29 listings at 12 employers, newest first. Updated Jan 1, 2027.**
+**29 listings at 12 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/florida?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -29,6 +29,7 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| BayCare Health System | [Clinical Nurse Internship Program - Labor & Delivery - St. Joseph's Women's Hospital](https://nursingjobs.now/jobs/baycare-health-system/clinical-nurse-internship-program-labor-delivery-st-joseph-s-women-s-hospital?utm_source=github&utm_medium=nurse-externship-list) | Tampa, FL |  |  | Jan 1 |
 | Broward Health | [Nurse Extern](https://nursingjobs.now/jobs/broward-health/nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | Fort Lauderdale, FL; Coral Springs, FL; Deerfield Beach, FL |  |  | Dec 31 |
 | Mount Sinai Medical Center (Miami Beach) | [Registered Nurse Intern Acute Care](https://nursingjobs.now/jobs/mount-sinai-medical-center-miami/registered-nurse-intern-acute-care?utm_source=github&utm_medium=nurse-externship-list) | Miami Beach, FL |  |  | Dec 30 |
 | Baptist Health South Florida | [Nurse Intern, Observation, Per Diem, 07A-7:30P](https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-observation-per-diem-07a-7-30p?utm_source=github&utm_medium=nurse-externship-list) | Miami, FL | $23.50/hr |  | Dec 24 |
@@ -36,7 +37,6 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 | CHS (Community Health Systems) | [Nurse Intern Neuro Med/Surg Nights](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-nights?utm_source=github&utm_medium=nurse-externship-list) | Naples, FL |  |  | Dec 18 |
 | CHS (Community Health Systems) | [Nurse Intern Neuro Med/Surg Days](https://nursingjobs.now/jobs/chs-community-health-systems/nurse-intern-neuro-med-surg-days?utm_source=github&utm_medium=nurse-externship-list) | Naples, FL |  |  | Dec 18 |
 | Orlando Health (Check availability) | [Senior Nurse Intern - PCU Part Time Days](https://nursingjobs.now/jobs/orlando-health/senior-nurse-intern-pcu-part-time-days?utm_source=github&utm_medium=nurse-externship-list) | Melbourne, FL |  |  | Dec 11 |
-| Baptist Health South Florida | [Nurse Intern, 2-Hope Multispecialty Stepdown, PT, 7A-7P](https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-2-hope-multispecialty-stepdown-pt-7a-7p?utm_source=github&utm_medium=nurse-externship-list) | Miami, FL | $23.50/hr |  | Dec 11 |
 | UF Health (Check availability) | [Intern Nurse II / 7S Med/Surg / PRN](https://nursingjobs.now/jobs/uf-health/intern-nurse-ii-7s-med-surg-prn?utm_source=github&utm_medium=nurse-externship-list) | Jacksonville, FL |  |  | Dec 8 |
 | Orlando Health (Check availability) | [Summer Senior Nurse Extern Program: Orlando Health Hospitals](https://nursingjobs.now/jobs/orlando-health/summer-senior-nurse-extern-program-orlando-health-hospitals?utm_source=github&utm_medium=nurse-externship-list) | Orlando, FL |  |  | Dec 7 |
 | Moffitt Cancer Center | [NURSE EXTERN II PRN- Nights Shift](https://nursingjobs.now/jobs/moffitt-cancer-center/nurse-extern-ii-prn-nights-shift?utm_source=github&utm_medium=nurse-externship-list) | Tampa, FL | $17.97 to $27.16/hr |  | Dec 4 |

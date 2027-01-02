@@ -1,9 +1,246 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "note": "\"Posted on\" is the publication date. \"Apply by\" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.",
  "jobs": [
+  {
+   "hospital": "WVU Medicine",
+   "job_site_down": false,
+   "title": "Observation Nurse Extern",
+   "places": [
+    "Thomas Memorial Hospital (TMH)"
+   ],
+   "states": [
+    "WV"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Observation Unit"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/wvu-medicine/observation-nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "WVU Medicine",
+   "job_site_down": false,
+   "title": "Med Surg Float Pool Nurse Extern",
+   "places": [
+    "Thomas Memorial Hospital (TMH)"
+   ],
+   "states": [
+    "WV"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Med-Surg",
+    "Float Pool"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/wvu-medicine/med-surg-float-pool-nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Right at Home Peachtree City",
+   "job_site_down": false,
+   "title": "Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg",
+   "places": [
+    "LaGrange, GA",
+    "Newnan, GA",
+    "Fayetteville, GA",
+    "Peachtree City, GA",
+    "Columbus, GA",
+    "Lagrange, GA",
+    "Griffin, GA"
+   ],
+   "states": [
+    "GA"
+   ],
+   "pay_per_hour": {
+    "low": 14,
+    "high": 15
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-flexible-schedule-same-day-pay-benefit-pkg?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "North Mississippi Health Services",
+   "job_site_down": false,
+   "title": "Nurse Extern",
+   "places": [
+    "NMMC - Tupelo"
+   ],
+   "states": [],
+   "pay_per_hour": {
+    "low": 15,
+    "high": 15
+   },
+   "specialty": null,
+   "units": [],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/north-mississippi-health-services/nurse-extern?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Mary Free Bed Rehabilitation Hospital",
+   "job_site_down": false,
+   "title": "Student Nurse Extern - Summer 2027",
+   "places": [
+    "Grand Rapids, MI"
+   ],
+   "states": [
+    "MI"
+   ],
+   "pay_per_hour": {
+    "low": 20,
+    "high": 20
+   },
+   "specialty": null,
+   "units": [],
+   "start": "Summer 2027",
+   "apply_by": "2027-02-28",
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/mary-free-bed-rehabilitation-hospital/student-nurse-extern-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "BayCare Health System",
+   "job_site_down": false,
+   "title": "Clinical Nurse Internship Program - Labor & Delivery - St. Joseph's Women's Hospital",
+   "places": [
+    "Tampa, FL"
+   ],
+   "states": [
+    "FL"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "L&D and Mother-Baby"
+   ],
+   "start": null,
+   "apply_by": null,
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/baycare-health-system/clinical-nurse-internship-program-labor-delivery-st-joseph-s-women-s-hospital?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Adventist HealthCare",
+   "job_site_down": false,
+   "title": "Nurse Extern - White Oak Medical Center (Summer 2027)",
+   "places": [
+    "Silver Spring, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "pay_per_hour": {
+    "low": 18.4,
+    "high": 23.65
+   },
+   "specialty": null,
+   "units": [],
+   "start": "Summer 2027",
+   "apply_by": null,
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-white-oak-medical-center-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Adventist HealthCare",
+   "job_site_down": false,
+   "title": "Nurse Extern - Shady Grove Medical Center (Summer 2027)",
+   "places": [
+    "Rockville, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "pay_per_hour": {
+    "low": 18.4,
+    "high": 23.65
+   },
+   "specialty": null,
+   "units": [],
+   "start": "Summer 2027",
+   "apply_by": null,
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-shady-grove-medical-center-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Adventist HealthCare",
+   "job_site_down": false,
+   "title": "Nurse Extern - Rehab Silver Spring (Summer 2027)",
+   "places": [
+    "Silver Spring, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "pay_per_hour": {
+    "low": 18.4,
+    "high": 23.65
+   },
+   "specialty": null,
+   "units": [
+    "Rehab"
+   ],
+   "start": "Summer 2027",
+   "apply_by": null,
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-rehab-silver-spring-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Adventist HealthCare",
+   "job_site_down": false,
+   "title": "Nurse Extern - Rehab Rockville (Summer 2027)",
+   "places": [
+    "Rockville, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "pay_per_hour": {
+    "low": 18.4,
+    "high": 23.65
+   },
+   "specialty": null,
+   "units": [
+    "Rehab"
+   ],
+   "start": "Summer 2027",
+   "apply_by": null,
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-rehab-rockville-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Adventist HealthCare",
+   "job_site_down": false,
+   "title": "Nurse Extern - Fort Washington Medical Center (Summer 2027)",
+   "places": [
+    "Fort Washington, MD"
+   ],
+   "states": [
+    "MD"
+   ],
+   "pay_per_hour": {
+    "low": 18.4,
+    "high": 23.65
+   },
+   "specialty": null,
+   "units": [],
+   "start": "Summer 2027",
+   "apply_by": null,
+   "posted_on": "2027-01-01",
+   "url": "https://nursingjobs.now/jobs/adventist-healthcare/nurse-extern-fort-washington-medical-center-summer-2027?utm_source=github&utm_medium=nurse-externship-list"
+  },
   {
    "hospital": "Western Missouri Medical Center",
    "job_site_down": false,
@@ -102,49 +339,6 @@
    "apply_by": null,
    "posted_on": "2026-12-31",
    "url": "https://nursingjobs.now/jobs/the-metrohealth-system/nurse-intern-glick-7-west-cleveland-oh?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Memorial Hermann Health System",
-   "job_site_down": false,
-   "title": "Supplemental Professional Student Nurse, Ortho Trauma Acute Care (OTAC) – Days/Nights at TMC",
-   "places": [
-    "Houston, TX"
-   ],
-   "states": [
-    "TX"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "Ortho"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/memorial-hermann/supplemental-professional-student-nurse-ortho-trauma-acute-care-otac-days-nights-at-tmc?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "McLeod Health",
-   "job_site_down": false,
-   "title": "Nurse Extern - Medical Surgical",
-   "places": [
-    "Little River, SC"
-   ],
-   "states": [
-    "SC"
-   ],
-   "pay_per_hour": null,
-   "specialty": null,
-   "units": [
-    "Med-Surg"
-   ],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Nursing students who have completed a Nursing Fundamentals course",
-   "class_years": [],
-   "runs": null,
-   "posted_on": "2026-12-31",
-   "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Marshall Health Network",
@@ -1944,6 +2138,29 @@
    "runs": null,
    "posted_on": "2026-12-22",
    "url": "https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-site-float-pool-the-jewish-hospital?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "McLeod Health",
+   "job_site_down": false,
+   "title": "Nurse Extern - Medical Surgical",
+   "places": [
+    "Little River, SC"
+   ],
+   "states": [
+    "SC"
+   ],
+   "pay_per_hour": null,
+   "specialty": null,
+   "units": [
+    "Med-Surg"
+   ],
+   "start": null,
+   "apply_by": null,
+   "who_can_apply": "Nursing students who have completed a Nursing Fundamentals course",
+   "class_years": [],
+   "runs": null,
+   "posted_on": "2026-12-22",
+   "url": "https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical-surgical?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "McLeod Health",
@@ -3824,32 +4041,6 @@
    "url": "https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii-med-surg-nights?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Baptist Health South Florida",
-   "job_site_down": false,
-   "title": "Nurse Intern, 2-Hope Multispecialty Stepdown, PT, 7A-7P",
-   "places": [
-    "Miami, FL"
-   ],
-   "states": [
-    "FL"
-   ],
-   "pay_per_hour": {
-    "low": 23.5,
-    "high": 23.5
-   },
-   "specialty": null,
-   "units": [
-    "Step-Down and PCU"
-   ],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Enrolled in an ADN or BSN program in good standing, one medical-surgical clinical done, within 15 months of completing the degree",
-   "class_years": [],
-   "runs": null,
-   "posted_on": "2026-12-11",
-   "url": "https://nursingjobs.now/jobs/baptist-health-south-florida/nurse-intern-2-hope-multispecialty-stepdown-pt-7a-7p?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Ascension",
    "job_site_down": false,
    "title": "Nurse Intern Observation Telemetry",
@@ -5544,32 +5735,6 @@
    "url": "https://nursingjobs.now/jobs/trinity-health/grand-rapids-nurse-extern-nursing-students-externship?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Right at Home Peachtree City",
-   "job_site_down": false,
-   "title": "Nursing Students - Flexible Schedule - Same Day Pay - Benefit Pkg",
-   "places": [
-    "Fayetteville, GA",
-    "Peachtree City, GA",
-    "Columbus, GA",
-    "Newnan, GA",
-    "Lagrange, GA",
-    "Griffin, GA"
-   ],
-   "states": [
-    "GA"
-   ],
-   "pay_per_hour": {
-    "low": 14,
-    "high": 15
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-11-26",
-   "url": "https://nursingjobs.now/jobs/right-at-home-peachtree-city/nursing-students-flexible-schedule-same-day-pay-benefit-pkg?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Wooster Community Hospital",
    "job_site_down": false,
    "title": "Nursing Student Intern - Women's Pavilion",
@@ -5680,27 +5845,6 @@
    "runs": null,
    "posted_on": "2026-11-25",
    "url": "https://nursingjobs.now/jobs/presbyterian-healthcare-services/nurse-intern-santa-fe?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Pioneers Memorial Healthcare District",
-   "job_site_down": false,
-   "title": "Nurse Intern Neo-Natal ICU",
-   "places": [],
-   "states": [
-    "CA"
-   ],
-   "pay_per_hour": {
-    "low": 30,
-    "high": 30
-   },
-   "specialty": null,
-   "units": [
-    "ICU"
-   ],
-   "start": null,
-   "apply_by": null,
-   "posted_on": "2026-11-25",
-   "url": "https://nursingjobs.now/jobs/pioneers-memorial-healthcare-district/nurse-intern-neo-natal-icu?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Lexington Regional Health Center",
@@ -7363,6 +7507,30 @@
   {
    "hospital": "Advocate Health",
    "job_site_down": false,
+   "title": "Nurse Extern II - Cardiac ICU - May 2027 Grads - St. Luke's",
+   "places": [
+    "Milwaukee, WI"
+   ],
+   "states": [
+    "WI"
+   ],
+   "pay_per_hour": {
+    "low": 21.85,
+    "high": 32.8
+   },
+   "specialty": null,
+   "units": [
+    "ICU",
+    "Cardiac"
+   ],
+   "start": "May 2027",
+   "apply_by": null,
+   "posted_on": "2026-11-12",
+   "url": "https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-icu-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list"
+  },
+  {
+   "hospital": "Advocate Health",
+   "job_site_down": false,
    "title": "Nurse Extern II - Cardiac - Advanced Heart Failure - May 2027 Grads - St . Luke's",
    "places": [
     "Milwaukee, WI"
@@ -8101,32 +8269,6 @@
    "url": "https://nursingjobs.now/jobs/stormont-vail-health/student-nurse-intern-variable-shifts?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
-   "hospital": "Bon Secours",
-   "job_site_down": false,
-   "title": "2027 Summer Student Nursing Program - Richmond Market",
-   "places": [
-    "Richmond, VA"
-   ],
-   "states": [
-    "VA"
-   ],
-   "pay_per_hour": {
-    "low": 17.25,
-    "high": 25.87
-   },
-   "specialty": null,
-   "units": [],
-   "start": "Summer 2027",
-   "apply_by": null,
-   "who_can_apply": "Enrolled in an RN program, graduating within 12 months of the summer start, with a high school diploma or GED",
-   "class_years": [
-    "junior"
-   ],
-   "runs": null,
-   "posted_on": "2026-11-03",
-   "url": "https://nursingjobs.now/jobs/bon-secours/2027-summer-student-nursing-program-richmond-market?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
    "hospital": "Universal Health Services",
    "job_site_down": true,
    "title": "Student Nurse Orthopedics Per Diem Nights MMH",
@@ -8490,137 +8632,6 @@
    "apply_by": null,
    "posted_on": "2026-11-02",
    "url": "https://nursingjobs.now/jobs/mercy/nurse-intern-non-exempt?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Mayo Clinic",
-   "job_site_down": false,
-   "title": "Summer III Student Nurse Internship",
-   "places": [
-    "Rochester, MN"
-   ],
-   "states": [
-    "MN"
-   ],
-   "pay_per_hour": {
-    "low": 23.3,
-    "high": 23.3
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Finished the junior year of a BSN program, or three semesters of an ADN program, by June 7, 2027",
-   "class_years": [
-    "junior"
-   ],
-   "runs": "June 7 to August 13, 2027 (10 weeks)",
-   "posted_on": "2026-11-02",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/summer-iii-student-nurse-internship?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Mayo Clinic",
-   "job_site_down": false,
-   "title": "SWWI - Summer Student Nurse Internship - SNI",
-   "places": [
-    "La Crosse, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "pay_per_hour": {
-    "low": 22.05,
-    "high": 22.05
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "BSN students who have finished their junior year and are seniors in good standing, or ADN students with two nursing semesters done",
-   "class_years": [
-    "junior"
-   ],
-   "runs": "June 2 to August 12, 2027 (11 weeks)",
-   "posted_on": "2026-11-02",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/swwi-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Mayo Clinic",
-   "job_site_down": false,
-   "title": "SWMN Summer Student Nurse Internship - SNI",
-   "places": [
-    "Mankato, MN"
-   ],
-   "states": [
-    "MN"
-   ],
-   "pay_per_hour": {
-    "low": 23.3,
-    "high": 23.3
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Associate's students with two semesters done, or BSN students who finished junior year, graduating Dec 2027 to June 2028",
-   "class_years": [
-    "junior"
-   ],
-   "runs": "June 7 to August 13, 2027 (10 weeks)",
-   "posted_on": "2026-11-02",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/swmn-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Mayo Clinic",
-   "job_site_down": false,
-   "title": "SEMN Summer Student Nurse Internship - SNI",
-   "places": [
-    "Austin, MN",
-    "Cannon Falls, MN"
-   ],
-   "states": [
-    "MN"
-   ],
-   "pay_per_hour": {
-    "low": 23.3,
-    "high": 23.3
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "Associate's students with two semesters done, or BSN students who finished junior year, graduating Dec 2027 to June 2028",
-   "class_years": [
-    "junior"
-   ],
-   "runs": "June 7 to August 13, 2027 (10 weeks)",
-   "posted_on": "2026-11-02",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/semn-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list"
-  },
-  {
-   "hospital": "Mayo Clinic",
-   "job_site_down": false,
-   "title": "NWWI Summer Student Nurse Internship - SNI",
-   "places": [
-    "Eau Claire, WI"
-   ],
-   "states": [
-    "WI"
-   ],
-   "pay_per_hour": {
-    "low": 22.05,
-    "high": 22.05
-   },
-   "specialty": null,
-   "units": [],
-   "start": null,
-   "apply_by": null,
-   "who_can_apply": "BSN students who have finished their junior year and are seniors in good standing, or ADN students with two nursing semesters done",
-   "class_years": [
-    "junior"
-   ],
-   "runs": "June 2 to August 13, 2027 (11 weeks)",
-   "posted_on": "2026-11-02",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/nwwi-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list"
   },
   {
    "hospital": "Guthrie",

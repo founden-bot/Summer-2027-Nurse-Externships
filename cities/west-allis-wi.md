@@ -5,7 +5,7 @@ description: "5 nurse extern, nurse intern and student nurse jobs in West Allis,
 
 # Nurse externships and student nurse jobs in West Allis, WI (2027)
 
-**5 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**5 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
 **[Nurse externships and student nurse jobs in the Milwaukee, WI area](https://nursingjobs.now/nurse-externship-programs/in/milwaukee-wi?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 2 employers side by side, with their units, start dates and pay.
 

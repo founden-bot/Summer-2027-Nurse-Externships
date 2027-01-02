@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs: Float Pool (2027)"
-description: "20 nurse extern, nurse intern and student nurse jobs whose title names Float Pool, at Mercy Health (Ohio and Kentucky), Baptist Health (Arkansas), Reid Health and others. Updated every day."
+description: "21 nurse extern, nurse intern and student nurse jobs whose title names Float Pool, at Mercy Health (Ohio and Kentucky), Baptist Health (Arkansas), Reid Health and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs: Float Pool (2027)
 
-**20 listings at 14 employers in 13 states, newest first. Updated Jan 1, 2027.**
+**21 listings at 15 employers in 14 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 
@@ -17,6 +17,7 @@ Where you could work next: **[New grad Float Pool nurse jobs and residencies](ht
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| WVU Medicine | [Med Surg Float Pool Nurse Extern](https://nursingjobs.now/jobs/wvu-medicine/med-surg-float-pool-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | South Charleston, WV |  |  | Jan 1 |
 | Texas Health Resources | [Nurse Extern, PT, Days, Float Pool](https://nursingjobs.now/jobs/texas-health-resources/nurse-extern-pt-days-float-pool?utm_source=github&utm_medium=nurse-externship-list) | Denton, TX |  |  | Dec 30 |
 | Baptist Health (Arkansas) | [PCT RN Student IHA - LRPCT Resource Team](https://nursingjobs.now/jobs/baptist-health-arkansas/pct-rn-student-iha-lrpct-resource-team?utm_source=github&utm_medium=nurse-externship-list) | Little Rock, AR |  |  | Dec 28 |
 | PIH Health | [Student Nurse, Float Pool, Nursing Administration, Per Diem, Days](https://nursingjobs.now/jobs/pih-health/student-nurse-float-pool-nursing-administration-per-diem-days?utm_source=github&utm_medium=nurse-externship-list) | Downey, CA |  |  | Dec 23 |

@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in Wisconsin (2027)"
-description: "55 nurse extern, nurse intern and student nurse jobs in Wisconsin, at Advocate Health, Froedtert South, Ascension and others. Updated every day."
+description: "54 nurse extern, nurse intern and student nurse jobs in Wisconsin, at Advocate Health, Froedtert South, Ascension and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in Wisconsin (2027)
 
-**55 listings at 14 employers, newest first. Updated Jan 1, 2027.**
+**54 listings at 13 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/wisconsin?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -70,14 +70,13 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 | Advocate Health | [Nurse Extern II - ICU - May 2027 Grads - Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-icu-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Cardiac Surgical - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-surgical-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Cardiac Medical Telemetry - May 2027 Grads - Sinai](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-medical-telemetry-may-2027-grads-sinai?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
+| Advocate Health | [Nurse Extern II - Cardiac ICU - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-icu-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Cardiac - Advanced Heart Failure - May 2027 Grads - St . Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-advanced-heart-failure-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - CVICU - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cvicu-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 12 |
 | Advocate Health | [Nurse Extern II - Medical Telemetry Observation - May 2027 Grads - St. Luke's](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-medical-telemetry-observation-may-2027-grads-st-luke-s?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 9 |
 | Advocate Health | [Nurse Extern II - Inpatient Float Pool - May 2027 grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-inpatient-float-pool-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Grafton, WI | $21.85 to $32.80/hr |  | Nov 9 |
 | Advocate Health | [Nurse Extern II - Cardiac/Neuro Med/Surg Unit - May 2027 Grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-neuro-med-surg-unit-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Grafton, WI | $21.85 to $32.80/hr |  | Nov 9 |
 | Advocate Health | [Nurse Extern II - Cardiac Angioplasty 10S - May 2027 Grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-cardiac-angioplasty-10s-may-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Milwaukee, WI | $21.85 to $32.80/hr |  | Nov 9 |
-| Mayo Clinic | [SWWI - Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/swwi-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | La Crosse, WI | $22.05/hr |  | Nov 2 |
-| Mayo Clinic | [NWWI Summer Student Nurse Internship - SNI](https://nursingjobs.now/jobs/mayo-clinic/nwwi-summer-student-nurse-internship-sni?utm_source=github&utm_medium=nurse-externship-list) | Eau Claire, WI | $22.05/hr |  | Nov 2 |
 | Advocate Health | [Nurse Extern II - MS1 General Surgical Unit - Winter 2027 Grads](https://nursingjobs.now/jobs/advocate-health/nurse-extern-ii-ms1-general-surgical-unit-winter-2027-grads?utm_source=github&utm_medium=nurse-externship-list) | Grafton, WI | $21.85 to $32.80/hr |  | Oct 29 |
 | Advocate Health | [ICU and Med Surg 2 - Nurse Extern II](https://nursingjobs.now/jobs/advocate-health/icu-and-med-surg-2-nurse-extern-ii?utm_source=github&utm_medium=nurse-externship-list) | Two Rivers, WI | $21.85 to $32.80/hr |  | Oct 13 |
 | Froedtert South | [Student Nurse Intern - Surgery](https://nursingjobs.now/jobs/froedtert-south/student-nurse-intern-surgery?utm_source=github&utm_medium=nurse-externship-list) | Pleasant Prairie, WI |  |  | Oct 2 |

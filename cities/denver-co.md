@@ -5,7 +5,7 @@ description: "4 nurse extern, nurse intern and student nurse jobs in Denver, Col
 
 # Nurse externships and student nurse jobs in Denver, CO (2027)
 
-**4 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**4 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 **[Nurse externships and student nurse jobs in the Denver, CO area](https://nursingjobs.now/nurse-externship-programs/in/denver-co?utm_source=github&utm_medium=nurse-externship-list)** on NursingJobs.Now: 3 employers side by side, with their units, start dates and pay.
 

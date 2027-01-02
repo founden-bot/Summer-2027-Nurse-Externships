@@ -5,7 +5,7 @@ description: "5 nurse extern, nurse intern and student nurse jobs in New Jersey,
 
 # Nurse externships and student nurse jobs in New Jersey (2027)
 
-**5 listings at 4 employers, newest first. Updated Jan 1, 2027.**
+**5 listings at 4 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [New Jersey on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/new-jersey?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

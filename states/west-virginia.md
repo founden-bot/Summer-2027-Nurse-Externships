@@ -1,11 +1,11 @@
 ---
 title: "Nurse externships and student nurse jobs in West Virginia (2027)"
-description: "20 nurse extern, nurse intern and student nurse jobs in West Virginia, at Marshall Health Network, WVU Medicine, Fresenius Medical Care and others. Updated every day."
+description: "22 nurse extern, nurse intern and student nurse jobs in West Virginia, at Marshall Health Network, WVU Medicine, Fresenius Medical Care and others. Updated every day."
 ---
 
 # Nurse externships and student nurse jobs in West Virginia (2027)
 
-**20 listings at 4 employers, newest first. Updated Jan 1, 2027.**
+**22 listings at 4 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/west-virginia?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 
@@ -19,6 +19,8 @@ Read from the hospitals' own job sites. [West Virginia on NursingJobs.Now](https
 
 | Employer | Job | Where | Pay in the posting | Apply by | Posted on |
 |---|---|---|---|---|---|
+| WVU Medicine | [Observation Nurse Extern](https://nursingjobs.now/jobs/wvu-medicine/observation-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | South Charleston, WV |  |  | Jan 1 |
+| WVU Medicine | [Med Surg Float Pool Nurse Extern](https://nursingjobs.now/jobs/wvu-medicine/med-surg-float-pool-nurse-extern?utm_source=github&utm_medium=nurse-externship-list) | South Charleston, WV |  |  | Jan 1 |
 | Marshall Health Network | [Nurse Extern - Mother Baby Unit](https://nursingjobs.now/jobs/marshall-health-network/nurse-extern-mother-baby-unit?utm_source=github&utm_medium=nurse-externship-list) | Huntington, WV |  |  | Dec 31 |
 | WVU Medicine | [Nurse Extern - Open Heart Recovery](https://nursingjobs.now/jobs/wvu-medicine/nurse-extern-open-heart-recovery?utm_source=github&utm_medium=nurse-externship-list) | South Charleston, WV |  |  | Dec 30 |
 | Fresenius Medical Care | [Student Nurse Clinical Placement - Fairmont, WV](https://nursingjobs.now/jobs/fresenius-medical-care/student-nurse-clinical-placement-fairmont-wv?utm_source=github&utm_medium=nurse-externship-list) | Fairmont, WV |  |  | Dec 30 |

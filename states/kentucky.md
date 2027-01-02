@@ -5,7 +5,7 @@ description: "12 nurse extern, nurse intern and student nurse jobs in Kentucky, 
 
 # Nurse externships and student nurse jobs in Kentucky (2027)
 
-**12 listings at 8 employers, newest first. Updated Jan 1, 2027.**
+**12 listings at 8 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/kentucky?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

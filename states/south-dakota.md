@@ -5,7 +5,7 @@ description: "2 nurse extern, nurse intern and student nurse jobs in South Dakot
 
 # Nurse externships and student nurse jobs in South Dakota (2027)
 
-**2 listings at 1 employer, newest first. Updated Jan 1, 2027.**
+**2 listings at 1 employer, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [South Dakota on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/south-dakota?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

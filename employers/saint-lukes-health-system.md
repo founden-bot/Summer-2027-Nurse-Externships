@@ -5,7 +5,7 @@ description: "6 nurse extern, nurse intern and student nurse jobs at Saint Luke'
 
 # Saint Luke's Health System: nurse extern, nurse intern and student nurse jobs (2027)
 
-**6 listings, newest first. Updated Jan 1, 2027.**
+**6 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Saint Luke's Health System on NursingJobs.Now](https://nursingjobs.now/nurse-residency-programs/saint-lukes-health-system?utm_source=github&utm_medium=nurse-externship-list).
 

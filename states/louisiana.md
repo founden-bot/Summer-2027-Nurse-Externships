@@ -5,7 +5,7 @@ description: "6 nurse extern, nurse intern and student nurse jobs in Louisiana, 
 
 # Nurse externships and student nurse jobs in Louisiana (2027)
 
-**6 listings at 3 employers, newest first. Updated Jan 1, 2027.**
+**6 listings at 3 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Louisiana on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/louisiana?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

@@ -5,7 +5,7 @@ description: "41 nurse extern, nurse intern and student nurse jobs in Ohio, at M
 
 # Nurse externships and student nurse jobs in Ohio (2027)
 
-**41 listings at 12 employers, newest first. Updated Jan 1, 2027.**
+**41 listings at 12 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Ohio on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/ohio?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

@@ -5,7 +5,7 @@ description: "24 nurse extern, nurse intern and student nurse jobs whose title n
 
 # Nurse externships and student nurse jobs: Telemetry (2027)
 
-**24 listings at 16 employers in 14 states, newest first. Updated Jan 1, 2027.**
+**24 listings at 16 employers in 14 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 

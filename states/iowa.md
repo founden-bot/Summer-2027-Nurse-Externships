@@ -5,7 +5,7 @@ description: "2 nurse extern, nurse intern and student nurse jobs in Iowa, at Ch
 
 # Nurse externships and student nurse jobs in Iowa (2027)
 
-**2 listings at 2 employers, newest first. Updated Jan 1, 2027.**
+**2 listings at 2 employers, newest first. Updated Jan 2, 2027.**
 
 Read from the hospitals' own job sites. [Iowa on NursingJobs.Now](https://nursingjobs.now/new-grad-nurse-jobs/iowa?utm_source=github&utm_medium=nurse-externship-list) has the same jobs with pay and filters.
 

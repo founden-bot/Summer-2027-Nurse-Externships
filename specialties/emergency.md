@@ -5,7 +5,7 @@ description: "16 nurse extern, nurse intern and student nurse jobs whose title n
 
 # Nurse externships and student nurse jobs: ER (2027)
 
-**16 listings at 14 employers in 9 states, newest first. Updated Jan 1, 2027.**
+**16 listings at 14 employers in 9 states, newest first. Updated Jan 2, 2027.**
 
 Only jobs whose title names the unit are here. Many hospitals hire a student first and choose the unit later, so read [your state](../README.md#by-state) too.
 

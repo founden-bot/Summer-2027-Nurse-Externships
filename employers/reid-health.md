@@ -5,7 +5,7 @@ description: "5 nurse extern, nurse intern and student nurse jobs at Reid Health
 
 # Reid Health: nurse extern, nurse intern and student nurse jobs (2027)
 
-**5 listings, newest first. Updated Jan 1, 2027.**
+**5 listings, newest first. Updated Jan 2, 2027.**
 
 Read from its own job site. [Reid Health on NursingJobs.Now](https://nursingjobs.now/employers/reid-health?utm_source=github&utm_medium=nurse-externship-list).
 
