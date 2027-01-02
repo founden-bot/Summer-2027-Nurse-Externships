@@ -1971,13 +1971,13 @@
    "job_site_down": false,
    "title": "Intern-Nurse II",
    "places": [
-    "Covington, TN",
     "Yazoo City, MS",
-    "Oxford, MS"
+    "Oxford, MS",
+    "Covington, TN"
    ],
    "states": [
-    "TN",
-    "MS"
+    "MS",
+    "TN"
    ],
    "pay_per_hour": null,
    "specialty": null,
@@ -2192,15 +2192,15 @@
    "job_site_down": false,
    "title": "Intern-Nurse I",
    "places": [
-    "Meridian, MS",
-    "Covington, TN",
     "Huntingdon, TN",
     "Southaven, MS",
-    "Memphis, TN"
+    "Memphis, TN",
+    "Meridian, MS",
+    "Covington, TN"
    ],
    "states": [
-    "MS",
-    "TN"
+    "TN",
+    "MS"
    ],
    "pay_per_hour": null,
    "specialty": null,

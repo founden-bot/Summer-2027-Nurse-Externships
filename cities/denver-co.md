@@ -11,7 +11,7 @@ description: "4 nurse extern, nurse intern and student nurse jobs in Denver, Col
 
 "Posted on" is the publication date. "Apply by" is the deadline when the posting gives one. Listings marked “Check availability” come from a hospital whose application site was unavailable at our last check.
 
-**Graduating soon?** [Find new grad RN jobs in Colorado](https://nursingjobs.now/new-grad-nurse-jobs/colorado?firstState=CO&utm_campaign=student-to-rn&utm_content=city-denver-CO&firstPlace=Denver%2C+CO&utm_source=github&utm_medium=nurse-externship-list#applications) and check when each employer requires a license.
+**Open to relocating after graduation?** [Find first RN jobs by state](https://nursingjobs.now/new-grad-nurse-jobs?utm_campaign=student-to-rn&utm_content=city-denver-CO&utm_source=github&utm_medium=nurse-externship-list#applications) and check when you need your license.
 
 [Get student nurse jobs in Colorado by email](https://nursingjobs.now/job-alerts?alert=student-nurse-jobs&state=CO&utm_campaign=job-alerts&utm_source=github&utm_medium=nurse-externship-list)
 

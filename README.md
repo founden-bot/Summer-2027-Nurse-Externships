@@ -168,7 +168,7 @@ At most 5 of one employer. The state pages above hold all 533.
 | Onvida Health | [Nurse Extern II / Tower 2 / Night Shift / - Yuma, AZ](https://nursingjobs.now/jobs/onvida-health/nurse-extern-ii-tower-2-night-shift-yuma-az?utm_source=github&utm_medium=nurse-externship-list) | Yuma, AZ |  |  | Dec 22 |
 | Mercy Health (Ohio and Kentucky) | [Patient Care Technician (PCT) - Clinical Nursing Student - Site Float Pool - The Jewish Hospital - PRN](https://nursingjobs.now/jobs/mercy-health-ohio-kentucky/patient-care-technician-pct-clinical-nursing-student-site-float-pool-the-jewish-hospital?utm_source=github&utm_medium=nurse-externship-list) | Cincinnati, OH |  |  | Dec 22 |
 | McLeod Health | [Nurse Extern - Medical](https://nursingjobs.now/jobs/mcleod-health/nurse-extern-medical?utm_source=github&utm_medium=nurse-externship-list) | Little River, SC |  |  | Dec 22 |
-| Baptist Memorial Health Care | [Intern-Nurse II](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii?utm_source=github&utm_medium=nurse-externship-list) | Covington, TN; Yazoo City, MS; Oxford, MS |  |  | Dec 22 |
+| Baptist Memorial Health Care | [Intern-Nurse II](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-ii?utm_source=github&utm_medium=nurse-externship-list) | Yazoo City, MS; Oxford, MS; Covington, TN |  |  | Dec 22 |
 | WVU Medicine | [UHC-Nurse Externship Summer of 2027](https://nursingjobs.now/jobs/wvu-medicine/uhc-nurse-externship-summer-of-2027?utm_source=github&utm_medium=nurse-externship-list) | Bridgeport, WV |  |  | Dec 21 |
 | Unity Health | [Nurse Intern L, 6p-6a, PRN, Float Pool](https://nursingjobs.now/jobs/unity-health/nurse-intern-l-6p-6a-prn-float-pool?utm_source=github&utm_medium=nurse-externship-list) | AR |  |  | Dec 21 |
 | Silver Cross Hospital | [Student Nurse Assistant](https://nursingjobs.now/jobs/silver-cross-hospital/student-nurse-assistant?utm_source=github&utm_medium=nurse-externship-list) | New Lenox, IL | $20/hr |  | Dec 21 |
@@ -177,7 +177,7 @@ At most 5 of one employer. The state pages above hold all 533.
 | Creative Solutions in Healthcare | [Student Nurse Aide](https://nursingjobs.now/jobs/creative-solutions-in-healthcare/student-nurse-aide?utm_source=github&utm_medium=nurse-externship-list) | Yorktown, TX; Shiner, TX; Moulton, TX; Uvalde, TX; Midland, TX; Dumas, TX; Cooper, TX; Weimar, TX; Amarillo, TX; Goliad, TX; Lockhart, TX; Karnes City, TX; Ballinger, TX; Eden, TX; Borger, TX; San Saba, TX |  |  | Dec 21 |
 | ChristianaCare | [Summer Only OR Year- Round Nurse Extern (Cecil, Newark and Wilmington Available)](https://nursingjobs.now/jobs/christianacare/summer-only-or-year-round-nurse-extern-cecil-newark-and-wilmington-available?utm_source=github&utm_medium=nurse-externship-list) | Wilmington, DE | $20.22/hr | **Feb 14** | Dec 21 |
 | CHS (Community Health Systems) | [Student Nurse Intern PRN House Rotation](https://nursingjobs.now/jobs/chs-community-health-systems/student-nurse-intern-prn-house-rotation?utm_source=github&utm_medium=nurse-externship-list) | Fort Wayne, IN |  |  | Dec 21 |
-| Baptist Memorial Health Care | [Intern-Nurse I](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-i?utm_source=github&utm_medium=nurse-externship-list) | Meridian, MS; Covington, TN; Huntingdon, TN; Southaven, MS; Memphis, TN |  |  | Dec 21 |
+| Baptist Memorial Health Care | [Intern-Nurse I](https://nursingjobs.now/jobs/baptist-memorial-health-care/intern-nurse-i?utm_source=github&utm_medium=nurse-externship-list) | Huntingdon, TN; Southaven, MS; Memphis, TN; Meridian, MS; Covington, TN |  |  | Dec 21 |
 | Advocate Health | [2027 Nurse Residency Program I Early Application For 2026 Nurse Externs ONLY](https://nursingjobs.now/jobs/advocate-health/2027-nurse-residency-program-i-early-application-for-2026-nurse-externs-only?utm_source=github&utm_medium=nurse-externship-list) | Charlotte, NC | $38.20 to $57.30/hr |  | Dec 21 |
 | Williamson Health | [Nurse Extern - Float Pool - Part Time](https://nursingjobs.now/jobs/williamson-health/nurse-extern-float-pool-part-time?utm_source=github&utm_medium=nurse-externship-list) | Franklin, TN |  |  | Dec 20 |
 | The University of Kansas Health System | [Student Nurse Tech - SF](https://nursingjobs.now/jobs/the-university-of-kansas-health-system/student-nurse-tech-sf?utm_source=github&utm_medium=nurse-externship-list) | Topeka, KS |  |  | Dec 20 |
@@ -391,11 +391,3 @@ At most 5 of one employer. The state pages above hold all 533.
 ## Missing a hospital, or is a job closed?
 
 Write to hello@nursingjobs.now with the hospital or the job, and we look at it.
-
-
-## January 2027 Travel vs. Permanent Staff Hospital Pay
-
-Comparing permanent hospital staff offers (with sign-on bonuses) against Q1 2027 13-week travel RN contracts? Explore live state comparisons and 1,496 direct-apply hospital nursing roles (Geisinger PA, Mercy MO/AR/OK/KS, Wellstar GA, Endeavor IL, HSHS IL/WI, Baptist Memorial TN/MS):
-
-- **[Live Travel vs. Staff Nursing Pay by US State](https://nursingjobs.now/travel-or-staff?utm_source=github&utm_medium=summer-2027-nurse-externships&utm_campaign=jan-2027-travel-to-staff)** (NursingJobs.Now)
-- **[Q1 2027 Compact-License Travel RN Pay & Direct-Apply Hospital Hub](https://founden-bot.github.io/Compact-License-Travel-RN-Take-Home-Pay-Q1-2027/)** (GitHub Pages)
