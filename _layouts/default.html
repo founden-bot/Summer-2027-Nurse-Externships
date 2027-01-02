@@ -95,6 +95,15 @@
         {%- if first_list -%}<a href="#list-{{ first_list }}">{{ jump_label }}</a>{%- endif -%}
         {%- if content contains 'id="by-state"' -%}<a href="#by-state">By state</a>{%- endif -%}
         {%- if content contains 'id="by-specialty"' -%}<a href="#by-specialty">By specialty</a>{%- endif -%}
+        {%- comment -%} This page's own email link (its state, its kind of work), where a phone shows it first. {%- endcomment -%}
+        {%- if content contains 'href="https://nursingjobs.now/job-alerts' -%}
+          {%- assign alert = content | split: 'href="https://nursingjobs.now/job-alerts' -%}
+          {%- assign alert = alert[1] | split: '"' | first -%}
+          <a href="https://nursingjobs.now/job-alerts{{ alert }}{% if alert contains '?' %}&amp;{% else %}?{% endif %}utm_content=top">Email me new jobs</a>
+        {%- elsif content contains '#program-alert"' -%}
+          {%- assign dates = content | split: '#program-alert"' | first | split: 'href="' | last -%}
+          <a href="{{ dates }}&amp;utm_content=top#program-alert">Email me the dates</a>
+        {%- endif -%}
       </nav>
     {%- endcapture -%}
     {%- assign after_title = shortcuts | prepend: '</h1>' -%}
