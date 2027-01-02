@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Delaware on NursingJobs.Now](https://nu
 
 ## When to apply in Delaware
 
-[Delaware deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=DE&utm_source=github&utm_medium=nurse-externship-list) · [Save Delaware dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=DE&utm_source=github&utm_medium=nurse-externship-list)
+[Delaware deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=DE&utm_source=github&utm_medium=nurse-externship-list) · [Get Delaware dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=DE&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save Delaware dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=DE&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[ChristianaCare](https://nursingjobs.now/nurse-externship-deadlines?state=DE&utm_source=github&utm_medium=nurse-externship-list#christianacare-externship-by-2027-02-14)**, Wilmington, DE. Apply by Feb 14, 2027.
 

@@ -15,7 +15,7 @@ Read from the hospitals' own job sites. [Connecticut on NursingJobs.Now](https:/
 
 ## When to apply in Connecticut
 
-[Connecticut deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=CT&utm_source=github&utm_medium=nurse-externship-list) · [Save Connecticut dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=CT&utm_source=github&utm_medium=nurse-externship-list)
+[Connecticut deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=CT&utm_source=github&utm_medium=nurse-externship-list) · [Get Connecticut dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=CT&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save Connecticut dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=CT&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[Hartford HealthCare](https://nursingjobs.now/nurse-externship-deadlines?state=CT&utm_source=github&utm_medium=nurse-externship-list#hartford-healthcare-externship-by-2027-01-31)**, Hartford, CT. Apply by Jan 31, 2027. Starts Summer 2027.
 

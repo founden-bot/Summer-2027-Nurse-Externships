@@ -15,7 +15,7 @@ Read from the hospitals' own job sites. [Indiana on NursingJobs.Now](https://nur
 
 ## When to apply in Indiana
 
-[Indiana deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list) · [Save Indiana dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=IN&utm_source=github&utm_medium=nurse-externship-list)
+[Indiana deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list) · [Get Indiana dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save Indiana dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=IN&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[Franciscan Health](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list#franciscan-health-externship-by-2027-01-25)**, Indianapolis. Apply by Jan 25, 2027.
 - **[Eskenazi Health](https://nursingjobs.now/nurse-externship-deadlines?state=IN&utm_source=github&utm_medium=nurse-externship-list#eskenazi-health-externship-2027-01-01)**, Indianapolis. Open now, apply by Jan 31, 2027 at 11:59 pm ET. Starts 2027.

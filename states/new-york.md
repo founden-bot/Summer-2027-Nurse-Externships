@@ -15,7 +15,7 @@ Read from the hospitals' own job sites. [New York on NursingJobs.Now](https://nu
 
 ## When to apply in New York
 
-[New York deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=NY&utm_source=github&utm_medium=nurse-externship-list) · [Save New York dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=NY&utm_source=github&utm_medium=nurse-externship-list)
+[New York deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=NY&utm_source=github&utm_medium=nurse-externship-list) · [Get New York dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=NY&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save New York dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=NY&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[United Health Services](https://nursingjobs.now/nurse-externship-deadlines?state=NY&utm_source=github&utm_medium=nurse-externship-list#united-health-services-new-york-externship-2027-01-15)**, Binghamton, NY. Apply by Jan 15, 2027. Starts late May 2027.
 - **[Guthrie](https://nursingjobs.now/nurse-externship-deadlines?state=NY&utm_source=github&utm_medium=nurse-externship-list#guthrie-externship-2027-01-17)**, Binghamton, NY. Apply by Jan 17, 2027. Starts May 24, 2027.

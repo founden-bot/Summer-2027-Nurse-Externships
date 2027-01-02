@@ -15,7 +15,7 @@ Read from the hospitals' own job sites. [Michigan on NursingJobs.Now](https://nu
 
 ## When to apply in Michigan
 
-[Michigan deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=MI&utm_source=github&utm_medium=nurse-externship-list) · [Save Michigan dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=MI&utm_source=github&utm_medium=nurse-externship-list)
+[Michigan deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=MI&utm_source=github&utm_medium=nurse-externship-list) · [Get Michigan dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=MI&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save Michigan dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=MI&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[Mary Free Bed Rehabilitation Hospital](https://nursingjobs.now/nurse-externship-deadlines?state=MI&utm_source=github&utm_medium=nurse-externship-list#mary-free-bed-rehabilitation-hospital-externship-by-2027-02-28)**, Grand Rapids, MI. Apply by Feb 28, 2027. Starts Summer 2027.
 

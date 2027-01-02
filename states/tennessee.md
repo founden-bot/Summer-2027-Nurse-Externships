@@ -15,7 +15,7 @@ Read from the hospitals' own job sites. [Tennessee on NursingJobs.Now](https://n
 
 ## When to apply in Tennessee
 
-[Tennessee deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=TN&utm_source=github&utm_medium=nurse-externship-list) · [Save Tennessee dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=TN&utm_source=github&utm_medium=nurse-externship-list)
+[Tennessee deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=TN&utm_source=github&utm_medium=nurse-externship-list) · [Get Tennessee dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=TN&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save Tennessee dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=TN&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[St. Jude Children's Research Hospital](https://nursingjobs.now/nurse-externship-deadlines?state=TN&utm_source=github&utm_medium=nurse-externship-list#st-jude-childrens-research-hospital-externship-2027-11-18)**, Memphis, TN. Applications open Nov 18, 2027, no deadline given. Starts summer 2028.
 

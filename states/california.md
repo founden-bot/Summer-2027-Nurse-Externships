@@ -15,7 +15,7 @@ Read from the hospitals' own job sites. [California on NursingJobs.Now](https://
 
 ## When to apply in California
 
-[California deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=CA&utm_source=github&utm_medium=nurse-externship-list) · [Save California dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=CA&utm_source=github&utm_medium=nurse-externship-list)
+[California deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=CA&utm_source=github&utm_medium=nurse-externship-list) · [Get California dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=CA&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save California dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=CA&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[UC San Diego Health](https://nursingjobs.now/nurse-externship-deadlines?state=CA&utm_source=github&utm_medium=nurse-externship-list#uc-san-diego-health-externship-2027-01-04)**, San Diego, CA. Applications open Jan 4, 2027, no deadline given. Starts summer 2027.
 - **[UC San Diego Health](https://nursingjobs.now/nurse-externship-deadlines?state=CA&utm_source=github&utm_medium=nurse-externship-list#uc-san-diego-health-externship-2027-02-12)**, San Diego, CA. Applications open Feb 12, 2027, no deadline given.

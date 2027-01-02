@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Wisconsin on NursingJobs.Now](https://n
 
 ## When to apply in Wisconsin
 
-[Wisconsin deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list) · [Save Wisconsin dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=WI&utm_source=github&utm_medium=nurse-externship-list)
+[Wisconsin deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list) · [Get Wisconsin dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save Wisconsin dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=WI&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[UW Health](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#uw-health-externship-2026-11-23)**, Madison, WI. Open now, apply by Jan 4, 2027. Starts June 1, 2027.
 - **[UnityPoint Health - Meriter](https://nursingjobs.now/nurse-externship-deadlines?state=WI&utm_source=github&utm_medium=nurse-externship-list#unitypoint-health-externship-2026-11-09)**, Madison, WI. Scheduled for Nov 9, 2026 to Jan 10, 2027. Check application availability. Starts May 25, 2027.

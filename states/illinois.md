@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Illinois on NursingJobs.Now](https://nu
 
 ## When to apply in Illinois
 
-[Illinois deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list) · [Save Illinois dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=IL&utm_source=github&utm_medium=nurse-externship-list)
+[Illinois deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list) · [Get Illinois dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save Illinois dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=IL&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[Northwestern Medicine](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#northwestern-medicine-externship-2026-12-11)**, Chicago, IL. Open now, apply by Jan 15, 2027. Starts May 26, 2027.
 - **[Blessing Health](https://nursingjobs.now/nurse-externship-deadlines?state=IL&utm_source=github&utm_medium=nurse-externship-list#blessing-hospital-externship-2027-03-01)**, Quincy, IL. Apply by Mar 1, 2027. Starts June 7, 2027.

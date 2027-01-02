@@ -15,7 +15,7 @@ Read from the hospitals' own job sites. [New Mexico on NursingJobs.Now](https://
 
 ## When to apply in New Mexico
 
-[New Mexico deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=NM&utm_source=github&utm_medium=nurse-externship-list) · [Save New Mexico dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=NM&utm_source=github&utm_medium=nurse-externship-list)
+[New Mexico deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=NM&utm_source=github&utm_medium=nurse-externship-list) · [Get New Mexico dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=NM&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save New Mexico dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=NM&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[Presbyterian Healthcare Services](https://nursingjobs.now/nurse-externship-deadlines?state=NM&utm_source=github&utm_medium=nurse-externship-list#presbyterian-healthcare-services-externship-2027-03-01)**, Albuquerque, NM. Applications open Mar 1, 2027, no deadline given. Starts May 10, 2027.
 - **[Presbyterian Healthcare Services](https://nursingjobs.now/nurse-externship-deadlines?state=NM&utm_source=github&utm_medium=nurse-externship-list#presbyterian-healthcare-services-externship-2027-06-07)**, Albuquerque, NM. Applications open Jun 7, 2027, no deadline given. Starts August 2, 2027.

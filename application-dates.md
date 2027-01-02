@@ -11,7 +11,7 @@ Check the hospital’s page before applying. Some programs close early once they
 
 [Add these dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&utm_source=github&utm_medium=nurse-externship-list) · [The same dates on NursingJobs.Now](https://nursingjobs.now/nurse-externship-deadlines?utm_source=github&utm_medium=nurse-externship-list) · [All nurse extern, nurse intern and student nurse jobs](README.md)
 
-[Get upcoming deadlines by email](https://nursingjobs.now/nurse-externship-deadlines?utm_source=github&utm_medium=nurse-externship-list) for free. Each update covers the next seven days or the next available dates.
+[Get upcoming deadlines by email](https://nursingjobs.now/nurse-externship-deadlines?utm_source=github&utm_medium=nurse-externship-list#program-alert) for free. Each update covers the next seven days or the next available dates.
 
 Dates that hospitals publish later come into your calendar by themselves if you subscribe instead: give your calendar app this address (in Google Calendar, Other calendars, From URL): `https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship`
 

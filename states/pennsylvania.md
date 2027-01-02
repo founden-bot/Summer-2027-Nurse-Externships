@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Pennsylvania on NursingJobs.Now](https:
 
 ## When to apply in Pennsylvania
 
-[Pennsylvania deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=PA&utm_source=github&utm_medium=nurse-externship-list) · [Save Pennsylvania dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=PA&utm_source=github&utm_medium=nurse-externship-list)
+[Pennsylvania deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=PA&utm_source=github&utm_medium=nurse-externship-list) · [Get Pennsylvania dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=PA&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save Pennsylvania dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=PA&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[UPMC](https://nursingjobs.now/nurse-externship-deadlines?state=PA&utm_source=github&utm_medium=nurse-externship-list#upmc-externship-2026-08-15)**, Pennsylvania and western New York. Open now, apply by Mar 15, 2027. Starts May 17, 2027.
 

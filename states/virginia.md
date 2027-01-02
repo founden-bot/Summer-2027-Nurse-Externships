@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Virginia on NursingJobs.Now](https://nu
 
 ## When to apply in Virginia
 
-[Virginia deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list) · [Save Virginia dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=VA&utm_source=github&utm_medium=nurse-externship-list)
+[Virginia deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list) · [Get Virginia dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save Virginia dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=VA&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[UVA Community Health](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list#uva-health-externship-2026-11-01)**, Culpeper, Haymarket and Manassas, VA. Open now, apply by Jan 15, 2027. Starts June 14, 2027.
 - **[Centra Health](https://nursingjobs.now/nurse-externship-deadlines?state=VA&utm_source=github&utm_medium=nurse-externship-list#centra-health-externship-2026-12-14)**, Lynchburg, VA. Open now, apply by Feb 1, 2027. Starts June 14, 2027.

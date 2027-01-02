@@ -181,6 +181,10 @@ def states_with_contract_law():
         return set()
 
 
+# Where the email form stands on a page of the site (apps/app/src/components/EmailJump.tsx): a link that offers the dates
+# by email lands on it, not five phone screens above it.
+EMAIL_FORM = "#program-alert"
+
 # Who already has a license is served by the lists of their own work (jobs.py): this page only says which one is whose.
 OPENINGS = "licensed-nurse-jobs.md"
 LICENSED = [
@@ -476,7 +480,7 @@ def main():
         page_url = dates_in(code)
         calendar = me["calendar"] + ("&" if "?" in me["calendar"] else "?") + f"state={code}"
         lines = [f"## When to apply in {name}", "",
-                 f"[{name} deadlines and email alerts]({link(page_url)}) · [Save {name} dates to your calendar]({link(calendar)})", ""]
+                 f"[{name} deadlines]({link(page_url)}) · [Get {name} dates by email]({link(page_url + EMAIL_FORM)}) · [Save {name} dates to your calendar]({link(calendar)})", ""]
         for w in selected:
             start = f" Starts {text(w['start'])}." if w.get("start") else ""
             url = link(page_url + "#" + w["id"])
@@ -585,7 +589,7 @@ def main():
                  f"Read on their own program pages and postings, last checked {day(doc['application_dates']['checked'], year=True)}.**", "",
                  "Check the hospital’s page before applying. Some programs close early once they have enough applicants.", "",
                  f"[Add these dates to your calendar]({link(me['calendar'])}) · [The same dates on NursingJobs.Now]({link(me['dates'])}) · [All {me['what']}](README.md)", "",
-                 f"[Get upcoming deadlines by email]({link(me['dates'])}) for free. Each update covers the next seven days or the next available dates.", "",
+                 f"[Get upcoming deadlines by email]({link(me['dates'] + EMAIL_FORM)}) for free. Each update covers the next seven days or the next available dates.", "",
                  f"Dates that hospitals publish later come into your calendar by themselves if you subscribe instead: give your calendar app this address (in Google Calendar, Other calendars, From URL): `{SITE}{me['calendar']}`", ""]
         # Include every state with dates, even before there is an open job there.
         places = sorted({code for w in dates for code in w["states"]})
@@ -604,7 +608,7 @@ def main():
     else:
         page("application-dates.md", me["dates_title"], "Upcoming hospital application dates.", [
             "No upcoming application dates are published yet.", "",
-            f"[Get dates by email]({link(me['dates'])}) · [Browse open jobs](README.md)", "",
+            f"[Get dates by email]({link(me['dates'] + EMAIL_FORM)}) · [Browse open jobs](README.md)", "",
         ])
 
     # A residency can open, close and start on three different days. Lead with
@@ -626,7 +630,8 @@ def main():
                 dates_text = text(w["apply"])
                 location = place_of(w) or (", " + ", ".join(w["states"]) if w["states"] else "")
                 soon.append(f"- **[{text(w['hospital'])}]({href})**{location}. {dates_text}.")
-            soon += ["", f"[All application windows](application-dates.md) · [Add dates to your calendar]({link(me['calendar'])})", ""]
+            soon += ["", f"[All application windows](application-dates.md) · [Get these dates by email]({link(me['dates'] + EMAIL_FORM)}) · "
+                     f"[Add dates to your calendar]({link(me['calendar'])})", ""]
 
     other_kind, other_words = me["other"]
     other = LISTS[other_kind]

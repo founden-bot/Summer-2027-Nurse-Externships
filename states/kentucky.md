@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Kentucky on NursingJobs.Now](https://nu
 
 ## When to apply in Kentucky
 
-[Kentucky deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=KY&utm_source=github&utm_medium=nurse-externship-list) · [Save Kentucky dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=KY&utm_source=github&utm_medium=nurse-externship-list)
+[Kentucky deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=KY&utm_source=github&utm_medium=nurse-externship-list) · [Get Kentucky dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=KY&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save Kentucky dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=KY&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[UofL Health](https://nursingjobs.now/nurse-externship-deadlines?state=KY&utm_source=github&utm_medium=nurse-externship-list#uofl-health-externship-2026-08-01)**, Louisville, KY. Open now, apply by Mar 1, 2027. Starts May 10, 2027.
 - **[Owensboro Health](https://nursingjobs.now/nurse-externship-deadlines?state=KY&utm_source=github&utm_medium=nurse-externship-list#owensboro-health-externship-2027-01-11)**, Owensboro, KY. Apply Jan 11, 2027 to Feb 26, 2027. Starts May 17, 2027.

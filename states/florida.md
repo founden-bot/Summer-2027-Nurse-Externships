@@ -17,7 +17,7 @@ Read from the hospitals' own job sites. [Florida on NursingJobs.Now](https://nur
 
 ## When to apply in Florida
 
-[Florida deadlines and email alerts](https://nursingjobs.now/nurse-externship-deadlines?state=FL&utm_source=github&utm_medium=nurse-externship-list) · [Save Florida dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=FL&utm_source=github&utm_medium=nurse-externship-list)
+[Florida deadlines](https://nursingjobs.now/nurse-externship-deadlines?state=FL&utm_source=github&utm_medium=nurse-externship-list) · [Get Florida dates by email](https://nursingjobs.now/nurse-externship-deadlines?state=FL&utm_source=github&utm_medium=nurse-externship-list#program-alert) · [Save Florida dates to your calendar](https://nursingjobs.now/api/nurse-residencies/dates.ics?kind=externship&state=FL&utm_source=github&utm_medium=nurse-externship-list)
 
 - **[Orlando Health](https://nursingjobs.now/nurse-externship-deadlines?state=FL&utm_source=github&utm_medium=nurse-externship-list#orlando-health-externship-2027-02-07)**, Orlando, FL. Published deadline Feb 7, 2027. Check application availability. Starts summer 2027.
 
